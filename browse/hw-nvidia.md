@@ -1,6 +1,6 @@
 # Hardware: NVIDIA
 
-[← README](../README.md) · 203 entries, newest first
+[← README](../README.md) · 204 entries, newest first
 
 ## 2026
 
@@ -232,6 +232,9 @@
 - **KernelPro: Optimizing CUDA like a Human: Micro-Profiling Tools as Expert Surrogates for LLM-Based GPU Kernel Optimization** [![arXiv](https://img.shields.io/badge/arXiv-26.06-red)](https://arxiv.org/abs/2606.26453) [![Artifacts](https://img.shields.io/badge/Artifacts-arXiv-lightgrey)](https://arxiv.org/abs/2606.26453)
   - **Institution:** AWS, Siemens, University of Minnesota
   - **Type:** Search & evolution · **Kernel:** `CUDA` `CUTLASS` `CuTe` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
+- **The Correctness Illusion in LLM-Generated GPU Kernels** [![arXiv](https://img.shields.io/badge/arXiv-26.06-red)](https://arxiv.org/abs/2606.20128) [![Stars](https://img.shields.io/github/stars/skelf-labs/gpuemu)](https://github.com/skelf-labs/gpuemu) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/skelf-labs/gpuemu-corpus)
+  - **Institution:** Arizona State University
+  - **Type:** Empirical study · **Kernel:** `Triton` · **Hardware:** NVIDIA
 - **SpecGen: Accelerating Agentic Kernel Optimization with Speculative Generation** [![arXiv](https://img.shields.io/badge/arXiv-26.06-red)](https://arxiv.org/abs/2606.17518)
   - **Institution:** Fudan University, Shanghai Jiao Tong University, Shanghai AI Laboratory, Hong Kong University of Science and Technology, CUHK, SenseTime Research
   - **Type:** Agentic workflow · **Kernel:** `CUDA` `Triton` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
