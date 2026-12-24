@@ -1,6 +1,6 @@
 # All entries
 
-[← README](../README.md) · 300 entries, newest first
+[← README](../README.md) · 301 entries, newest first
 
 _Every entry on one page, newest first._
 
@@ -369,6 +369,9 @@ _Every entry on one page, newest first._
 - **KernelPro: Optimizing CUDA like a Human: Micro-Profiling Tools as Expert Surrogates for LLM-Based GPU Kernel Optimization** [![arXiv](https://img.shields.io/badge/arXiv-26.06-red)](https://arxiv.org/abs/2606.26453) [![Artifacts](https://img.shields.io/badge/Artifacts-arXiv-lightgrey)](https://arxiv.org/abs/2606.26453)
   - **Institution:** AWS, Siemens, University of Minnesota
   - **Type:** Search & evolution · **Kernel:** `CUDA` `CUTLASS` `CuTe` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
+- **The Correctness Illusion in LLM-Generated GPU Kernels** [![arXiv](https://img.shields.io/badge/arXiv-26.06-red)](https://arxiv.org/abs/2606.20128) [![Stars](https://img.shields.io/github/stars/skelf-labs/gpuemu)](https://github.com/skelf-labs/gpuemu) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/skelf-labs/gpuemu-corpus)
+  - **Institution:** Arizona State University
+  - **Type:** Empirical study · **Kernel:** `Triton` · **Hardware:** NVIDIA
 - **Foundry: Host-Owned Trust and Memory for Long-Horizon Agent Swarms** [![ICML Workshop 2026](https://img.shields.io/badge/ICML_Workshop-26-green)](https://openreview.net/forum?id=MWLIRDa4DC)
   - **Institution:** UC Berkeley, Together AI, Stanford University, University of Texas at Austin
   - **Type:** General-purpose system

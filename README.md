@@ -4,17 +4,17 @@
 
 [Benchmark catalog](https://github.com/youyve/awesome-kernel-benchmark) · [Data](data/entries.yaml) · [Contributing](CONTRIBUTING.md)
 
-**192 kernel agents** · **36 benchmarks** · **43 general-purpose systems** · **11 empirical studies** · **7 applications** · **11 tools** · research cutoff **2026-11-27**
+**192 kernel agents** · **36 benchmarks** · **43 general-purpose systems** · **12 empirical studies** · **7 applications** · **11 tools** · research cutoff **2026-11-27**
 
 ## Browse
 
 | Browse by | |
 | --- | --- |
-| **Type** | [Agentic workflows](browse/type-agentic-workflows.md) 74 · [Search and evolution](browse/type-search-and-evolution.md) 35 · [Trained kernel models](browse/type-trained-kernel-models.md) 50 · [Single-pass generation and developer tools](browse/type-single-pass-generation-and-developer-tools.md) 5 · [Open-source and industry systems](browse/type-open-source-and-industry-systems.md) 28 · [Benchmarks](browse/type-benchmarks.md) 36 · [General-purpose systems with kernel results](browse/type-general-purpose-systems-with-kernel-results.md) 43 · [Applications](browse/type-applications.md) 7 · [Infrastructure and tools](browse/type-infrastructure-and-tools.md) 11 · [Empirical studies](browse/type-empirical-studies.md) 11 |
-| **Hardware** | [NVIDIA](browse/hw-nvidia.md) 203 · [AMD](browse/hw-amd.md) 33 · [Ascend](browse/hw-ascend.md) 27 · [Intel](browse/hw-intel.md) 3 · [Google TPU](browse/hw-google-tpu.md) 5 · [AWS Neuron](browse/hw-aws-neuron.md) 6 · [Apple](browse/hw-apple.md) 8 · [CPU](browse/hw-cpu.md) 5 · [RISC-V](browse/hw-risc-v.md) 7 · [Mobile GPU](browse/hw-mobile-gpu.md) 4 · [Meta MTIA](browse/hw-meta-mtia.md) 2 · [Moore Threads](browse/hw-moore-threads.md) 2 · [Cambricon](browse/hw-cambricon.md) 1 · [Tenstorrent](browse/hw-tenstorrent.md) 1 · [T-Head PPU](browse/hw-t-head-ppu.md) 2 · [Hygon DCU](browse/hw-hygon-dcu.md) 2 · [Cerebras](browse/hw-cerebras.md) 1 · [Research accelerators](browse/hw-research-accelerators.md) 3 · [Other](browse/hw-other.md) 2 |
-| **Kernel language** | [CUDA](browse/lang-cuda.md) 109 · [Triton](browse/lang-triton.md) 76 · [HIP](browse/lang-hip.md) 17 · [Ascend C](browse/lang-ascend-c.md) 15 · [TileLang](browse/lang-tilelang.md) 13 · [CUTLASS](browse/lang-cutlass.md) 13 · [CuTe](browse/lang-cute.md) 11 · [PTX](browse/lang-ptx.md) 10 · [TVM](browse/lang-tvm.md) 4 · [NKI](browse/lang-nki.md) 4 · [Other](browse/lang-other.md) 18 |
+| **Type** | [Agentic workflows](browse/type-agentic-workflows.md) 74 · [Search and evolution](browse/type-search-and-evolution.md) 35 · [Trained kernel models](browse/type-trained-kernel-models.md) 50 · [Single-pass generation and developer tools](browse/type-single-pass-generation-and-developer-tools.md) 5 · [Open-source and industry systems](browse/type-open-source-and-industry-systems.md) 28 · [Benchmarks](browse/type-benchmarks.md) 36 · [General-purpose systems with kernel results](browse/type-general-purpose-systems-with-kernel-results.md) 43 · [Applications](browse/type-applications.md) 7 · [Infrastructure and tools](browse/type-infrastructure-and-tools.md) 11 · [Empirical studies](browse/type-empirical-studies.md) 12 |
+| **Hardware** | [NVIDIA](browse/hw-nvidia.md) 204 · [AMD](browse/hw-amd.md) 33 · [Ascend](browse/hw-ascend.md) 27 · [Intel](browse/hw-intel.md) 3 · [Google TPU](browse/hw-google-tpu.md) 5 · [AWS Neuron](browse/hw-aws-neuron.md) 6 · [Apple](browse/hw-apple.md) 8 · [CPU](browse/hw-cpu.md) 5 · [RISC-V](browse/hw-risc-v.md) 7 · [Mobile GPU](browse/hw-mobile-gpu.md) 4 · [Meta MTIA](browse/hw-meta-mtia.md) 2 · [Moore Threads](browse/hw-moore-threads.md) 2 · [Cambricon](browse/hw-cambricon.md) 1 · [Tenstorrent](browse/hw-tenstorrent.md) 1 · [T-Head PPU](browse/hw-t-head-ppu.md) 2 · [Hygon DCU](browse/hw-hygon-dcu.md) 2 · [Cerebras](browse/hw-cerebras.md) 1 · [Research accelerators](browse/hw-research-accelerators.md) 3 · [Other](browse/hw-other.md) 2 |
+| **Kernel language** | [CUDA](browse/lang-cuda.md) 109 · [Triton](browse/lang-triton.md) 77 · [HIP](browse/lang-hip.md) 17 · [Ascend C](browse/lang-ascend-c.md) 15 · [TileLang](browse/lang-tilelang.md) 13 · [CUTLASS](browse/lang-cutlass.md) 13 · [CuTe](browse/lang-cute.md) 11 · [PTX](browse/lang-ptx.md) 10 · [TVM](browse/lang-tvm.md) 4 · [NKI](browse/lang-nki.md) 4 · [Other](browse/lang-other.md) 18 |
 | **Benchmark** | [KernelBench](browse/bench-kernelbench.md) 87 · [FlashInfer-Bench](browse/bench-flashinfer-bench.md) 21 · [TritonBench](browse/bench-tritonbench.md) 15 · [SOL-ExecBench](browse/bench-sol-execbench.md) 14 · [MultiKernelBench](browse/bench-multikernelbench.md) 6 · [CANN-Bench](browse/bench-cann-bench.md) 5 · [NPUKernelBench](browse/bench-npukernelbench.md) 5 |
-| **Year** | [2026](browse/year-2026.md) 244 · [2025](browse/year-2025.md) 54 · [2024 and earlier](browse/year-2024-and-earlier.md) 2 |
+| **Year** | [2026](browse/year-2026.md) 245 · [2025](browse/year-2025.md) 54 · [2024 and earlier](browse/year-2024-and-earlier.md) 2 |
 | **Everything** | [All entries on one page](browse/all.md) |
 
 **Badges:** ![arXiv](https://img.shields.io/badge/arXiv-YY.MM-red) preprint · ![Venue](https://img.shields.io/badge/Venue-YY-green) accepted at a peer-reviewed conference or workshop · ![OpenReview](https://img.shields.io/badge/OpenReview-YY.MM-lightgrey) OpenReview submission, not yet accepted · ![Blog](https://img.shields.io/badge/Blog-Org-blue) blog or technical report · ![Stars](https://img.shields.io/badge/stars-live-white) GitHub stars, updated automatically
@@ -26,7 +26,7 @@
   - **2025** — [Dec](#2025-12) 8 · [Nov](#2025-11) 9 · [Oct](#2025-10) 8 · [Sep](#2025-09) 2 · [Aug](#2025-08) 1 · [Jul](#2025-07) 5 · [Jun](#2025-06) 4 · [May](#2025-05) 4 · [Feb](#2025-02) 2
   - **2023** — [Nov](#2023-11) 1
 - [**Benchmarks**](#benchmarks) (36)
-- **Context** — [General-purpose systems with kernel results](#general-purpose-systems-with-kernel-results) (43) · [Applications](#applications) (7) · [Infrastructure and tools](#infrastructure-and-tools) (11) · [Empirical studies](#empirical-studies) (11)
+- **Context** — [General-purpose systems with kernel results](#general-purpose-systems-with-kernel-results) (43) · [Applications](#applications) (7) · [Infrastructure and tools](#infrastructure-and-tools) (11) · [Empirical studies](#empirical-studies) (12)
 - **Resources** — [Evaluation integrity and reward hacking](#evaluation-integrity-and-reward-hacking) · [Competitions and leaderboards](#competitions-and-leaderboards) · [Datasets](#datasets) · [Representations and infrastructure](#representations-and-infrastructure)
 
 _Every section is a timeline: newest first, grouped by the month of first public release (arXiv v1, OpenReview submission, blog post, or repository)._
@@ -1101,6 +1101,12 @@ _Measurement studies and analyses of how LLMs write kernels._
 - **Technical Report: AI-Assisted Gated DeltaNet Optimization on NVIDIA Blackwell** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.16831) [![Stars](https://img.shields.io/github/stars/Bammuri/mlsys26)](https://github.com/Bammuri/mlsys26)
   - **Institution:** Independent researcher
   - **Hardware:** NVIDIA · **Benchmark:** FlashInfer-Bench
+
+### 2026-06
+
+- **The Correctness Illusion in LLM-Generated GPU Kernels** [![arXiv](https://img.shields.io/badge/arXiv-26.06-red)](https://arxiv.org/abs/2606.20128) [![Stars](https://img.shields.io/github/stars/skelf-labs/gpuemu)](https://github.com/skelf-labs/gpuemu) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/skelf-labs/gpuemu-corpus)
+  - **Institution:** Arizona State University
+  - **Kernel:** `Triton` · **Hardware:** NVIDIA
 
 ### 2025-09
 

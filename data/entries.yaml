@@ -1211,6 +1211,17 @@ entries:
   kernel: [CUDA, CUTLASS, CuTe]
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
+- id: correctness-illusion
+  name: Correctness Illusion
+  title: The Correctness Illusion in LLM-Generated GPU Kernels
+  type: study
+  date: '2026-06-18'
+  paper: https://arxiv.org/abs/2606.20128
+  code: https://github.com/skelf-labs/gpuemu
+  artifacts: https://github.com/skelf-labs/gpuemu-corpus
+  institution: [Arizona State University]
+  kernel: [Triton]
+  hardware: [NVIDIA]
 - id: foundry-swarm
   name: Foundry
   title: 'Foundry: Host-Owned Trust and Memory for Long-Horizon Agent Swarms'

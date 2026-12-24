@@ -1,6 +1,6 @@
 # Empirical studies
 
-[← README](../README.md) · 11 entries, newest first
+[← README](../README.md) · 12 entries, newest first
 
 _Measurement studies and analyses of how LLMs write kernels._
 
@@ -31,6 +31,9 @@ _Measurement studies and analyses of how LLMs write kernels._
 - **Technical Report: AI-Assisted Gated DeltaNet Optimization on NVIDIA Blackwell** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.16831) [![Stars](https://img.shields.io/github/stars/Bammuri/mlsys26)](https://github.com/Bammuri/mlsys26)
   - **Institution:** Independent researcher
   - **Type:** Empirical study · **Hardware:** NVIDIA · **Benchmark:** FlashInfer-Bench
+- **The Correctness Illusion in LLM-Generated GPU Kernels** [![arXiv](https://img.shields.io/badge/arXiv-26.06-red)](https://arxiv.org/abs/2606.20128) [![Stars](https://img.shields.io/github/stars/skelf-labs/gpuemu)](https://github.com/skelf-labs/gpuemu) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/skelf-labs/gpuemu-corpus)
+  - **Institution:** Arizona State University
+  - **Type:** Empirical study · **Kernel:** `Triton` · **Hardware:** NVIDIA
 
 ## 2025
 
