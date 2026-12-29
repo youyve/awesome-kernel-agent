@@ -1,13 +1,16 @@
 # Hardware: Research accelerators
 
-[← README](../README.md) · 3 entries, newest first
+[← README](../README.md) · 4 entries, newest first
 
 ## 2026
 
-- **Zomboss: Rethinking Agentic Kernel Generation for Emerging Accelerators** [![arXiv](https://img.shields.io/badge/arXiv-26.08-red)](https://arxiv.org/abs/2608.00894)
-  - **Institution:** University of Michigan, University of Texas at Austin
-  - **Type:** Agentic workflow · **Kernel:** `ACT` `TAIDL` · **Hardware:** Research accelerators
-- **KernelCraft: Benchmarking for Agentic Close-to-Metal Kernel Generation on Emerging Hardware** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/nie26c.html) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://kernelcraft-cam.github.io)
+- **AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.29913)
+  - **Institution:** Stanford University, NVIDIA
+  - **Type:** General-purpose system · **Kernel:** `NKI` · **Hardware:** Research accelerators, AWS Neuron · **Benchmark:** NKIBench
+- **Contour: Extensible Mapping Surfaces for Agentic Accelerator Kernel Generation** [![arXiv](https://img.shields.io/badge/arXiv-26.08-red)](https://arxiv.org/abs/2608.00894)
+  - **Institution:** University of Michigan, University of Texas at Austin, University of Glasgow
+  - **Type:** Agentic workflow · **Hardware:** Research accelerators
+- **KernelCraft: Benchmarking for Agentic Close-to-Metal Kernel Generation on Emerging Hardware** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/nie26c.html) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://kernelcraft-cam.github.io/)
   - **Institution:** University of Cambridge, Imperial College London, AMD, University of Edinburgh
   - **Type:** Benchmark · **Kernel:** `Assembly` · **Hardware:** NVIDIA, AMD, Google TPU, RISC-V, Research accelerators
 

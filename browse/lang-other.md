@@ -1,9 +1,24 @@
 # Kernel language: other
 
-[← README](../README.md) · 18 entries, newest first
+[← README](../README.md) · 24 entries, newest first
 
 ## 2026
 
+- **SUPACODER: A Biren GPU Kernel Agent with Execution-Feedback Reinforcement Learning** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.42596)
+  - **Institution:** Biren Technology
+  - **Type:** Trained model · **Kernel:** `SUPA T-Mode` · **Hardware:** Biren
+- **CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels** [![ICSE Workshop 2027](https://img.shields.io/badge/ICSE_Workshop-27-green)](https://arxiv.org/abs/2612.29125) [![Stars](https://img.shields.io/github/stars/meunaught/CuVerFlo)](https://github.com/meunaught/CuVerFlo)
+  - **Institution:** University of Dhaka, BUET, University of Pennsylvania, University of Virginia
+  - **Type:** Agentic workflow · **Kernel:** `Rust CUDA` · **Hardware:** NVIDIA · **Benchmark:** KernelBench, KernelBench-Verified
+- **KCert: A Verified Optimizing Compiler for GPU Kernels** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.18795) [![Stars](https://img.shields.io/github/stars/UT-InfraAI/kcert)](https://github.com/UT-InfraAI/kcert)
+  - **Institution:** University of Texas at Austin
+  - **Type:** Tool · **Kernel:** `MLIR` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
+- **SALTyRN: An End-to-End Tool for Verified and Optimized Neon-to-RVV Kernel Translation** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.01113) [![Stars](https://img.shields.io/github/stars/keaganchern/SALTyRN-AE)](https://github.com/keaganchern/SALTyRN-AE)
+  - **Institution:** UC Berkeley
+  - **Type:** Agentic workflow · **Kernel:** `RVV` · **Hardware:** RISC-V
+- **PallasBench: Can Agents Beat Expert TPU Kernels?** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.31396)
+  - **Institution:** Google
+  - **Type:** Benchmark · **Kernel:** `Pallas` · **Hardware:** Google TPU
 - **Migrating a Legacy Scientific Application with an AI Coding Agent: NICAM from Fortran to Kokkos** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.41313)
   - **Institution:** University of Tokyo, National Institute for Environmental Studies
   - **Type:** Application · **Kernel:** `Kokkos` · **Hardware:** NVIDIA, AMD
@@ -15,11 +30,11 @@
 - **KernelShift: Benchmarking Kernel Optimization Across Evolving Hardware** [![arXiv](https://img.shields.io/badge/arXiv-26.11-red)](https://arxiv.org/abs/2611.29590) [![Stars](https://img.shields.io/github/stars/cmu-l3/kernel-shift)](https://github.com/cmu-l3/kernel-shift) [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/l3lab/KernelShift) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://cmu-l3.github.io/kernel-shift/)
   - **Institution:** Carnegie Mellon University, Arm
   - **Type:** Benchmark · **Kernel:** `C++` · **Hardware:** CPU, Apple
-- **Glueball: Agentic Generation and Verification of Hardware-Optimized Gluon Kernels** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=4Lpg8unVZd)
+- **Glueball: Agentic Generation and Verification of Hardware-Aware Gluon Kernels** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=4Lpg8unVZd)
   - **Type:** Agentic workflow · **Kernel:** `Gluon` · **Hardware:** NVIDIA
-- **RvvCoder: ISA-Grounded LLMs for High-Performance RISC-V Vector Kernel Generation** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=Xi1nczXKQL)
+- **RVVCoder: ISA-Grounded LLMs for High-Performance RISC-V Vector Kernel Generation** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=Xi1nczXKQL)
   - **Type:** Trained model · **Kernel:** `RVV` · **Hardware:** RISC-V
-- **FABRICA: Agentic CUDA-to-CSL Translation and Optimization for Wafer-Scale Systems** [![arXiv](https://img.shields.io/badge/arXiv-26.08-red)](https://arxiv.org/abs/2608.25124)
+- **FABRICA: Agentic CUDA-to-CSL Translation and Optimization for Wafer-Scale Systems** [![SC Workshop 2026](https://img.shields.io/badge/SC_Workshop-26-green)](https://sc26.supercomputing.org/proceedings/workshops/workshop_pages/ws_aaihpc109.html) [![arXiv](https://img.shields.io/badge/arXiv-26.08-red)](https://arxiv.org/abs/2608.25124)
   - **Institution:** University of Minnesota, Argonne National Laboratory, University of Chicago
   - **Type:** Trained model · **Kernel:** `CSL` · **Hardware:** Cerebras
 - **AsmEvo: Agentic Assembly-Level Optimization of AMD GPU Kernels with Functional Equivalence Verification** [![arXiv](https://img.shields.io/badge/arXiv-26.08-red)](https://arxiv.org/abs/2608.20711)
@@ -28,12 +43,15 @@
 - **Gaming Without an Attacker: Benchmark Fingerprinting in LLM-Driven Search Under Selection Pressure** [![COLM Workshop 2026](https://img.shields.io/badge/COLM_Workshop-26-green)](https://arxiv.org/abs/2608.08722) [![Stars](https://img.shields.io/github/stars/vicgalle/kernel-fingerprinting)](https://github.com/vicgalle/kernel-fingerprinting)
   - **Institution:** Komorebi AI Technologies
   - **Type:** Benchmark · **Kernel:** `Metal` · **Hardware:** Apple
-- **Zomboss: Rethinking Agentic Kernel Generation for Emerging Accelerators** [![arXiv](https://img.shields.io/badge/arXiv-26.08-red)](https://arxiv.org/abs/2608.00894)
-  - **Institution:** University of Michigan, University of Texas at Austin
-  - **Type:** Agentic workflow · **Kernel:** `ACT` `TAIDL` · **Hardware:** Research accelerators
-- **Per Astronomix ad Astra: High-Order Differentiable (Magneto)hydrodynamics with Energy-Conserving Self-Gravity** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.18176)
+- **Per Astronomix ad Astra: High-Order Differentiable (Magneto)hydrodynamics with Energy-Conserving Self-Gravity** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.18176) [![Stars](https://img.shields.io/github/stars/leo1200/astronomix)](https://github.com/leo1200/astronomix)
   - **Type:** Application · **Kernel:** `Pallas`
-- **CODA: Rewriting Transformer Blocks as GEMM-Epilogue Programs** [![arXiv](https://img.shields.io/badge/arXiv-26.05-red)](https://arxiv.org/abs/2605.19269) [![Stars](https://img.shields.io/github/stars/open-lm-engine/coda-kernels)](https://github.com/open-lm-engine/coda-kernels)
+- **Kaizen: Metamorphic Fuzzing and Differential Testing for LLM-Translated HPC Applications** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.04058) [![Stars](https://img.shields.io/github/stars/ANSWER-OSU/Kaizen-Replication-Package)](https://github.com/ANSWER-OSU/Kaizen-Replication-Package)
+  - **Institution:** Oregon State University, Oak Ridge National Laboratory
+  - **Type:** Tool · **Kernel:** `OpenMP` · **Hardware:** NVIDIA, CPU · **Benchmark:** HeCBench
+- **From Human Guidance to Autonomy: Agent Skill System for End-to-End LLM Deployment on Spatial NPUs** [![ISCA Workshop 2026](https://img.shields.io/badge/ISCA_Workshop-26-green)](https://arxiv.org/abs/2606.07586)
+  - **Institution:** Cornell University, AMD
+  - **Type:** Application · **Kernel:** `MLIR-AIR` · **Hardware:** AMD
+- **CODA: Rewriting Transformer Blocks as GEMM-Epilogue Programs** [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-26-green)](https://neurips.cc/virtual/2026/loc/atlanta/poster/153802) [![arXiv](https://img.shields.io/badge/arXiv-26.05-red)](https://arxiv.org/abs/2605.19269) [![Stars](https://img.shields.io/github/stars/open-lm-engine/coda-kernels)](https://github.com/open-lm-engine/coda-kernels)
   - **Institution:** MIT, Princeton University, Meta, Together AI
   - **Type:** Agentic workflow · **Kernel:** `CODA` · **Hardware:** NVIDIA
 - **AlphaEvolve for FHE on TPUs: Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs** [![ISCA Workshop 2026](https://img.shields.io/badge/ISCA_Workshop-26-green)](https://arxiv.org/abs/2605.14718)
@@ -46,10 +64,10 @@
   - *LLM agent 'skill' auto-translating cuTile Python kernels to cuTile.jl (Julia) in one validated pass (17 rules, static validator).*
   - **Institution:** NVIDIA
   - **Type:** Open-source / industry system · **Kernel:** `cuTile` · **Hardware:** NVIDIA
-- **MaxKernel: Agentic Kernel Generation for TPUs** [![NeurIPS Workshop 2026](https://img.shields.io/badge/NeurIPS_Workshop-26-green)](https://arxiv.org/abs/2609.04523) [![Code](https://img.shields.io/badge/Code-GitHub-blue)](https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/maxkernel/adk) [![Dataset](https://img.shields.io/badge/Dataset-GitHub-yellow)](https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/JAXBench) [![Blog](https://img.shields.io/badge/Blog-Google-blue)](https://discuss.google.dev/t/maxkernel-automating-pallas-kernel-generation-and-optimization-via-agentic-systems/366686) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/maxkernel/adk/evaluation)
+- **MaxKernel: Agentic Kernel Generation for TPUs** [![NeurIPS Workshop 2026](https://img.shields.io/badge/NeurIPS_Workshop-26-green)](https://arxiv.org/abs/2609.04523) [![Code](https://img.shields.io/badge/Code-GitHub-blue)](https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/maxkernel/adk) [![Dataset](https://img.shields.io/badge/Dataset-GitHub-yellow)](https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/JAXBench) [![Blog](https://img.shields.io/badge/Blog-Google-blue)](https://discuss.google.dev/t/maxkernel-automating-pallas-kernel-generation-and-optimization-via-agentic-systems/366686) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/maxkernel/evaluation)
   - **Institution:** Google, Google DeepMind
   - **Type:** Search & evolution · **Kernel:** `Pallas` `JAX` · **Hardware:** Google TPU
-- **KernelCraft: Benchmarking for Agentic Close-to-Metal Kernel Generation on Emerging Hardware** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/nie26c.html) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://kernelcraft-cam.github.io)
+- **KernelCraft: Benchmarking for Agentic Close-to-Metal Kernel Generation on Emerging Hardware** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/nie26c.html) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://kernelcraft-cam.github.io/)
   - **Institution:** University of Cambridge, Imperial College London, AMD, University of Edinburgh
   - **Type:** Benchmark · **Kernel:** `Assembly` · **Hardware:** NVIDIA, AMD, Google TPU, RISC-V, Research accelerators
 - **TT-Lang + Claude Skills** [![Stars](https://img.shields.io/github/stars/tenstorrent/tt-lang)](https://github.com/tenstorrent/tt-lang)

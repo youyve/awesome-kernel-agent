@@ -4,7 +4,7 @@
 
 ## 2024
 
-- **RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts** [![arXiv](https://img.shields.io/badge/arXiv-24.11-red)](https://arxiv.org/abs/2411.15114)
+- **RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts** [![ICML 2025](https://img.shields.io/badge/ICML-25-green)](https://icml.cc/virtual/2025/poster/46519) [![arXiv](https://img.shields.io/badge/arXiv-24.11-red)](https://arxiv.org/abs/2411.15114) [![Code archived](https://img.shields.io/badge/Code-archived-lightgrey)](https://github.com/METR/RE-Bench)
   - **Institution:** METR
   - **Type:** General-purpose system · **Kernel:** `Triton`
 

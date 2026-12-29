@@ -4,9 +4,9 @@
 
 ## 2026
 
-- **REPAIR: Learning What to Optimize for Efficient Ascend Kernels** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=hn8g8PZY5F)
+- **REPAIR: Learning What to Optimize for Efficient Ascend Kernels** [![Withdrawn](https://img.shields.io/badge/OpenReview-withdrawn-lightgrey)](https://openreview.net/forum?id=hn8g8PZY5F)
   - **Type:** Trained model · **Hardware:** Ascend · **Benchmark:** MultiKernelBench
-- **AscendAgent: Evolving Context to Fit the Harness in CANN Kernel Optimization** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=gtuspdBfQo)
+- **AscendAgent: Evolving Context to Fit the Harness in CANN Kernel Optimization** [![Withdrawn](https://img.shields.io/badge/OpenReview-withdrawn-lightgrey)](https://openreview.net/forum?id=gtuspdBfQo)
   - **Type:** Search & evolution · **Hardware:** NVIDIA, Ascend · **Benchmark:** CANN-Bench, KernelBench, MultiKernelBench, TritonBench
 - **Hawk: Harnessing Hardware-Aware Knowledge for High-Performance NPU Kernel Generation** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.01590)
   - **Institution:** Sun Yat-sen University, GBA National Technology Innovation Center, Peng Cheng Laboratory

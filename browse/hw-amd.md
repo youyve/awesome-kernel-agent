@@ -1,33 +1,50 @@
 # Hardware: AMD
 
-[← README](../README.md) · 33 entries, newest first
+[← README](../README.md) · 41 entries, newest first
 
 ## 2026
 
+- **RACER2: Proving AI Kernels Equivalent Across Hardware Vendors** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.32508)
+  - **Institution:** Northeastern University, Amazon
+  - **Type:** Tool · **Kernel:** `PTX` `AMDGPU LLVM IR` `NISA MLIR` · **Hardware:** NVIDIA, AMD, AWS Neuron · **Benchmark:** KernelBench
+- **Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.14258) [![Stars](https://img.shields.io/github/stars/francois141/revolta)](https://github.com/francois141/revolta)
+  - **Institution:** Stanford University, EPFL
+  - **Type:** Tool · **Kernel:** `PTX` `AMDGPU ISA` `NKI` · **Hardware:** NVIDIA, AMD, AWS Neuron
+- **WeaveProfiler: Automated Intra-Kernel GPU Profiling for Modern AI Workloads** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.06990) [![Stars](https://img.shields.io/github/stars/ziyuhuang123/WeaveProfiler)](https://github.com/ziyuhuang123/WeaveProfiler)
+  - **Institution:** Shanghai Jiao Tong University, Fudan University, Lenovo, Shanghai TokMach Technology
+  - **Type:** Tool · **Kernel:** `CUDA` `HIP` `Triton` `CuTe` · **Hardware:** NVIDIA, AMD
+- **Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.15895) [![Blog](https://img.shields.io/badge/Blog-Gimlet_Labs-blue)](https://gimletlabs.ai/blog/beyond-speedups-agentic-kernel-generation)
+  - **Institution:** Gimlet Labs
+  - **Type:** Empirical study · **Kernel:** `HIP` · **Hardware:** NVIDIA, AMD · **Benchmark:** KernelBench
 - **LARK: Lean-Assisted Reasoning for LLM-Generated GPU Kernels** [![arXiv](https://img.shields.io/badge/arXiv-26.11-red)](https://arxiv.org/abs/2611.02028)
   - **Institution:** Imperial College London, University of Cambridge, Quettaflop AI, University of Edinburgh, EPFL
   - **Type:** Tool · **Kernel:** `PTX` `CUDA` `HIP` · **Hardware:** NVIDIA, AMD · **Benchmark:** KernelCraft
 - **Migrating a Legacy Scientific Application with an AI Coding Agent: NICAM from Fortran to Kokkos** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.41313)
   - **Institution:** University of Tokyo, National Institute for Environmental Studies
   - **Type:** Application · **Kernel:** `Kokkos` · **Hardware:** NVIDIA, AMD
-- **Evolving Agent Teams** [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-26-green)](https://arxiv.org/abs/2610.36848) [![Stars](https://img.shields.io/github/stars/caoshiyi/EAT)](https://github.com/caoshiyi/EAT) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/caoshiyi/eat-kernels)
+- **Evolving Agent Teams** [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-26-green)](https://neurips.cc/virtual/2026/loc/atlanta/poster/153181) [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.36848) [![Stars](https://img.shields.io/github/stars/caoshiyi/EAT)](https://github.com/caoshiyi/EAT) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/caoshiyi/eat-kernels)
   - **Institution:** UC Berkeley
   - **Type:** General-purpose system · **Kernel:** `CUDA` `CuTe` `HIP` · **Hardware:** NVIDIA, AMD, Apple · **Benchmark:** FlashInfer-Bench
+- **Auto-KForge: Agentic Kernel Generation for Heterogeneous AI Accelerators** [![MICRO Workshop 2026](https://img.shields.io/badge/MICRO_Workshop-26-green)](https://arxiv.org/abs/2612.25255)
+  - **Institution:** Gimlet Labs
+  - **Type:** Agentic workflow · **Kernel:** `HIP` · **Hardware:** NVIDIA, AMD · **Benchmark:** KernelBench
 - **HPCAgent-Bench: A Framework for Sound Benchmarking of Code-Optimizing Agents, Harnesses, and Skills** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.20673) [![Stars](https://img.shields.io/github/stars/spcl/HPCAgent-Bench)](https://github.com/spcl/HPCAgent-Bench)
   - **Institution:** ETH Zurich, Institute of High Performance Computing (A\*STAR)
   - **Type:** Benchmark · **Hardware:** NVIDIA, AMD
 - **TileCas: Cascading Kernel Development Across Programming Abstractions** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.14740) [![Stars](https://img.shields.io/github/stars/TongmingLAIC/tilecas)](https://github.com/TongmingLAIC/tilecas)
   - **Institution:** Fudan University, University of Texas at Dallas, Peking University, Beijing Tongming Lake Information Technology Application Innovation Center
   - **Type:** Agentic workflow · **Kernel:** `TileLang` `Ascend C` `HIP` · **Hardware:** AMD, Ascend · **Benchmark:** KernelBench
-- **KREX** [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.30057)
-  - *Runtime for interference-controlled kernel benchmarking on shared GPUs.*
+- **Agentic Kernel Library for ROCm (AKLR)** [![Stars](https://img.shields.io/github/stars/AMD-AGI/AKLR)](https://github.com/AMD-AGI/AKLR)
+  - *ROCm inference library with a harness for agents to submit kernels for correctness checks and timing against AITER before deployment.*
+  - **Institution:** AMD
+  - **Type:** Tool · **Hardware:** AMD
+- **KREX: Concurrent Kernel Benchmarking on Shared GPUs via Region-Granular Exclusivity** [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.30057)
   - **Institution:** Hong Kong University of Science and Technology, Alibaba
   - **Type:** Tool · **Hardware:** NVIDIA, AMD
-- **Xtrace** [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.28769) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://g-watch.github.io) [![Artifacts](https://img.shields.io/badge/Artifacts-g--watch.github.io-lightgrey)](https://g-watch.github.io/en/open-traces)
-  - *Binary-instrumentation tracing infrastructure with GPU kernel-agent case studies.*
+- **Xtrace: High-Fidelity GPU Intra-Kernel Tracing via Binary-Level Instruction Splicing** [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.28769) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://g-watch.github.io/) [![Artifacts](https://img.shields.io/badge/Artifacts-g--watch.github.io-lightgrey)](https://g-watch.github.io/en/open-traces/)
   - **Institution:** National University of Singapore, Meta
   - **Type:** Tool · **Hardware:** NVIDIA, AMD
-- **Seeing Sparsity: Pattern-Guided Agents for Hardware-Adaptive SpMV Optimization** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=tDhF7c1KMz)
+- **Seeing Sparsity: Pattern-Guided Agents for Hardware-Adaptive SpMV Optimization** [![ICLR 2027](https://img.shields.io/badge/ICLR-27-green)](https://openreview.net/forum?id=tDhF7c1KMz)
   - **Type:** Trained model · **Hardware:** NVIDIA, AMD
 - **AsmEvo: Agentic Assembly-Level Optimization of AMD GPU Kernels with Functional Equivalence Verification** [![arXiv](https://img.shields.io/badge/arXiv-26.08-red)](https://arxiv.org/abs/2608.20711)
   - **Institution:** AMD, Southern University of Science and Technology
@@ -35,26 +52,29 @@
 - **SHADB: From Custom-Fit to Portable: Bridging the Gap Between Synthesized and Engineered GPU Query Execution** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.07632) [![Stars](https://img.shields.io/gitlab/stars/dislab%2FSHADB?gitlab_url=https%3A%2F%2Fgitlab.eurecom.fr)](https://gitlab.eurecom.fr/dislab/SHADB)
   - **Institution:** EURECOM
   - **Type:** Agentic workflow · **Kernel:** `CUDA` `HIP` · **Hardware:** NVIDIA, AMD
-- **GEAK v4** [![Stars](https://img.shields.io/github/stars/AMD-AGI/GEAK)](https://github.com/AMD-AGI/GEAK) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://rocm.docs.amd.com/projects/geak/en/latest) [![Blog](https://img.shields.io/badge/Blog-AMD-blue)](https://www.amd.com/en/developer/resources/technical-articles/2026/geak-v4.html)
+- **GEAK v4** [![Stars](https://img.shields.io/github/stars/AMD-AGI/GEAK)](https://github.com/AMD-AGI/GEAK) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://rocm.docs.amd.com/projects/geak/en/latest/) [![Blog](https://img.shields.io/badge/Blog-AMD-blue)](https://www.amd.com/en/developer/resources/technical-articles/2026/geak-v4.html)
   - *AMD's multi-agent kernel optimizer spans HIP, Triton, FlyDSL, TileLang and Composable Kernel.*
   - **Institution:** AMD-AGI
   - **Type:** Open-source / industry system · **Kernel:** `HIP` `Triton` `FlyDSL` `TileLang` `Composable Kernel` · **Hardware:** AMD
 - **Kernel Forge: An Agent Harness for LLM-based Generation and Optimization of CUDA Kernels** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.24762) [![Stars](https://img.shields.io/github/stars/TheJoshBrod/KernelForge)](https://github.com/TheJoshBrod/KernelForge)
   - **Institution:** University of Michigan
   - **Type:** Search & evolution · **Kernel:** `CUDA` `Triton` · **Hardware:** NVIDIA, AMD
-- **Atrex Kernel Agent (AKA): Are LLM-Generated GPU Kernels Production-Ready? A Trace-Driven Benchmark and Optimization Agent** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.14541) [![Stars](https://img.shields.io/github/stars/alibaba/atrex-kernel-agent)](https://github.com/alibaba/atrex-kernel-agent) [![Release notes](https://img.shields.io/badge/Release-Notes-blue)](https://github.com/alibaba/atrex-kernel-agent/releases/tag/v0.3.0)
+- **Atrex Kernel Agent (AKA): Are LLM-Generated GPU Kernels Production-Ready? A Trace-Driven Benchmark and Optimization Agent** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.14541) [![Code unavailable](https://img.shields.io/badge/Code-unavailable-lightgrey)](https://github.com/alibaba/atrex-kernel-agent)
   - **Institution:** ATREX Team, Alibaba Group
   - **Type:** Agentic workflow · **Kernel:** `FlyDSL` `Triton` `CUDA` `Gluon` `CUTLASS` `CuTe` `TileLang` · **Hardware:** NVIDIA, AMD, T-Head PPU
-- **AgentKernelArena: Generalization-Aware Benchmarking of GPU Kernel Optimization Agents** [![arXiv](https://img.shields.io/badge/arXiv-26.05-red)](https://arxiv.org/abs/2605.16819) [![Stars](https://img.shields.io/github/stars/AMD-AGI/AgentKernelArena)](https://github.com/AMD-AGI/AgentKernelArena)
+- **From Human Guidance to Autonomy: Agent Skill System for End-to-End LLM Deployment on Spatial NPUs** [![ISCA Workshop 2026](https://img.shields.io/badge/ISCA_Workshop-26-green)](https://arxiv.org/abs/2606.07586)
+  - **Institution:** Cornell University, AMD
+  - **Type:** Application · **Kernel:** `MLIR-AIR` · **Hardware:** AMD
+- **AgentKernelArena: Benchmarking Performance and Generalization of AI Coding Agents on GPU Kernels Optimization** [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-26-green)](https://neurips.cc/virtual/2026/loc/paris/poster/139376) [![arXiv](https://img.shields.io/badge/arXiv-26.05-red)](https://arxiv.org/abs/2605.16819) [![Stars](https://img.shields.io/github/stars/AMD-AGI/AgentKernelArena)](https://github.com/AMD-AGI/AgentKernelArena)
   - **Institution:** AMD
   - **Type:** Benchmark · **Kernel:** `HIP` `Triton` · **Hardware:** AMD
-- **AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization** [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.12471) [![Stars](https://img.shields.io/github/stars/AMD-AGI/AMDKernelVault)](https://github.com/AMD-AGI/AMDKernelVault) [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/amd/AIG-Datasets)
+- **AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization** [![EMNLP Findings 2026](https://img.shields.io/badge/EMNLP_Findings-26-green)](https://aclanthology.org/2026.findings-emnlp.1493/) [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.12471) [![Stars](https://img.shields.io/github/stars/AMD-AGI/AMDKernelVault)](https://github.com/AMD-AGI/AMDKernelVault) [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/amd/AIG-Datasets)
   - **Institution:** AMD
   - **Type:** Trained model · **Kernel:** `HIP` `Triton` · **Hardware:** AMD · **Benchmark:** KernelBench, TritonBench
 - **Kernel Contracts: A Specification Language for ML Kernel Correctness Across Heterogeneous Silicon** [![arXiv](https://img.shields.io/badge/arXiv-26.04-red)](https://arxiv.org/abs/2604.22032) [![Stars](https://img.shields.io/github/stars/cv700/ashiba-verify)](https://github.com/cv700/ashiba-verify)
   - **Institution:** Ashiba Research
   - **Type:** Tool · **Hardware:** NVIDIA, AMD, Apple
-- **Ave: Guiding Agentic GPU Optimization Using Data-Flow Invariants** [![SOSP 2026](https://img.shields.io/badge/SOSP-26-green)](https://arxiv.org/abs/2604.18616)
+- **Ave: Guiding Agentic GPU Optimization Using Data-Flow Invariants** [![SOSP 2026](https://img.shields.io/badge/SOSP-26-green)](https://arxiv.org/abs/2604.18616) [![Stars](https://img.shields.io/github/stars/causalflow-ai/avelang)](https://github.com/causalflow-ai/avelang)
   - **Institution:** CausalFlow, Hong Kong University of Science and Technology, University of Chinese Academy of Sciences, UC Riverside, Tsinghua University, Stanford University
   - **Type:** Agentic workflow · **Kernel:** `HIP` · **Hardware:** AMD · **Benchmark:** KernelBench
 - **Record-Remix-Replay: Hierarchical GPU Kernel Optimization using Evolutionary Search** [![arXiv](https://img.shields.io/badge/arXiv-26.04-red)](https://arxiv.org/abs/2604.11109) [![Stars](https://img.shields.io/github/stars/llnl/Mneme)](https://github.com/llnl/Mneme)
@@ -64,16 +84,20 @@
   - *Multi-agent inference optimization across serving settings, framework source, and generated GPU kernels, with independent end-to-end measurement and a reusable recipe knowledge base.*
   - **Institution:** AMD
   - **Type:** Open-source / industry system · **Kernel:** `HIP` `Triton` `FlyDSL` · **Hardware:** AMD
-- **KernelCraft: Benchmarking for Agentic Close-to-Metal Kernel Generation on Emerging Hardware** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/nie26c.html) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://kernelcraft-cam.github.io)
+- **KernelCraft: Benchmarking for Agentic Close-to-Metal Kernel Generation on Emerging Hardware** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/nie26c.html) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://kernelcraft-cam.github.io/)
   - **Institution:** University of Cambridge, Imperial College London, AMD, University of Edinburgh
   - **Type:** Benchmark · **Kernel:** `Assembly` · **Hardware:** NVIDIA, AMD, Google TPU, RISC-V, Research accelerators
 - **Apex** [![Stars](https://img.shields.io/github/stars/AMD-AGI/Apex)](https://github.com/AMD-AGI/Apex)
-  - *Agent harness (Claude Code/Codex/Cursor Agent backends) that iterates HIP/Triton kernels against a compile+correctness+speedup grader across 12 LLM-serving kernel types (flash attn, MoE, GEMM, RoPE, K.*
+  - *Apex profiles LLM serving workloads on AMD GPUs and uses coding agents to optimize bottleneck kernels, checking compilation, correctness and speedup.*
   - **Institution:** AMD
   - **Type:** Open-source / industry system · **Kernel:** `HIP` `Triton` · **Hardware:** AMD
-- **TTT-Discover: Learning to Discover at Test Time** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/yuksekgonul26a.html) [![Stars](https://img.shields.io/github/stars/test-time-training/discover)](https://github.com/test-time-training/discover) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://test-time-training.github.io/discover)
+- **TTT-Discover: Learning to Discover at Test Time** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/yuksekgonul26a.html) [![Stars](https://img.shields.io/github/stars/test-time-training/discover)](https://github.com/test-time-training/discover) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://test-time-training.github.io/discover/)
   - **Institution:** Stanford University, UC San Diego, Together AI, Astera Institute, NVIDIA
   - **Type:** General-purpose system · **Hardware:** NVIDIA, AMD
+- **Magpie** [![Stars](https://img.shields.io/github/stars/AMD-AGI/Magpie)](https://github.com/AMD-AGI/Magpie)
+  - *An MCP server lets agents check correctness, compare runtimes, and profile GPU kernels through ROCm and NVIDIA tooling.*
+  - **Institution:** AMD
+  - **Type:** Tool · **Kernel:** `HIP` `CUDA` · **Hardware:** AMD, NVIDIA
 - **GEAK-Triton v2** [![Stars](https://img.shields.io/github/stars/AMD-AGI/GEAK)](https://github.com/AMD-AGI/GEAK) [![Blog](https://img.shields.io/badge/Blog-AMD-blue)](https://rocm.blogs.amd.com/artificial-intelligence/geak-agents-family/README.html)
   - *Extension of the GEAK family for AMD GPUs.*
   - **Institution:** AMD-AGI
@@ -88,10 +112,10 @@
 - **PEAK: A Performance Engineering AI-Assistant for GPU Kernels Powered by Natural Language Transformations** [![arXiv](https://img.shields.io/badge/arXiv-25.12-red)](https://arxiv.org/abs/2512.19018)
   - **Institution:** Stanford University, Microsoft Research
   - **Type:** Agentic workflow · **Kernel:** `CUDA` `HIP` · **Hardware:** NVIDIA, AMD
-- **TritonForge: Profiling-Guided Framework for Automated Triton Kernel Optimization** [![ICSE Workshop 2026](https://img.shields.io/badge/ICSE_Workshop-26-green)](https://arxiv.org/abs/2512.09196) [![Stars](https://img.shields.io/github/stars/RLsys-Foundation/TritonForge)](https://github.com/RLsys-Foundation/TritonForge)
+- **TritonForge: Profiling-Guided Framework for Automated Triton Kernel Optimization** [![ICSE Workshop 2026](https://img.shields.io/badge/ICSE_Workshop-26-green)](https://conf.researchr.org/details/icse-2026/llm4code-2026-papers/17/TritonForge-Profiling-Guided-Framework-for-Automated-Triton-Kernel-Optimization) [![arXiv](https://img.shields.io/badge/arXiv-25.12-red)](https://arxiv.org/abs/2512.09196) [![Stars](https://img.shields.io/github/stars/RLsys-Foundation/TritonForge)](https://github.com/RLsys-Foundation/TritonForge)
   - **Institution:** RLsys Foundation
   - **Type:** Trained model · **Kernel:** `Triton` · **Hardware:** NVIDIA, AMD · **Benchmark:** TritonBench
-- **KForge: A Multi-Agent System for Cross-Platform Kernel Synthesis** [![ICML Workshop 2026](https://img.shields.io/badge/ICML_Workshop-26-green)](https://arxiv.org/abs/2606.02963)
+- **KForge: LLM-Driven Cross-Platform Kernel Generation for AI Accelerators** [![ISCA Workshop 2026](https://img.shields.io/badge/ISCA_Workshop-26-green)](https://arxiv.org/abs/2606.02963)
   - **Institution:** Gimlet Labs
   - **Type:** Agentic workflow · **Kernel:** `Triton` `CUDA` `CUTLASS` `HIP` `SYCL` `Metal` · **Hardware:** NVIDIA, AMD, Intel, Apple · **Benchmark:** KernelBench
 - **Opal: A Modular Framework for Optimizing Performance using Analytics and LLMs** [![arXiv](https://img.shields.io/badge/arXiv-25.10-red)](https://arxiv.org/abs/2510.00932)
@@ -107,7 +131,7 @@
   - *Profiling-guided LLM framework for AMD GPUs.*
   - **Institution:** AMD Research
   - **Type:** Open-source / industry system · **Kernel:** `HIP` `Triton` · **Hardware:** AMD
-- **QiMeng-Xpiler: Transcompiling Tensor Programs for Deep Learning Systems with a Neural-Symbolic Approach** [![OSDI 2025](https://img.shields.io/badge/OSDI-25-green)](https://arxiv.org/abs/2505.02146)
+- **QiMeng-Xpiler: Transcompiling Tensor Programs for Deep Learning Systems with a Neural-Symbolic Approach** [![OSDI 2025](https://img.shields.io/badge/OSDI-25-green)](https://www.usenix.org/conference/osdi25/presentation/dong) [![arXiv](https://img.shields.io/badge/arXiv-25.05-red)](https://arxiv.org/abs/2505.02146) [![Stars](https://img.shields.io/github/stars/QiMeng-IPRC/QiMeng-Xpiler)](https://github.com/QiMeng-IPRC/QiMeng-Xpiler)
   - **Institution:** Institute of Computing Technology (CAS), University of Science and Technology of China, Cambricon
   - **Type:** Agentic workflow · **Kernel:** `CUDA` `HIP` · **Hardware:** NVIDIA, AMD, CPU, Cambricon
 - **IntelliKit** [![Stars](https://img.shields.io/github/stars/AMDResearch/intellikit)](https://github.com/AMDResearch/intellikit)

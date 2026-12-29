@@ -1,9 +1,19 @@
 # Benchmark: SOL-ExecBench
 
-[← README](../README.md) · 14 entries, newest first
+[← README](../README.md) · 19 entries, newest first
 
 ## 2026
 
+- **Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.37458)
+  - **Institution:** Trinity College Dublin
+  - **Type:** Search & evolution · **Kernel:** `CUDA` · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench
+- **Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.06798)
+  - **Institution:** NVIDIA
+  - **Type:** Empirical study · **Kernel:** `CUDA` · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench, FlashInfer-Bench, CUDABench
+- **EvoInf-EvoKernel** [![Stars](https://img.shields.io/github/stars/infinigence/EvoInf-EvoKernel)](https://github.com/infinigence/EvoInf-EvoKernel)
+  - *Coordinates coding agents in isolated workspaces, shares GPU access and tracks the best measured kernel across agent handoffs.*
+  - **Institution:** Infinigence
+  - **Type:** Open-source / industry system · **Kernel:** `Triton` `TileLang` `CuTe` `CUDA` `PTX` · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench
 - **CompoundingKernel: Self-Improving from Zero to First** [![arXiv](https://img.shields.io/badge/arXiv-26.11-red)](https://arxiv.org/abs/2611.19230) [![Artifacts](https://img.shields.io/badge/Artifacts-HuggingFace-lightgrey)](https://huggingface.co/spaces/QianQu/CompoundingKernel-Explorer)
   - **Institution:** Amazon
   - **Type:** Search & evolution · **Kernel:** `CUDA` `CuTe` `Triton` · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench
@@ -22,7 +32,7 @@
 - **VibeKernel: Long-Horizon GPU Kernel Optimization with General-Purpose Coding Agents** [![NeurIPS Workshop 2026](https://img.shields.io/badge/NeurIPS_Workshop-26-green)](https://openreview.net/forum?id=WIihTnl976)
   - **Institution:** ETH Zurich
   - **Type:** Agentic workflow · **Kernel:** `Triton` · **Hardware:** NVIDIA · **Benchmark:** FlashInfer-Bench, SOL-ExecBench
-- **Stateless Language Agents: Scaling Long-Horizon Automated Research** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.07625) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://github.com/Alex-q-z/stateless-language-agents)
+- **Stateless Language Agents: Scaling Long-Horizon Automated Research** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.07625) [![Stars](https://img.shields.io/github/stars/Alex-q-z/stateless-language-agents)](https://github.com/Alex-q-z/stateless-language-agents)
   - **Institution:** Stanford University, Carnegie Mellon University, University of Washington, SambaNova Systems, UC Berkeley
   - **Type:** General-purpose system · **Kernel:** `Triton` · **Benchmark:** SOL-ExecBench
 - **ForgeKernel: Self-Evolving Kernels Catching and Surpassing Experts and Agents** [![arXiv](https://img.shields.io/badge/arXiv-26.11-red)](https://arxiv.org/abs/2611.04998) [![Stars](https://img.shields.io/github/stars/OpenBMB/ForgeKernel)](https://github.com/OpenBMB/ForgeKernel)
@@ -30,19 +40,25 @@
   - **Type:** Agentic workflow · **Kernel:** `CUDA` `CuTe` · **Hardware:** NVIDIA, Ascend · **Benchmark:** CANN-Bench, SOL-ExecBench, FlashInfer-Bench
 - **BeliefOPT: Recursive Self-Evolving Agents for Autonomous Research** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=8tlQHDNJxM)
   - **Type:** Agentic workflow · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench
-- **Structure Before Tuning: Decoupling Structural Search and Local Optimization for LLM-Generated GPU Kernels** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=zUPEDRs09x)
+- **DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck** [![ICLR 2027](https://img.shields.io/badge/ICLR-27-green)](https://openreview.net/forum?id=8ToDSnOfqT&noteId=VN1y7uuntr) [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.17184) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://duodiscover.github.io/) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/FlashML-org/FreeToken/pull/619)
+  - **Institution:** Google, UC Berkeley, Stanford University
+  - **Type:** General-purpose system · **Hardware:** NVIDIA, Google TPU · **Benchmark:** SOL-ExecBench, FA4, JAXBench, TPU-Inference
+- **Structure Before Tuning: Two-Stage Search for LLM-Generated GPU Kernels** [![ICLR 2027](https://img.shields.io/badge/ICLR-27-green)](https://openreview.net/forum?id=zUPEDRs09x)
   - **Type:** Search & evolution · **Hardware:** NVIDIA · **Benchmark:** FlashInfer-Bench, SOL-ExecBench
 - **KernelArc: A Multi-Agent Framework for GPU Kernel Optimization** [![arXiv](https://img.shields.io/badge/arXiv-26.08-red)](https://arxiv.org/abs/2608.17071)
   - **Institution:** AI Labs, imec
   - **Type:** Search & evolution · **Kernel:** `CUDA` `PTX` `Triton` `CUTLASS` · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench
+- **KDA: Kernel Design Agents** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.38337) [![Stars](https://img.shields.io/github/stars/NVlabs/kda)](https://github.com/NVlabs/kda)
+  - **Institution:** Nunchux, Carnegie Mellon University, NVIDIA, MIT, RadixArk, Databricks, Nebius, University of Washington
+  - **Type:** Agentic workflow · **Kernel:** `CUDA` `CuTe` · **Hardware:** NVIDIA · **Benchmark:** FlashInfer-Bench, SOL-ExecBench
 - **Cursor Multi-Agent Kernel Optimization** [![Blog](https://img.shields.io/badge/Blog-Cursor-blue)](https://cursor.com/blog/multi-agent-kernels) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/anysphere/kernel-optimization-results)
-  - *Planner + autonomous parallel workers optimized 235 kernels from 124+ open-source models (CUDA C w/ inline PTX and CuTe DSL) on 27x Blackwell B200 over 3 weeks using NVIDIA's SOL-ExecBench test-debug-.*
+  - *A planner coordinated parallel agents to optimize 235 kernels from over 124 open-source models on 27 NVIDIA B200 GPUs using SOL-ExecBench.*
   - **Institution:** Cursor, NVIDIA
   - **Type:** Open-source / industry system · **Kernel:** `CUDA` `CUTLASS` `CuTe` `PTX` · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench
-- **SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits** [![arXiv](https://img.shields.io/badge/arXiv-26.03-red)](https://arxiv.org/abs/2603.19173) [![Stars](https://img.shields.io/github/stars/NVIDIA/SOL-ExecBench)](https://github.com/NVIDIA/SOL-ExecBench) [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/nvidia/SOL-ExecBench) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://research.nvidia.com/benchmarks/sol-execbench)
+- **SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits** [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-26-green)](https://neurips.cc/virtual/2026/loc/atlanta/poster/139395) [![arXiv](https://img.shields.io/badge/arXiv-26.03-red)](https://arxiv.org/abs/2603.19173) [![Stars](https://img.shields.io/github/stars/NVIDIA/SOL-ExecBench)](https://github.com/NVIDIA/SOL-ExecBench) [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/nvidia/SOL-ExecBench) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://research.nvidia.com/benchmarks/sol-execbench)
   - **Institution:** NVIDIA
   - **Type:** Benchmark · **Kernel:** `CUDA` · **Hardware:** NVIDIA
-- **AKO / AKO4ALL** [![Stars](https://img.shields.io/github/stars/TongmingLAIC/AKO4ALL)](https://github.com/TongmingLAIC/AKO4ALL) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://tongminglaic.github.io/AKO)
+- **AKO / AKO4ALL** [![Stars](https://img.shields.io/github/stars/TongmingLAIC/AKO4ALL)](https://github.com/TongmingLAIC/AKO4ALL) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://tongminglaic.github.io/AKO/)
   - *Generic coding-agent harness for kernel optimization.*
   - **Institution:** TLAIC
   - **Type:** Open-source / industry system · **Kernel:** `Triton` `CUDA` `TileLang` · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench

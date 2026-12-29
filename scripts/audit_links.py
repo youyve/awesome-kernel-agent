@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import time
 from collections import Counter, defaultdict
@@ -19,14 +20,14 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
 
 import yaml
 
 
 ROOT = Path(__file__).resolve().parents[1]
-LINK_TYPES = ("paper", "code", "model", "dataset", "project", "blog", "artifacts")
+LINK_TYPES = ("paper", "venue_url", "code", "model", "dataset", "project", "blog", "artifacts")
 DATA = ROOT / "data" / "entries.yaml"
 USER_AGENT = "awesome-kernel-agent-link-audit/3 (+https://github.com/youyve/awesome-kernel-agent)"
 
@@ -42,7 +43,9 @@ def load_entries(path: Path = DATA) -> list[dict[str, object]]:
     return [entry for entry in _sequence(data.get("entries")) if isinstance(entry, Mapping)]
 
 
-def collect_urls(entries: Sequence[Mapping[str, object]]) -> dict[str, list[dict[str, str]]]:
+def collect_urls(
+    entries: Sequence[Mapping[str, object]], documents: Sequence[Path] = ()
+) -> dict[str, list[dict[str, str]]]:
     usages: dict[str, list[dict[str, str]]] = defaultdict(list)
     for entry in entries:
         entry_id = str(entry.get("id"))
@@ -50,6 +53,13 @@ def collect_urls(entries: Sequence[Mapping[str, object]]) -> dict[str, list[dict
             url = entry.get(link_type)
             if isinstance(url, str) and url:
                 usages[url].append({"entry_id": entry_id, "type": link_type})
+    # README includes all generated badges and the hand-curated resource lists.
+    for path in documents:
+        body = path.read_text(encoding="utf-8")
+        links = re.findall(r"\]\((https?://[^)\s]+)\)", body)
+        links.extend(re.findall(r"(?m)^\s*url\s*=\s*\{(https?://[^}\s]+)\}", body))
+        for url in dict.fromkeys(links):
+            usages[url].append({"document": path.name, "type": "markdown"})
     return dict(usages)
 
 
@@ -108,6 +118,18 @@ def check_url(url: str, timeout: float = 15.0, retries: int = 2) -> dict[str, ob
                 # GET before classifying a URL as broken.
                 status_code, final_url = _request(url, "GET", timeout)
             if 200 <= status_code < 400:
+                destination = urlparse(urljoin(url, final_url))
+                if (
+                    destination.hostname in {"openreview.net", "www.openreview.net"}
+                    and destination.path.rstrip("/") == "/challenge"
+                ):
+                    return {
+                        "url": url,
+                        "status": "unknown",
+                        "http_status": status_code,
+                        "final_url": final_url,
+                        "error": "OpenReview requires browser verification and the target could not be checked.",
+                    }
                 github_repo = _github_repo(final_url)
                 archived = _github_archived(final_url, timeout) if github_repo else None
                 archive_status = (
@@ -147,8 +169,10 @@ def check_url(url: str, timeout: float = 15.0, retries: int = 2) -> dict[str, ob
     }
 
 
-def run_audit(entries: Sequence[Mapping[str, object]], workers: int, timeout: float) -> dict[str, object]:
-    usages = collect_urls(entries)
+def run_audit(
+    entries: Sequence[Mapping[str, object]], workers: int, timeout: float, documents: Sequence[Path] = ()
+) -> dict[str, object]:
+    usages = collect_urls(entries, documents)
     results: list[dict[str, object]] = []
     with ThreadPoolExecutor(max_workers=workers) as executor:
         futures = {executor.submit(check_url, url, timeout): url for url in sorted(usages)}
@@ -180,7 +204,8 @@ def main() -> int:
     if not 1 <= args.workers <= 16:
         parser.error("--workers must be between 1 and 16")
 
-    report = run_audit(load_entries(), args.workers, args.timeout)
+    documents = [ROOT / "README.md", *sorted(ROOT.glob("20??-in-review.md"))]
+    report = run_audit(load_entries(), args.workers, args.timeout, documents)
     output = json.dumps(report, indent=2, ensure_ascii=False) + "\n"
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)

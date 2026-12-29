@@ -2,15 +2,442 @@
 # One entry per paper, system, or benchmark. Run `python3 scripts/build_readme.py` after editing.
 # Field reference: CONTRIBUTING.md.
 entries:
+- id: c2a-kernel-bench
+  name: C2A-Kernel-Bench
+  title: 'C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration'
+  type: benchmark
+  date: '2026-12-28'
+  paper: https://arxiv.org/abs/2612.44332
+  code: https://github.com/TinyTigerPan/C2A-Kernel-Bench
+  project: https://tinytigerpan.github.io/c2a-kernel-bench-web/
+  institution: [Zhejiang University, University of Chinese Academy of Sciences]
+  kernel: [Ascend C]
+  hardware: [Ascend]
+- id: fastrsi
+  name: FastRSI
+  title: 'FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines'
+  type: application
+  date: '2026-12-28'
+  paper: https://arxiv.org/abs/2612.45300
+  institution: [Alibaba Group]
+  kernel: [Triton]
+  hardware: [NVIDIA]
+- id: vibe-lcao-dft
+  name: Vibe-LCAO-DFT
+  title: 'Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent'
+  type: application
+  date: '2026-12-28'
+  paper: https://arxiv.org/abs/2612.44744
+  institution: [Tohoku University, Preferred Networks Inc.]
+  kernel: [CUDA]
+  hardware: [NVIDIA]
+- id: supacoder
+  name: SUPACODER
+  title: 'SUPACODER: A Biren GPU Kernel Agent with Execution-Feedback Reinforcement Learning'
+  type: trained
+  date: '2026-12-26'
+  paper: https://arxiv.org/abs/2612.42596
+  institution: [Biren Technology]
+  kernel: [SUPA T-Mode]
+  hardware: [Biren]
+- id: lightspeed
+  name: Lightspeed
+  title: 'Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization'
+  type: search
+  date: '2026-12-22'
+  paper: https://arxiv.org/abs/2612.37458
+  institution: [Trinity College Dublin]
+  kernel: [CUDA]
+  hardware: [NVIDIA]
+  benchmarks: [SOL-ExecBench]
+- id: rsi-kernel
+  name: RSI-Kernel
+  title: 'Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization'
+  type: search
+  date: '2026-12-20'
+  paper: https://arxiv.org/abs/2612.33075
+  project: https://tasselszcx.github.io/RSI-Kernel/
+  institution: [Meituan, Imperial College London]
+- id: racer2
+  name: RACER2
+  title: 'RACER2: Proving AI Kernels Equivalent Across Hardware Vendors'
+  type: tool
+  date: '2026-12-19'
+  paper: https://arxiv.org/abs/2612.32508
+  institution: [Northeastern University, Amazon]
+  kernel: [PTX, AMDGPU LLVM IR, NISA MLIR]
+  hardware: [NVIDIA, AMD, AWS Neuron]
+  benchmarks: [KernelBench]
+- id: assay
+  name: Assay
+  title: 'Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput'
+  type: application
+  date: '2026-12-19'
+  paper: https://arxiv.org/abs/2612.31832
+  institution: [Trinity College Dublin]
+  kernel: [Triton, CUDA]
+  hardware: [NVIDIA]
+- id: agen-compiler
+  name: AGEN-Compiler
+  title: 'AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators'
+  type: general
+  date: '2026-12-18'
+  paper: https://arxiv.org/abs/2612.29913
+  institution: [Stanford University, NVIDIA]
+  kernel: [NKI]
+  hardware: [Research accelerators, AWS Neuron]
+  benchmarks: [NKIBench]
+- id: cuverflo
+  name: CuVerFlo
+  title: 'CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels'
+  type: agentic
+  date: '2026-12-17'
+  venue: ICSE Workshop 2027
+  paper: https://arxiv.org/abs/2612.29125
+  code: https://github.com/meunaught/CuVerFlo
+  institution: [University of Dhaka, BUET, University of Pennsylvania, University of Virginia]
+  kernel: [Rust CUDA]
+  hardware: [NVIDIA]
+  benchmarks: [KernelBench, KernelBench-Verified]
+- id: evoserve
+  name: EvoServe
+  title: 'EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement'
+  type: application
+  date: '2026-12-16'
+  paper: https://arxiv.org/abs/2612.27311
+  institution: [Peking University, Kuaishou Technology]
+  hardware: [NVIDIA]
+- id: kernelrank
+  name: KernelRank
+  title: 'KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU'
+  type: benchmark
+  date: '2026-12-15'
+  paper: https://arxiv.org/abs/2612.24105
+  project: https://kernelrank.github.io/
+  institution: [Zhejiang University, Li Auto, Nankai University, KAUST, HiRun]
+  kernel: [CUDA, Ascend C]
+  hardware: [NVIDIA, T-Head PPU, Ascend]
+- id: veritile
+  name: VeriTile
+  title: 'VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents'
+  type: tool
+  date: '2026-12-15'
+  paper: https://arxiv.org/abs/2612.23724
+  code: https://github.com/VeriInfra-Lab/VeriTile
+  institution: [ETH Zurich, Princeton University, University of Toronto]
+  kernel: [Triton]
+  hardware: [NVIDIA]
+  benchmarks: [VeriTileBench]
+- id: rsi-index
+  name: RSI-Index
+  title: 'RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement'
+  type: benchmark
+  date: '2026-12-15'
+  paper: https://arxiv.org/abs/2612.23623
+  code: https://github.com/Novix-Lab/RSI-Index
+  code_status: unavailable
+  project: https://rsi-index.sh/
+  institution: [Novix Lab, University of Hong Kong, Chinese University of Hong Kong, Central South University, Institute of Computing Technology (CAS), University of Chinese Academy of Sciences, Cornell University, Hong Kong University of Science and Technology]
+  kernel: [Triton]
+  hardware: [NVIDIA]
+  benchmarks: [KernelGenBench, KernelBench-Verified, FlashInfer-Bench]
+- id: meako
+  name: MEAKO
+  title: 'Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization'
+  type: agentic
+  date: '2026-12-14'
+  paper: https://arxiv.org/abs/2612.23217
+  institution: [Carnegie Mellon University]
+  kernel: [Triton]
+  hardware: [NVIDIA]
+  benchmarks: [KernelBench, TritonBench]
+- id: kernelfuser
+  name: KernelFuser
+  title: 'KernelFuser: Automating Kernel Fusion with LLM Agents'
+  type: agentic
+  date: '2026-12-14'
+  paper: https://arxiv.org/abs/2612.21258
+  code: https://github.com/WenbinWang12/KernelFuser
+  project: https://wenbinwang12.github.io/KernelFuser/
+  artifacts: https://github.com/facebookresearch/ads_model_kernel_library
+  institution: [The Ohio State University, Meta]
+  kernel: [Triton, TLX, Helion]
+  hardware: [NVIDIA]
+- id: vitakernels
+  name: VitaKernels
+  title: 'VitaKernels: Unlocking Hidden Speedups in Scientific AI via Agentic GPU Kernel Optimization'
+  type: benchmark
+  date: '2026-12-14'
+  paper: https://arxiv.org/abs/2612.22237
+  code: https://github.com/xinwuye/VitaKernels
+  institution: [University of Hong Kong, AbIntelli, Chinese University of Hong Kong, IDEA, Chinese Academy of Sciences, Fudan University, Alibaba, Tsinghua University]
+  kernel: [Triton, CUDA]
+  hardware: [NVIDIA]
+- id: cuda-xray
+  name: CUDA X-Ray
+  type: tool
+  date: '2026-12-13'
+  code: https://github.com/aktor-lab/cuda-xray
+  kernel: [CUDA]
+  hardware: [NVIDIA]
+  summary: A CLI and coding agent skill that maps GPU hotspots to CUDA source, checks candidate outputs and compares kernel timings.
+- id: dragstrip
+  name: Dragstrip
+  title: 'Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation'
+  type: benchmark
+  date: '2026-12-13'
+  paper: https://arxiv.org/abs/2612.21036
+  institution: [National University of Singapore, Nanyang Technological University, VinUniversity]
+  kernel: [CUDA]
+  hardware: [NVIDIA]
+- id: redrsi-serve
+  name: RedRSI-Serve
+  title: 'RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving'
+  type: application
+  date: '2026-12-11'
+  paper: https://arxiv.org/abs/2612.18163
+  code: https://github.com/redai-studio/RedRSI-Serve
+  project: https://redai-studio.github.io/RedRSI-Serve/
+  institution: [Xiaohongshu, Peking University, Shanghai Jiao Tong University, University of Electronic Science and Technology of China]
+  kernel: [CUDA, Triton]
+  hardware: [NVIDIA, Ascend]
+- id: qimeng-kernelagent
+  name: QiMeng-KernelAgent
+  title: 'QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation'
+  type: agentic
+  date: '2026-12-11'
+  venue: AAAI 2027
+  paper: https://arxiv.org/abs/2612.18369
+  institution: [Institute of Software (CAS), University of Chinese Academy of Sciences, Institute of Computing Technology (CAS)]
+  kernel: [CUDA]
+  hardware: [NVIDIA]
+  benchmarks: [FlashInfer-Bench, KernelBench]
+- id: kcert
+  name: KCert
+  title: 'KCert: A Verified Optimizing Compiler for GPU Kernels'
+  type: tool
+  date: '2026-12-11'
+  paper: https://arxiv.org/abs/2612.18795
+  code: https://github.com/UT-InfraAI/kcert
+  institution: [University of Texas at Austin]
+  kernel: [MLIR]
+  hardware: [NVIDIA]
+  benchmarks: [KernelBench]
+- id: fleetrsi
+  name: FleetRSI
+  title: 'FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation'
+  type: application
+  date: '2026-12-10'
+  paper: https://arxiv.org/abs/2612.16214
+  institution: [Xiaohongshu, Peking University, Shanghai Jiao Tong University]
+  kernel: [Triton, CUDA]
+  hardware: [NVIDIA, Ascend]
+- id: revolta
+  name: Revolta
+  title: 'Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels'
+  type: tool
+  date: '2026-12-09'
+  paper: https://arxiv.org/abs/2612.14258
+  code: https://github.com/francois141/revolta
+  institution: [Stanford University, EPFL]
+  kernel: [PTX, AMDGPU ISA, NKI]
+  hardware: [NVIDIA, AMD, AWS Neuron]
+- id: acemd-engine
+  name: ACEMD Engine
+  title: AI agents write the fastest GPU molecular dynamics engine
+  type: application
+  date: '2026-12-09'
+  paper: https://arxiv.org/abs/2612.15283
+  code: https://github.com/Acellera/acemd-engine
+  institution: [Universitat Pompeu Fabra, ICREA, Acellera Labs]
+  kernel: [CUDA]
+  hardware: [NVIDIA]
+- id: armil
+  name: Armil
+  title: 'Armil: Verifiable Recursive Self-Improvement of AI Infrastructure'
+  type: application
+  date: '2026-12-07'
+  paper: https://arxiv.org/abs/2612.11567
+  project: https://www.armil.cc/
+  artifacts: https://github.com/INTOSYN/aritheia
+  institution: [INTOSYN AI Labs, University of British Columbia, Microsoft, University of Toronto]
+  kernel: [Triton]
+  hardware: [NVIDIA, Google TPU]
+  benchmarks: [VRSI-Bench]
+- id: ascendllm
+  name: AscendLLM
+  title: 'AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization'
+  type: trained
+  date: '2026-12-06'
+  paper: https://arxiv.org/abs/2612.09625
+  project: https://gitcode.com/HuaweiCodeModelTeam/AscendLLM
+  institution: [Huawei]
+  kernel: [Ascend C]
+  hardware: [Ascend]
+  benchmarks: [CANN-Bench]
+- id: weaveprofiler
+  name: WeaveProfiler
+  title: 'WeaveProfiler: Automated Intra-Kernel GPU Profiling for Modern AI Workloads'
+  type: tool
+  date: '2026-12-04'
+  paper: https://arxiv.org/abs/2612.06990
+  code: https://github.com/ziyuhuang123/WeaveProfiler
+  institution: [Shanghai Jiao Tong University, Fudan University, Lenovo, Shanghai TokMach Technology]
+  kernel: [CUDA, HIP, Triton, CuTe]
+  hardware: [NVIDIA, AMD]
+- id: sks
+  name: SKS
+  title: 'SKS: Speculative Kernel Search with Budget-Aware Backup Valuation'
+  type: search
+  date: '2026-12-04'
+  paper: https://arxiv.org/abs/2612.07459
+  code: https://github.com/wyffffff/speculative-kernel-search
+  institution: [Hunan University]
+  kernel: [Triton]
+  hardware: [NVIDIA]
+  benchmarks: [KernelBench]
+- id: correct-but-unsafe
+  name: Correct but Unsafe
+  title: 'Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels'
+  type: study
+  date: '2026-12-04'
+  paper: https://arxiv.org/abs/2612.06798
+  institution: [NVIDIA]
+  kernel: [CUDA]
+  hardware: [NVIDIA]
+  benchmarks: [SOL-ExecBench, FlashInfer-Bench, CUDABench]
+- id: trainium-memory-scaling
+  name: Agent Memory Scaling Laws
+  title: Agent Memory Scaling Laws for Verified Trainium Kernel Generation
+  type: study
+  date: '2026-12-03'
+  paper: https://arxiv.org/abs/2612.04978
+  institution: [AWS, Princeton University]
+  kernel: [Rust, NKI]
+  hardware: [AWS Neuron]
+- id: rsinfer
+  name: RSInfer
+  title: 'RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers'
+  type: application
+  date: '2026-12-03'
+  paper: https://arxiv.org/abs/2612.05815
+  code: https://github.com/open-agent-infra/RSInfer
+  institution: [Hong Kong University of Science and Technology, Alibaba Group]
+  kernel: [Triton, CUDA]
+- id: kacobench
+  name: KACoBench
+  title: 'KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference'
+  type: benchmark
+  date: '2026-12-03'
+  paper: https://arxiv.org/abs/2612.05286
+  code: https://github.com/bytedance/KACoBench
+  project: https://kacobench.github.io/
+  institution: [ByteDance Seed, Chinese University of Hong Kong (Shenzhen), Hong Kong University of Science and Technology, Shenzhen Loop Area Institute, Shenzhen Research Institute of Big Data]
+  kernel: [Triton]
+  hardware: [NVIDIA]
+- id: ascendinfrabench
+  name: AscendInfraBench
+  title: 'AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs'
+  type: benchmark
+  date: '2026-12-02'
+  venue: ICLR 2027
+  venue_url: https://openreview.net/forum?id=GcVg0CLYhd&noteId=CAXhG8mmfa
+  paper: https://arxiv.org/abs/2612.03065
+  project: https://ascendinfrabench.github.io/
+  institution: [Huawei, Zhejiang University, Northeastern University]
+  kernel: [Ascend C, Triton]
+  hardware: [Ascend]
+- id: saltyrn
+  name: SALTyRN
+  title: 'SALTyRN: An End-to-End Tool for Verified and Optimized Neon-to-RVV Kernel Translation'
+  type: agentic
+  date: '2026-12-01'
+  paper: https://arxiv.org/abs/2612.01113
+  code: https://github.com/keaganchern/SALTyRN-AE
+  institution: [UC Berkeley]
+  kernel: [RVV]
+  hardware: [RISC-V]
+- id: musmith
+  name: μSmith
+  title: 'μSmith: An Agentic Factory for the Fastest Specialized LLM Serving Engines'
+  type: application
+  date: '2026-12-01'
+  paper: https://arxiv.org/abs/2612.02898
+  institution: [NVIDIA, University of Toronto]
+  kernel: [CUDA, PTX, CuTe, CAKE]
+  hardware: [NVIDIA]
+- id: evoinf-evokernel
+  name: EvoInf-EvoKernel
+  type: industry
+  date: 2026-12
+  code: https://github.com/infinigence/EvoInf-EvoKernel
+  institution: [Infinigence]
+  kernel: [Triton, TileLang, CuTe, CUDA, PTX]
+  hardware: [NVIDIA]
+  benchmarks: [SOL-ExecBench]
+  summary: Coordinates coding agents in isolated workspaces, shares GPU access and tracks the best measured kernel across agent handoffs.
+- id: infer-climb
+  name: infer-climb
+  type: industry
+  date: 2026-12
+  code: https://github.com/Sudhendra/infer-climb
+  model: https://huggingface.co/Sudhendra/infer-climb-inkling2s-v4-ceiling
+  dataset: https://huggingface.co/datasets/Sudhendra/infer-climb-sft-v1
+  kernel: [CUDA, Triton]
+  hardware: [NVIDIA]
+  benchmarks: [KernelBench]
+  summary: Trains adapters for multi-turn kernel optimization with supervised fine-tuning and reinforcement learning using GPU timing and correctness checks.
+- id: tolerance-threshold
+  name: Understanding the Impact of Tolerance Threshold in Automated GPU Kernel Optimization
+  title: Understanding the Impact of Tolerance Threshold in Automated GPU Kernel Optimization
+  type: study
+  date: '2026-11-30'
+  paper: https://arxiv.org/abs/2611.40607
+  institution: [Chinese University of Hong Kong, East China Normal University]
+  kernel: [CUDA]
+  hardware: [NVIDIA]
+  benchmarks: [KernelBench]
 - id: mlevolver
   name: MLEvolver
   title: 'Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents'
   type: general
   date: '2026-11-20'
   paper: https://arxiv.org/abs/2611.28244
+  code: https://github.com/HKUST-KnowComp/MLEvolver
   institution: [Hong Kong University of Science and Technology, University of Tokyo, National Taiwan University, NVIDIA]
   kernel: [CUDA]
   hardware: [NVIDIA]
+  benchmarks: [KernelBench]
+- id: price-of-control
+  name: The Price of Control
+  title: 'The Price of Control: An Empirical Study of Programming Representations and Profiling for LLM-Driven GPU Kernel Optimization'
+  type: study
+  date: '2026-11-20'
+  paper: https://arxiv.org/abs/2612.39995
+  code: https://github.com/taratt/kernelscape
+  institution: [University of Toronto]
+  kernel: [Triton, CuTe, CUDA, PTX]
+  hardware: [NVIDIA]
+  benchmarks: [KernelBench]
+- id: edagoat
+  name: EDAGoat
+  title: 'EDAGoat: An EDA-Aware Agent for Project-Level GPU Optimization'
+  type: application
+  date: '2026-11-20'
+  paper: https://arxiv.org/abs/2611.27196
+  institution: [Chinese University of Hong Kong]
+  kernel: [CUDA]
+  hardware: [NVIDIA]
+- id: beyond-speedups
+  name: Beyond Speedups
+  title: 'Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation'
+  type: study
+  date: '2026-11-19'
+  paper: https://arxiv.org/abs/2612.15895
+  blog: https://gimletlabs.ai/blog/beyond-speedups-agentic-kernel-generation
+  institution: [Gimlet Labs]
+  kernel: [HIP]
+  hardware: [NVIDIA, AMD]
   benchmarks: [KernelBench]
 - id: compoundingkernel
   name: CompoundingKernel
@@ -29,9 +456,9 @@ entries:
   type: benchmark
   date: '2026-11-13'
   paper: https://arxiv.org/abs/2611.17621
-  code: https://github.com/SLAI-AITP/AscendGYM
+  code: https://github.com/SLAI-AITP-Team/AscendGYM
   dataset: https://huggingface.co/datasets/SLAI-AITP/AscendGYM
-  project: https://slai-aitp.github.io/AscendGYM/
+  project: https://slai-aitp-team.github.io/AscendGYM/
   institution: [Shenzhen Loop Area Institute]
   kernel: [Ascend C]
   hardware: [Ascend]
@@ -113,6 +540,24 @@ entries:
   kernel: [CUDA]
   hardware: [NVIDIA]
   benchmarks: [SOL-ExecBench]
+- id: pallasbench
+  name: PallasBench
+  title: 'PallasBench: Can Agents Beat Expert TPU Kernels?'
+  type: benchmark
+  date: '2026-11-02'
+  paper: https://arxiv.org/abs/2612.31396
+  institution: [Google]
+  kernel: [Pallas]
+  hardware: [Google TPU]
+- id: portbench
+  name: PortBench
+  title: 'PortBench: Measuring the Gap Between Correctness and Speed in CPU-to-GPU Code Generation'
+  type: benchmark
+  date: '2026-11-02'
+  paper: https://arxiv.org/abs/2612.31395
+  institution: [National University of Singapore, Nanyang Technological University, VinUniversity]
+  kernel: [CUDA]
+  hardware: [NVIDIA]
 - id: lark
   name: LARK
   title: 'LARK: Lean-Assisted Reasoning for LLM-Generated GPU Kernels'
@@ -123,6 +568,13 @@ entries:
   kernel: [PTX, CUDA, HIP]
   hardware: [NVIDIA, AMD]
   benchmarks: [KernelCraft]
+- id: metax-kernel-agent
+  name: MetaX Kernel Agent
+  type: industry
+  date: 2026-11
+  code: https://github.com/neverthee/metax-kernel-agent
+  hardware: [MetaX]
+  summary: A coding agent runs kernel experiments on a MetaX C500 and a separate reviewer checks the recorded results before a candidate can replace the baseline.
 - id: nicam-kokkos-agent
   name: NICAM
   title: 'Migrating a Legacy Scientific Application with an AI Coding Agent: NICAM from Fortran to Kokkos'
@@ -148,6 +600,7 @@ entries:
   type: general
   date: '2026-10-27'
   venue: NeurIPS 2026
+  venue_url: https://neurips.cc/virtual/2026/loc/atlanta/poster/153181
   paper: https://arxiv.org/abs/2610.36848
   code: https://github.com/caoshiyi/EAT
   artifacts: https://github.com/caoshiyi/eat-kernels
@@ -166,6 +619,17 @@ entries:
   kernel: [Triton, CUDA, CuTe]
   hardware: [NVIDIA]
   benchmarks: [FlashInfer-Bench]
+- id: auto-kforge
+  name: Auto-KForge
+  title: 'Auto-KForge: Agentic Kernel Generation for Heterogeneous AI Accelerators'
+  type: agentic
+  date: '2026-10-23'
+  venue: MICRO Workshop 2026
+  paper: https://arxiv.org/abs/2612.25255
+  institution: [Gimlet Labs]
+  kernel: [HIP]
+  hardware: [NVIDIA, AMD]
+  benchmarks: [KernelBench]
 - id: cannbot-cake
   name: CANNBot-CAKE
   title: 'CANNBot-CAKE: Collaborative Agentic Kernel Evolution for Ascend NPU'
@@ -193,15 +657,18 @@ entries:
   type: general
   date: '2026-10-17'
   paper: https://arxiv.org/abs/2610.33046
+  code: https://github.com/cheikh025/Organon
   institution: [Huawei]
 - id: edgekernelbench
   name: EdgeKernelBench
   title: 'EdgeKernelBench: Unified LLM-Driven Kernel Generation for Edge Backends'
   type: benchmark
   date: '2026-10-17'
+  venue: ICLR 2027
+  venue_url: https://openreview.net/forum?id=ANZI83pUJW&noteId=aiqMeSQa1h
   paper: https://arxiv.org/abs/2610.24648
   code: https://github.com/pillor9/EdgeKernelBench
-  project: https://pillor9.github.io/EdgeKernelBench
+  project: https://pillor9.github.io/EdgeKernelBench/
   institution: [Westlake University, Zhejiang University]
   kernel: [TVM]
   hardware: [Mobile GPU]
@@ -211,10 +678,21 @@ entries:
   type: tool
   date: '2026-10-17'
   paper: https://arxiv.org/abs/2610.24548
+  code: https://github.com/archiebrowne/gpu-kernel-verification
   institution: [Imperial College London, Logos Research]
   kernel: [CUDA]
   hardware: [CPU]
   benchmarks: [KernelBench]
+- id: cann-bench-2
+  name: CANN Bench 2
+  title: 'CANN Bench 2: Evolving a Hardware-Anchored Kernel Benchmark to the Frontier'
+  type: benchmark
+  date: '2026-10-17'
+  paper: https://arxiv.org/abs/2612.04382
+  code: https://github.com/hicann/cann-bench
+  institution: [Huawei, Nanjing University]
+  kernel: [Ascend C]
+  hardware: [Ascend]
 - id: principle-level-collapse
   name: An important Bottleneck in LLM Optimizers
   title: 'An important Bottleneck in LLM Optimizers: Principle-Level Local Optima'
@@ -227,8 +705,19 @@ entries:
   title: 'Architecting for Hardware Diversity: Meta''s End-to-End Co-Design for High-Performance AI Training on AMD GPUs'
   type: application
   date: '2026-10-15'
+  venue: MICRO 2026
   paper: https://arxiv.org/abs/2610.22230
   institution: [Meta, AMD]
+- id: ascendarena
+  name: AscendArena
+  title: 'AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?'
+  type: benchmark
+  date: '2026-10-15'
+  paper: https://arxiv.org/abs/2612.25206
+  project: https://ascend-arena.kernelhive.ai/
+  institution: [East China Normal University, Shenzhen Loop Area Institute, Shenzhen Research Institute of Big Data, Autokernel (Shenzhen), Chinese University of Hong Kong (Shenzhen)]
+  kernel: [Ascend C]
+  hardware: [Ascend]
 - id: little-dragon
   name: How to Train Your Little Dragon
   title: 'How to Train Your Little Dragon: Teaching a Small Language Model to Construct and Refine GPU Optimization Scripts'
@@ -254,6 +743,7 @@ entries:
   type: general
   date: '2026-10-13'
   paper: https://arxiv.org/abs/2610.18083
+  code: https://github.com/areal-project/AReaL-RSI
   institution: [Ant Group, Zhejiang University, Hong Kong University of Science and Technology]
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
@@ -262,7 +752,12 @@ entries:
   title: 'HarnessTTT: Learn to Optimize Harness at Test-Time for Scientific Discovery'
   type: general
   date: '2026-10-12'
+  venue: ICLR 2027
+  venue_url: https://openreview.net/forum?id=T4I5nd5qHf&noteId=s4XDhBrFvF
   paper: https://arxiv.org/abs/2610.17370
+  code: https://github.com/SaFo-Lab/HarnessTTT
+  project: https://gray311.github.io/harnessrl/
+  artifacts: https://huggingface.co/datasets/gray311/HarnessRL
   institution: [University of Wisconsin-Madison, NVIDIA, Johns Hopkins University, Stanford University, Meta]
 - id: vibekernel
   name: VibeKernel
@@ -312,6 +807,8 @@ entries:
   type: general
   date: '2026-10-09'
   paper: https://arxiv.org/abs/2610.14163
+  code: https://github.com/MSR-Orchard/AutoEnvScaling
+  project: https://microsoft.github.io/Orchard-Agentic/autoenvscaling/
   institution: [Northeastern University, Microsoft, Stanford University, University of Washington, University of North Carolina at Chapel Hill]
 - id: atrl
   name: ATRL
@@ -329,6 +826,7 @@ entries:
   type: general
   date: '2026-10-08'
   paper: https://arxiv.org/abs/2610.12114
+  project: https://alexlu99.github.io/UTT/
   institution: [Westlake University]
 - id: skillmorph
   name: SkillMorph
@@ -343,7 +841,7 @@ entries:
   type: general
   date: '2026-10-06'
   paper: https://arxiv.org/abs/2610.07625
-  project: https://github.com/Alex-q-z/stateless-language-agents
+  code: https://github.com/Alex-q-z/stateless-language-agents
   institution: [Stanford University, Carnegie Mellon University, University of Washington, SambaNova Systems, UC Berkeley]
   kernel: [Triton]
   benchmarks: [SOL-ExecBench]
@@ -370,7 +868,7 @@ entries:
   date: '2026-10-04'
   paper: https://arxiv.org/abs/2610.05014
   code: https://github.com/YIGE24/MetaKernelBench
-  project: https://yige24.github.io/MetaKernelBench
+  project: https://yige24.github.io/MetaKernelBench/
   institution: [Westlake University, Shanghai Jiao Tong University, Zhejiang University]
   kernel: [CuTe, TIRx]
   hardware: [NVIDIA]
@@ -381,8 +879,17 @@ entries:
   date: '2026-10-02'
   paper: https://arxiv.org/abs/2610.03226
   code: https://github.com/QwenLM/D2K-Bench
+  code_status: unavailable
   institution: [Hong Kong University of Science and Technology, Alibaba, University of Science and Technology of China]
   hardware: [NVIDIA]
+- id: aklr
+  name: Agentic Kernel Library for ROCm (AKLR)
+  type: tool
+  date: 2026-10
+  code: https://github.com/AMD-AGI/AKLR
+  institution: [AMD]
+  hardware: [AMD]
+  summary: ROCm inference library with a harness for agents to submit kernels for correctness checks and timing against AITER before deployment.
 - id: pcpo
   name: PCPO
   title: 'Self-Evolving Algorithm-Design Agents: Escaping In-Context Evolutionary Stagnation via Population-Curated Policy Optimization'
@@ -435,6 +942,8 @@ entries:
   title: 'TileBench: A Controlled Benchmark for Performance Evaluation and Bottleneck Diagnosis of Tile-Based Programming Models'
   type: benchmark
   date: '2026-09-24'
+  venue: AACL Findings 2026
+  venue_url: https://aclanthology.org/2026.findings-aacl.109/
   paper: https://arxiv.org/abs/2609.29067
   code: https://github.com/Deep-Learning-Profiling-Tools/Tilebench
   institution: [George Mason University]
@@ -442,12 +951,12 @@ entries:
   hardware: [NVIDIA]
 - id: krex
   name: KREX
+  title: 'KREX: Concurrent Kernel Benchmarking on Shared GPUs via Region-Granular Exclusivity'
   type: tool
   date: '2026-09-24'
   paper: https://arxiv.org/abs/2609.30057
   institution: [Hong Kong University of Science and Technology, Alibaba]
   hardware: [NVIDIA, AMD]
-  summary: Runtime for interference-controlled kernel benchmarking on shared GPUs.
 - id: kernelopt
   name: KernelOPT
   title: 'KernelOPT: Dispatch-Aware Agentic Search for GPU Kernel Optimization'
@@ -455,27 +964,40 @@ entries:
   date: '2026-09-24'
   paper: https://arxiv.org/abs/2609.30059
   code: https://github.com/TorchedHat/KernelOPT
-  code_status: unavailable
   institution: [Red Hat]
   kernel: [Triton, Helion]
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
 - id: xtrace
   name: Xtrace
+  title: 'Xtrace: High-Fidelity GPU Intra-Kernel Tracing via Binary-Level Instruction Splicing'
   type: tool
   date: '2026-09-23'
   paper: https://arxiv.org/abs/2609.28769
-  project: https://g-watch.github.io
-  artifacts: https://g-watch.github.io/en/open-traces
+  project: https://g-watch.github.io/
+  artifacts: https://g-watch.github.io/en/open-traces/
   institution: [National University of Singapore, Meta]
   hardware: [NVIDIA, AMD]
-  summary: Binary-instrumentation tracing infrastructure with GPU kernel-agent case studies.
+- id: tapeless-adjoints
+  name: Agent-written tapeless adjoints
+  title: 'Agent-written tapeless adjoints: a rule-constrained writer-reviewer procedure for hand-style reverse-mode automatic differentiation in C++ and CUDA'
+  type: application
+  date: '2026-09-23'
+  paper: https://arxiv.org/abs/2612.26419
+  code: https://github.com/greandrew/tad
+  institution: [University of Hertfordshire, RWTH Aachen University]
+  kernel: [C++, CUDA]
+  hardware: [CPU, NVIDIA]
+  benchmarks: [GradBench]
 - id: cliffcompaction
   name: CliffCompaction
   title: 'CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents'
   type: general
   date: '2026-09-22'
+  venue: ICLR 2027
+  venue_url: https://openreview.net/forum?id=9xIhJWqfbr&noteId=7juDKWXumt
   paper: https://arxiv.org/abs/2609.26779
+  code: https://github.com/nguyenvuthientrang/cliffcompaction
   institution: [Carnegie Mellon University, Bosch]
   kernel: [CUDA]
 - id: synker
@@ -498,6 +1020,7 @@ entries:
   type: trained
   date: '2026-09-19'
   paper: https://openreview.net/forum?id=hn8g8PZY5F
+  paper_status: withdrawn
   hardware: [Ascend]
   benchmarks: [MultiKernelBench]
 - id: rel
@@ -519,15 +1042,16 @@ entries:
   title: Test-Time Compute Scales Better with Parallel Agent Teams
   type: general
   date: '2026-09-19'
+  venue: ICLR 2027
+  venue_url: https://openreview.net/forum?id=ZweFYN4Dy1&noteId=x54WcIofSr
   paper: https://arxiv.org/abs/2611.09798
   code: https://github.com/modal-projects/parallel-agent-teams-scaling
-  code_status: unavailable
   institution: [Duke University, Modal Labs, Princeton University, New York University]
   hardware: [NVIDIA]
   benchmarks: [KernelBench.com, KernelBench-Verified]
 - id: megakernelbench
   name: MegaKernelBench
-  title: 'Megakernelbench: a System-Level Benchmark for Megakernel Generation and Optimization'
+  title: 'MegaKernelBench: A System-Level Benchmark for Megakernel Generation and Optimization'
   type: benchmark
   date: '2026-09-19'
   paper: https://openreview.net/forum?id=PwSoG2iTIm
@@ -562,7 +1086,7 @@ entries:
   benchmarks: [CANN-Bench, SOL-ExecBench, FlashInfer-Bench]
 - id: evoke-ascendc
   name: EvoKe
-  title: 'Evoke: Structured Construction and Search for Llm-Based Native Kernel Evolution'
+  title: 'EvoKe: Progressive Hierarchical Evolution for Structural Exploration in Ascend C Kernel Synthesis'
   type: search
   date: '2026-09-19'
   paper: https://openreview.net/forum?id=iatY8aCCHw
@@ -573,13 +1097,20 @@ entries:
   title: 'AutoScaffold: AI-Guided Scaffolding for Reinforcement Learning of Language Models'
   type: general
   date: '2026-09-19'
-  paper: https://openreview.net/forum?id=KPRr8wWiqO
+  venue: ICLR 2027
+  venue_url: https://openreview.net/forum?id=KPRr8wWiqO&noteId=VG4sfnEPsA
+  paper: https://arxiv.org/abs/2611.14515
+  institution: [University of Minnesota, JPMorgan AI Research]
+  hardware: [NVIDIA]
+  benchmarks: [KernelBench]
 - id: swe-kernel-bench
   name: SWE-KERNEL-BENCH
   title: 'SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation'
   type: benchmark
   date: '2026-09-18'
-  paper: https://openreview.net/forum?id=MQHsVFGcVK
+  paper: https://arxiv.org/abs/2612.21630
+  code: https://github.com/IBM/swe-kernel-bench
+  institution: [IBM Research]
   kernel: [CUDA, Triton]
   hardware: [NVIDIA]
 - id: sparrow
@@ -587,6 +1118,7 @@ entries:
   title: 'Seeing Sparsity: Pattern-Guided Agents for Hardware-Adaptive SpMV Optimization'
   type: trained
   date: '2026-09-18'
+  venue: ICLR 2027
   paper: https://openreview.net/forum?id=tDhF7c1KMz
   hardware: [NVIDIA, AMD]
 - id: processkernel
@@ -594,6 +1126,7 @@ entries:
   title: 'ProcessKernel: Calibrated Process Supervision for GPU Kernel Generation'
   type: search
   date: '2026-09-18'
+  venue: ICLR 2027
   paper: https://openreview.net/forum?id=gO1SLMPGbi
   project: https://anonymous.4open.science/r/ProcessKernel-733C
   hardware: [NVIDIA]
@@ -611,7 +1144,12 @@ entries:
   title: 'Allocate, Don''t Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery'
   type: general
   date: '2026-09-18'
-  paper: https://openreview.net/forum?id=o4wq2eZYdl
+  paper: https://arxiv.org/abs/2612.21499
+  code: https://github.com/test-time-search/discovery-frontier
+  project: https://test-time-search.github.io/discovery-frontier/
+  institution: [Texas A&M University]
+  kernel: [Triton]
+  hardware: [NVIDIA]
 - id: kernelshift
   name: KernelShift
   title: 'KernelShift: Benchmarking Kernel Optimization Across Evolving Hardware'
@@ -676,6 +1214,7 @@ entries:
   type: search
   date: '2026-09-18'
   paper: https://openreview.net/forum?id=gtuspdBfQo
+  paper_status: withdrawn
   hardware: [NVIDIA, Ascend]
   benchmarks: [CANN-Bench, KernelBench, MultiKernelBench, TritonBench]
 - id: kernelaudit
@@ -683,6 +1222,7 @@ entries:
   title: 'KernelAudit: Can LLM-Generated GPU Kernels Be Both Reliable and Competitive on Real-World Workloads?'
   type: benchmark
   date: '2026-09-17'
+  venue: ICLR 2027
   paper: https://openreview.net/forum?id=yTa4gvQUGG
   project: https://anonymous.4open.science/r/kernelaudit-BD8D
   hardware: [NVIDIA]
@@ -692,11 +1232,12 @@ entries:
   type: study
   date: '2026-09-17'
   paper: https://openreview.net/forum?id=c6L1TukNbo
+  paper_status: withdrawn
   code: https://gitcode.com/cann/cann-bench
   hardware: [Ascend]
 - id: glueball
   name: Glueball
-  title: 'Glueball: Agentic Generation and Verification of Hardware-Optimized Gluon Kernels'
+  title: 'Glueball: Agentic Generation and Verification of Hardware-Aware Gluon Kernels'
   type: agentic
   date: '2026-09-17'
   paper: https://openreview.net/forum?id=4Lpg8unVZd
@@ -716,6 +1257,7 @@ entries:
   title: 'CUDACoach: Guiding CUDA Kernel Optimization with Diverse Strategies Learned from Verified Code'
   type: trained
   date: '2026-09-17'
+  venue: ICLR 2027
   paper: https://openreview.net/forum?id=QiCosML9uw
   kernel: [CUDA]
   hardware: [NVIDIA]
@@ -725,9 +1267,10 @@ entries:
   title: 'God Does Not Play Dice: Enforcing Batch Invariance in Agentic Kernel Generation'
   type: tool
   date: '2026-09-17'
+  venue: ICLR 2027
+  venue_url: https://openreview.net/forum?id=hvO7ZzQiqG&noteId=4eAgEb8Wpp
   paper: https://arxiv.org/abs/2610.36623
   code: https://github.com/STAR-Computing/BIEvolve
-  code_status: unavailable
   institution: [George Mason University, National University of Singapore]
   hardware: [NVIDIA]
   benchmarks: [KernelBench.com, FlashInfer-Bench]
@@ -746,6 +1289,7 @@ entries:
   title: 'SABER: Semantic Abstraction Boundaries for Efficient Refinement of Sparse GPU Kernels'
   type: agentic
   date: '2026-09-16'
+  venue: ICLR 2027
   paper: https://openreview.net/forum?id=ayAwDugvxo
   hardware: [NVIDIA]
 - id: ditrongen
@@ -777,10 +1321,17 @@ entries:
   hardware: [NVIDIA, CPU]
 - id: duodiscover
   name: DuoDiscover
-  title: 'DuoDiscover: Code Optimization by Discovering What to Optimize and How to Evaluate'
+  title: 'DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck'
   type: general
   date: '2026-09-15'
-  paper: https://openreview.net/forum?id=8ToDSnOfqT
+  venue: ICLR 2027
+  venue_url: https://openreview.net/forum?id=8ToDSnOfqT&noteId=VN1y7uuntr
+  paper: https://arxiv.org/abs/2610.17184
+  project: https://duodiscover.github.io/
+  artifacts: https://github.com/FlashML-org/FreeToken/pull/619
+  institution: [Google, UC Berkeley, Stanford University]
+  hardware: [NVIDIA, Google TPU]
+  benchmarks: [SOL-ExecBench, FA4, JAXBench, TPU-Inference]
 - id: dual-pruning
   name: Distill Before You Measure
   title: 'Distill Before You Measure: Dual Pruning for Evaluation-Efficient GPU Kernel Optimization'
@@ -791,15 +1342,16 @@ entries:
   benchmarks: [KernelBench]
 - id: strutune
   name: Structure Before Tuning
-  title: 'Structure Before Tuning: Decoupling Structural Search and Local Optimization for LLM-Generated GPU Kernels'
+  title: 'Structure Before Tuning: Two-Stage Search for LLM-Generated GPU Kernels'
   type: search
   date: '2026-09-14'
+  venue: ICLR 2027
   paper: https://openreview.net/forum?id=zUPEDRs09x
   hardware: [NVIDIA]
   benchmarks: [FlashInfer-Bench, SOL-ExecBench]
 - id: rvvcoder
   name: RVVCoder
-  title: 'RvvCoder: ISA-Grounded LLMs for High-Performance RISC-V Vector Kernel Generation'
+  title: 'RVVCoder: ISA-Grounded LLMs for High-Performance RISC-V Vector Kernel Generation'
   type: trained
   date: '2026-09-14'
   paper: https://openreview.net/forum?id=Xi1nczXKQL
@@ -807,11 +1359,13 @@ entries:
   hardware: [RISC-V]
 - id: artisan
   name: ARTISAN
-  title: 'ARTISAN: Unlocking LLM Kernel Optimization on Unfamiliar Hardware'
+  title: 'ARTISAN: Unlocking LLM Kernel Optimization on Hardware Agents Have Yet to Master'
   type: agentic
   date: '2026-09-14'
-  paper: https://openreview.net/forum?id=f5EFsSJVUz
-  hardware: [AWS Neuron]
+  paper: https://arxiv.org/abs/2612.36066
+  institution: [UCLA, University of Wisconsin–Madison, Amazon]
+  kernel: [NKI, TT-Lang]
+  hardware: [AWS Neuron, Tenstorrent]
 - id: forgemegakernel
   name: ForgeMegakernel
   title: 'ForgeMegakernel: A General Framework for Efficient Auto-Regressive Model Decode Megakernels'
@@ -826,15 +1380,18 @@ entries:
   title: 'Dream-RSI: Recursive Self-Improvement through Evolving Worlds'
   type: general
   date: '2026-09-11'
+  venue: ICLR 2027
+  venue_url: https://openreview.net/forum?id=9WcfDMfDue&noteId=fkskm1Sivi
   paper: https://arxiv.org/abs/2609.14858
-  project: https://github.com/zhengkid/Dream-RSI
+  code: https://github.com/google-research/dream-rsi
+  project: https://www.dream-rsi.com/
   institution: [Google, Google DeepMind, University of Maryland, University of Virginia]
   kernel: [Triton]
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
 - id: argus-measurement
   name: Argus
-  title: 'Argus: Orchestrating Cross-Layer GPU Performance Measurements around Semantic Regions'
+  title: 'Argus: A GPU Tooling Framework for Automating Cross-Layer Performance Analysis'
   type: agentic
   date: '2026-09-11'
   paper: https://arxiv.org/abs/2609.12299
@@ -848,19 +1405,24 @@ entries:
   paper: https://openreview.net/forum?id=RkwGoFufl8
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
-- id: sol-video
-  name: Sol Video Inference Engine
-  title: 'Sol Video Inference Engine: Agent-Native Full-Stack Acceleration Framework for Efficient Video Generation'
-  type: application
-  date: 2026-09
-  paper: https://arxiv.org/abs/2606.23743
-  institution: [NVIDIA]
+- id: kernelquest
+  name: KernelQuest
+  title: 'Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization Agents'
+  type: benchmark
+  date: '2026-09-08'
+  venue: NeurIPS Workshop 2026
+  paper: https://arxiv.org/abs/2611.38125
+  project: https://labs.turing.com/benchmarks/kernelquest
+  blog: https://www.turing.com/blog/kernelquest-benchmark-ai-agents-triton-kernels
+  institution: [Turing Enterprises Inc.]
+  kernel: [Triton]
+  hardware: [NVIDIA]
 - id: servingstudio
   name: ServingStudio
   type: industry
   date: 2026-09
   code: https://github.com/SyFI-ServingStudio/ServingStudio
-  blog: https://syfi.cs.washington.edu/blog/2026-09-24-introducing-servingstudio
+  blog: https://syfi.cs.washington.edu/blog/2026-09-24-introducing-servingstudio/
   artifacts: https://github.com/sgl-project/sglang/pull/38560
   institution: [University of Washington · SyFI Lab]
   hardware: [NVIDIA]
@@ -878,6 +1440,8 @@ entries:
   title: 'FABRICA: Agentic CUDA-to-CSL Translation and Optimization for Wafer-Scale Systems'
   type: trained
   date: '2026-08-25'
+  venue: SC Workshop 2026
+  venue_url: https://sc26.supercomputing.org/proceedings/workshops/workshop_pages/ws_aaihpc109.html
   paper: https://arxiv.org/abs/2608.25124
   institution: [University of Minnesota, Argonne National Laboratory, University of Chicago]
   kernel: [CSL]
@@ -887,6 +1451,8 @@ entries:
   title: 'LLM4LLM: Bridging Kernel Benchmarks and Real Deployment via Closed-Loop Agentic Optimization'
   type: agentic
   date: '2026-08-22'
+  venue: EMNLP 2026
+  venue_url: https://aclanthology.org/2026.emnlp-main.859/
   paper: https://arxiv.org/abs/2608.21836
   code: https://github.com/hzeng2000/LLM4LLM
   institution: [Xidian University, Zhongguancun Academy]
@@ -926,10 +1492,21 @@ entries:
   type: agentic
   date: '2026-08-20'
   paper: https://openreview.net/forum?id=SaboBZsQiW
+  paper_status: withdrawn
+  hardware: [NVIDIA]
+- id: ammo
+  name: AMMO
+  title: 'A Fast Kernel Is Not a Ship: Field Lessons from Agentic Optimization in vLLM'
+  type: application
+  date: '2026-08-20'
+  paper: https://arxiv.org/abs/2612.15505
+  code: https://github.com/amazon-science/ammo
+  institution: [AWS]
+  kernel: [Triton]
   hardware: [NVIDIA]
 - id: ptxbench-miniptxagent
   name: PTXBench / MiniPTXAgent
-  title: 'PTXBench: Evaluating and Adapting LLMs for GPU Kernel Optimization with Architecture-specific PTX'
+  title: 'PTXBench: Benchmarking and Adapting LLMs for GPU Kernel Optimization with Architecture-specific PTX'
   type: trained
   date: '2026-08-18'
   venue: NeurIPS Workshop 2026
@@ -1009,8 +1586,11 @@ entries:
   type: general
   date: '2026-08-05'
   paper: https://arxiv.org/abs/2608.05144
+  code: https://github.com/microsoft/ArgusAgent
+  project: https://argusbot.cn/
 - id: leap-kernel-rl
   name: LEAP
+  title: 'LEAP: Lean Environment-Feedback via Adaptive Pruning for Code RL in GPU Kernel Generation'
   type: trained
   date: '2026-08-03'
   paper: https://arxiv.org/abs/2608.01804
@@ -1018,25 +1598,26 @@ entries:
   kernel: [CUDA]
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
-  summary: Multi-turn code RL prunes environment feedback adaptively instead of returning every compiler/test detail.
 - id: ascend-debug-agent
-  name: Ascend Debug Agent
+  name: DRDebug
+  title: 'Don''t Regenerate, Debug: A Domain-Specific Agent for Repairing Near-Miss Accelerator Kernels'
   type: agentic
   date: '2026-08-03'
+  venue: AAAI 2027
   paper: https://arxiv.org/abs/2608.02712
+  code: https://github.com/Shenxiu-WU/DRDebug
+  project: https://shenxiu-wu.github.io/DRDebug/
   institution: [City University of Hong Kong, Huawei]
   kernel: [Ascend C]
   hardware: [Ascend]
-  benchmarks: [NPUKernelBench]
-  summary: Domain-specific repair loop for near-miss operators that already compile and run.
+  benchmarks: [NPUKernelBench, CANN-Bench]
 - id: zomboss
-  name: Zomboss
-  title: Rethinking Agentic Kernel Generation for Emerging Accelerators
+  name: Contour (formerly Zomboss)
+  title: 'Contour: Extensible Mapping Surfaces for Agentic Accelerator Kernel Generation'
   type: agentic
   date: '2026-08-01'
   paper: https://arxiv.org/abs/2608.00894
-  institution: [University of Michigan, University of Texas at Austin]
-  kernel: [ACT, TAIDL]
+  institution: [University of Michigan, University of Texas at Austin, University of Glasgow]
   hardware: [Research accelerators]
 - id: icoder
   name: iCoder-27B
@@ -1044,6 +1625,8 @@ entries:
   type: general
   date: 2026-08
   paper: https://arxiv.org/abs/2609.29626
+  code: https://github.com/bingreeky/iCoder
+  model: https://huggingface.co/i-Coder/iCoder-27B
   institution: [Shanghai Jiao Tong University, National University of Singapore, DP Technology, Endless Frontier]
   kernel: [Triton]
 - id: forgestencil
@@ -1100,6 +1683,8 @@ entries:
   title: 'KernelGenBench: Can LLMs and Agents Write Efficient Kernels Across Operator Sources and Hardware Platforms?'
   type: benchmark
   date: '2026-07-22'
+  venue: ICLR 2027
+  venue_url: https://openreview.net/forum?id=G6Ykbaslw9&noteId=sK3kEvDqdj
   paper: https://arxiv.org/abs/2607.27231
   code: https://github.com/flagos-ai/KernelGenBench
   institution: [Beijing Normal University, Beijing Academy of Artificial Intelligence, Beijing Jiaotong University, Institute of Automation (CAS), Peking University]
@@ -1111,6 +1696,7 @@ entries:
   type: general
   date: '2026-07-21'
   paper: https://arxiv.org/abs/2607.19321
+  code: https://github.com/aisa-group/ResearchArena
   institution: [ELLIS Institute Tübingen, Max Planck Institute for Intelligent Systems, Tübingen AI Center, ETH Zurich, University of Amsterdam]
   kernel: [CUDA]
 - id: llm-cuda-harness-engineering
@@ -1130,6 +1716,7 @@ entries:
   type: application
   date: '2026-07-20'
   paper: https://arxiv.org/abs/2607.18176
+  code: https://github.com/leo1200/astronomix
   kernel: [Pallas]
 - id: msinfer-gdn
   name: AI-Assisted Gated DeltaNet Optimization on NVIDIA Blackwell
@@ -1153,14 +1740,27 @@ entries:
   hardware: [NVIDIA, AMD]
 - id: atx-custom-nki-agent
   name: NKI-Agent / ATX Custom NKI Agent
+  title: 'NKI-Agent: Domain-Specific Fine-Tuning and Agentic Tool Use for Neuron Kernel Generation'
   type: trained
   date: '2026-07-05'
+  venue: ICML Workshop 2026
   paper: https://arxiv.org/abs/2607.04395
   code: https://github.com/aws-samples/sample-ATX-custom-NKI-Agent
   institution: [AWS]
   kernel: [NKI]
   hardware: [AWS Neuron]
-  summary: Compile-verify-fix agent plus domain SFT for Neuron kernels.
+  benchmarks: [NKIGen-Bench]
+- id: kaizen
+  name: Kaizen
+  title: 'Kaizen: Metamorphic Fuzzing and Differential Testing for LLM-Translated HPC Applications'
+  type: tool
+  date: '2026-07-04'
+  paper: https://arxiv.org/abs/2607.04058
+  code: https://github.com/ANSWER-OSU/Kaizen-Replication-Package
+  institution: [Oregon State University, Oak Ridge National Laboratory]
+  kernel: [OpenMP]
+  hardware: [NVIDIA, CPU]
+  benchmarks: [HeCBench]
 - id: hawk-npu
   name: Hawk
   title: 'Hawk: Harnessing Hardware-Aware Knowledge for High-Performance NPU Kernel Generation'
@@ -1176,7 +1776,7 @@ entries:
   type: industry
   date: 2026-07
   code: https://github.com/AMD-AGI/GEAK
-  project: https://rocm.docs.amd.com/projects/geak/en/latest
+  project: https://rocm.docs.amd.com/projects/geak/en/latest/
   blog: https://www.amd.com/en/developer/resources/technical-articles/2026/geak-v4.html
   institution: [AMD-AGI]
   kernel: [HIP, Triton, FlyDSL, TileLang, Composable Kernel]
@@ -1195,6 +1795,7 @@ entries:
   type: agentic
   date: '2026-06-25'
   venue: ICML 2026
+  venue_url: https://proceedings.mlr.press/v306/han26h.html
   paper: https://arxiv.org/abs/2606.26758
   institution: [Beihang University, Shanghai Jiao Tong University, Tsinghua University, Approaching.AI]
   kernel: [Triton]
@@ -1211,6 +1812,25 @@ entries:
   kernel: [CUDA, CUTLASS, CuTe]
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
+- id: solar
+  name: SOLAR
+  title: 'SOLAR: AI-Powered Speed-of-Light Performance Analysis'
+  type: tool
+  date: '2026-06-24'
+  venue: NeurIPS 2026
+  venue_url: https://neurips.cc/virtual/2026/loc/sydney/poster/155686
+  paper: https://arxiv.org/abs/2606.26383
+  code: https://github.com/NVlabs/SOLAR
+  institution: [NVIDIA]
+  hardware: [NVIDIA]
+  benchmarks: [KernelBench]
+- id: sol-video
+  name: Sol Video Inference Engine
+  title: 'Sol Video Inference Engine: Agent-Native Full-Stack Acceleration Framework for Efficient Video Generation'
+  type: application
+  date: '2026-06-21'
+  paper: https://arxiv.org/abs/2606.23743
+  institution: [NVIDIA]
 - id: correctness-illusion
   name: Correctness Illusion
   title: The Correctness Illusion in LLM-Generated GPU Kernels
@@ -1235,7 +1855,10 @@ entries:
   title: 'SpecGen: Accelerating Agentic Kernel Optimization with Speculative Generation'
   type: agentic
   date: '2026-06-16'
+  venue: PPoPP 2027
   paper: https://arxiv.org/abs/2606.17518
+  code: https://github.com/guojihu-hana/SpecGen
+  project: https://agent4infra-lab.github.io/specgen-app/
   institution: [Fudan University, Shanghai Jiao Tong University, Shanghai AI Laboratory, Hong Kong University of Science and Technology, CUHK, SenseTime Research]
   kernel: [CUDA, Triton]
   hardware: [NVIDIA]
@@ -1245,17 +1868,18 @@ entries:
   title: 'ParallelKernelBench: Can LLMs Write Fast Multi-GPU Kernels?'
   type: benchmark
   date: '2026-06-16'
-  venue: ICML Workshop 2026
-  paper: https://openreview.net/forum?id=4IGomFc9dx
+  venue: NeurIPS 2026
+  paper: https://neurips.cc/virtual/2026/loc/sydney/poster/139064
   code: https://github.com/togethercomputer/ParallelKernelBench
+  kernel: [CUDA, Triton, ParallelKittens]
   hardware: [NVIDIA]
 - id: hawkeye
   name: Hawkeye
   title: 'Hawkeye: Hardware-Aware GPU Kernel Optimization with Minimal Supervision'
   type: agentic
   date: '2026-06-16'
-  venue: ICML Workshop 2026
-  paper: https://openreview.net/forum?id=e3pxJbBRBk
+  venue: NeurIPS 2026
+  paper: https://neurips.cc/virtual/2026/loc/sydney/poster/155018
   hardware: [NVIDIA]
 - id: davinci-kernel
   name: daVinci-kernel
@@ -1275,6 +1899,7 @@ entries:
   date: '2026-06-08'
   paper: https://arxiv.org/abs/2606.09682
   code: https://github.com/RightNow-AI/AutoMegaKernel
+  code_status: archived
   institution: [RightNow AI (YC)]
   kernel: [CUDA]
   hardware: [NVIDIA]
@@ -1305,6 +1930,8 @@ entries:
   type: general
   date: '2026-06-03'
   paper: https://arxiv.org/abs/2606.05080
+  code: https://github.com/autolabhq/autolab
+  project: https://autolab.moe/
   institution: [University of Washington, Bake AI, UC San Diego, University of Notre Dame, University of Waterloo, NVIDIA, Google, MIT-IBM Computing Research Lab, National University of Singapore, Stanford University, Independent researcher, Princeton University, UC Santa Barbara, MIT]
   kernel: [CUDA]
 - id: moziflux
@@ -1337,7 +1964,7 @@ entries:
   date: 2026-06
   paper: https://arxiv.org/abs/2607.16241
   code: https://github.com/facebookresearch/kernel_bench_verified
-  project: https://scalingintelligence.stanford.edu/kernelbenchverifiedleaderboard
+  project: https://scalingintelligence.stanford.edu/kernelbenchverifiedleaderboard/
   institution: [Meta, Stanford University]
   kernel: [CUDA]
   hardware: [NVIDIA]
@@ -1359,7 +1986,7 @@ entries:
   date: 2026-06
   paper: https://arxiv.org/abs/2607.14541
   code: https://github.com/alibaba/atrex-kernel-agent
-  blog: https://github.com/alibaba/atrex-kernel-agent/releases/tag/v0.3.0
+  code_status: unavailable
   institution: [ATREX Team, Alibaba Group]
   kernel: [FlyDSL, Triton, CUDA, Gluon, CUTLASS, CuTe, TileLang]
   hardware: [NVIDIA, AMD, T-Head PPU]
@@ -1400,6 +2027,8 @@ entries:
   title: 'HTAM: Hierarchical Transition-Attended Memory for Operator Optimization'
   type: search
   date: '2026-05-28'
+  venue: EMNLP 2026
+  venue_url: https://aclanthology.org/2026.emnlp-main.531/
   paper: https://arxiv.org/abs/2605.29734
   institution: [University of Chinese Academy of Sciences, Institute of Automation (CAS), Zhongguancun Academy, Renmin University of China, XinZhuAI]
   kernel: [CUDA]
@@ -1415,12 +2044,23 @@ entries:
   institution: [Institute of Computing Technology (CAS), University of Chinese Academy of Sciences, Xi'an Jiaotong University]
   hardware: [NVIDIA, Ascend]
   benchmarks: [KernelBench, MultiKernelBench]
+- id: xdna2-agent-skills
+  name: From Human Guidance to Autonomy
+  title: 'From Human Guidance to Autonomy: Agent Skill System for End-to-End LLM Deployment on Spatial NPUs'
+  type: application
+  date: '2026-05-27'
+  venue: ISCA Workshop 2026
+  paper: https://arxiv.org/abs/2606.07586
+  institution: [Cornell University, AMD]
+  kernel: [MLIR-AIR]
+  hardware: [AMD]
 - id: sia
   name: SIA
   title: 'SIA: Self Improving AI with Harness & Weight Updates'
   type: general
   date: '2026-05-26'
   paper: https://arxiv.org/abs/2605.27276
+  code: https://github.com/hexo-ai/sia
   institution: [Hexo Labs, University of Oxford]
 - id: step-tp
   name: Step-TP
@@ -1437,6 +2077,8 @@ entries:
   title: 'FastKernels: Benchmarking GPU Kernel Generation in Production'
   type: benchmark
   date: '2026-05-22'
+  venue: ICLR 2027
+  venue_url: https://openreview.net/forum?id=ny2OH3jQ7q&noteId=vIij7JZoxG
   paper: https://arxiv.org/abs/2605.23215
   code: https://github.com/Snowflake-AI-Research/fastkernels
   institution: [Snowflake, Carnegie Mellon University, UC San Diego, Independent researcher]
@@ -1449,19 +2091,13 @@ entries:
   paper: https://arxiv.org/abs/2605.19782
   institution: [Applied AI Institute, ITMO University, Yandex School of Data Analysis]
   kernel: [CUDA, TVM]
-- id: optimize-anything
-  name: optimize_anything
-  title: 'optimize_anything: A Universal API for Optimizing any Text Parameter'
-  type: general
-  date: '2026-05-19'
-  paper: https://arxiv.org/abs/2605.19633
-  institution: [UC Berkeley, MIT]
-  kernel: [CUDA]
 - id: coda
   name: CODA
   title: 'CODA: Rewriting Transformer Blocks as GEMM-Epilogue Programs'
   type: agentic
   date: '2026-05-19'
+  venue: NeurIPS 2026
+  venue_url: https://neurips.cc/virtual/2026/loc/atlanta/poster/153802
   paper: https://arxiv.org/abs/2605.19269
   code: https://github.com/open-lm-engine/coda-kernels
   institution: [MIT, Princeton University, Meta, Together AI]
@@ -1469,9 +2105,11 @@ entries:
   hardware: [NVIDIA]
 - id: agentkernelarena
   name: AgentKernelArena
-  title: 'AgentKernelArena: Generalization-Aware Benchmarking of GPU Kernel Optimization Agents'
+  title: 'AgentKernelArena: Benchmarking Performance and Generalization of AI Coding Agents on GPU Kernels Optimization'
   type: benchmark
   date: '2026-05-16'
+  venue: NeurIPS 2026
+  venue_url: https://neurips.cc/virtual/2026/loc/paris/poster/139376
   paper: https://arxiv.org/abs/2605.16819
   code: https://github.com/AMD-AGI/AgentKernelArena
   institution: [AMD]
@@ -1519,6 +2157,8 @@ entries:
   title: 'CUDABeaver: Benchmarking LLM-Based Automated CUDA Debugging'
   type: benchmark
   date: '2026-05-08'
+  venue: NeurIPS 2026
+  venue_url: https://neurips.cc/virtual/2026/loc/atlanta/poster/139244
   paper: https://arxiv.org/abs/2605.08455
   code: https://github.com/UMN-APEX-Lab/CUDABeaver
   institution: [University of Minnesota]
@@ -1550,18 +2190,12 @@ entries:
   type: agentic
   date: '2026-05-06'
   venue: ACL 2026
+  venue_url: https://aclanthology.org/2026.acl-long.500/
   paper: https://arxiv.org/abs/2605.05023
   institution: [Shanghai Jiao Tong University]
   kernel: [CUDA]
   hardware: [NVIDIA]
   benchmarks: [FlashInfer-Bench]
-- id: xdna2-agent-skills
-  name: From Human Guidance to Autonomy
-  title: 'From Human Guidance to Autonomy: Agent Skill System for End-to-End LLM Deployment on Spatial NPUs'
-  type: application
-  date: 2026-05
-  paper: https://arxiv.org/abs/2606.07586
-  institution: [Cornell University, AMD]
 - id: qwen3.7-max-kernel-opt
   name: Qwen3.7-Max Autonomous Kernel Optimization
   type: industry
@@ -1570,7 +2204,7 @@ entries:
   institution: [Alibaba (Qwen Team)]
   kernel: [Triton]
   hardware: [T-Head PPU]
-  summary: Qwen3.7-Max autonomously optimized SGLang's Extend Attention Kernel for a previously-unseen accelerator (T-Head Zhenwu M890 PPU, styled 'ZW-M890' in Qwen's own blog) with no hardware docs/reference ke.
+  summary: Qwen3.7-Max wrote, profiled and optimized SGLang's Extend Attention kernel on a T-Head ZW-M890 PPU without hardware documentation or example kernels.
 - id: moe-kernel-agent
   name: MoE-Kernel-Agent
   title: Full-Agent Technical Write-up
@@ -1600,14 +2234,15 @@ entries:
   hardware: [NVIDIA]
 - id: kernel-design-agents
   name: Kernel Design Agents (KDA)
-  title: Developing GPU Kernels with Agentic Loops
-  type: industry
+  title: 'KDA: Kernel Design Agents'
+  type: agentic
   date: 2026-05
+  paper: https://arxiv.org/abs/2612.38337
   code: https://github.com/NVlabs/kda
-  institution: [MIT HAN Lab]
-  kernel: [CUDA]
+  institution: [Nunchux, Carnegie Mellon University, NVIDIA, MIT, RadixArk, Databricks, Nebius, University of Washington]
+  kernel: [CUDA, CuTe]
   hardware: [NVIDIA]
-  benchmarks: [FlashInfer-Bench]
+  benchmarks: [FlashInfer-Bench, SOL-ExecBench]
 - id: kachua
   name: Kachua
   title: FlashInfer MLSys 2026 GDN Kernel - Team Kachua
@@ -1661,6 +2296,8 @@ entries:
   title: 'AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization'
   type: trained
   date: 2026-05
+  venue: EMNLP Findings 2026
+  venue_url: https://aclanthology.org/2026.findings-emnlp.1493/
   paper: https://arxiv.org/abs/2609.12471
   code: https://github.com/AMD-AGI/AMDKernelVault
   dataset: https://huggingface.co/datasets/amd/AIG-Datasets
@@ -1678,13 +2315,23 @@ entries:
   kernel: [Triton, CUDA, TileLang, CUTLASS, CuTe]
   hardware: [NVIDIA]
   benchmarks: [FlashInfer-Bench]
+- id: cann-bench
+  name: CANN Bench
+  title: 'CANN Bench: Benchmarking Agent Generated Kernels against Real NPU and Algorithmic Limits'
+  type: benchmark
+  date: '2026-05'
+  paper: https://arxiv.org/abs/2607.20518
+  dataset: https://github.com/hicann/cann-bench/tree/master/archives/season1
+  institution: [Huawei]
+  kernel: [Ascend C]
+  hardware: [Ascend]
 - id: lego
   name: LEGO
   title: 'LEGO: An LLM-Enabled Hierarchical Optimizer for Tensor Computation Graphs with Structure-Aware Search and Compositional Synthesis'
   type: search
   date: '2026-04-30'
   venue: ICML 2026
-  paper: https://openreview.net/forum?id=kYqJ5gGjHE
+  paper: https://proceedings.mlr.press/v306/xu26cf.html
   code: https://github.com/mmt-at/LEGO
   institution: [Institute of Computing Technology (CAS), University of Chinese Academy of Sciences, University of New South Wales, University of Leeds]
   hardware: [NVIDIA]
@@ -1726,7 +2373,7 @@ entries:
   date: '2026-04-16'
   paper: https://arxiv.org/abs/2604.19341
   code: https://github.com/wq-will/SimpleTES
-  project: https://www.wizardquant.com/will/simpletes
+  project: https://www.wq-will.com/simpletes
   institution: [Stanford University, Peking University, Tsinghua University, Hong Kong University of Science and Technology (Guangzhou)]
   hardware: [NVIDIA]
 - id: argus
@@ -1736,10 +2383,22 @@ entries:
   date: '2026-04-16'
   venue: SOSP 2026
   paper: https://arxiv.org/abs/2604.18616
+  code: https://github.com/causalflow-ai/avelang
   institution: [CausalFlow, Hong Kong University of Science and Technology, University of Chinese Academy of Sciences, UC Riverside, Tsinghua University, Stanford University]
   kernel: [HIP]
   hardware: [AMD]
   benchmarks: [KernelBench]
+- id: cursor-nvidia-multi-agent-kernels
+  name: Cursor Multi-Agent Kernel Optimization
+  type: industry
+  date: '2026-04-14'
+  blog: https://cursor.com/blog/multi-agent-kernels
+  artifacts: https://github.com/anysphere/kernel-optimization-results
+  institution: [Cursor, NVIDIA]
+  kernel: [CUDA, CUTLASS, CuTe, PTX]
+  hardware: [NVIDIA]
+  benchmarks: [SOL-ExecBench]
+  summary: A planner coordinated parallel agents to optimize 235 kernels from over 124 open-source models on 27 NVIDIA B200 GPUs using SOL-ExecBench.
 - id: record-remix-replay
   name: Record-Remix-Replay
   title: 'Record-Remix-Replay: Hierarchical GPU Kernel Optimization using Evolutionary Search'
@@ -1782,27 +2441,18 @@ entries:
   type: industry
   date: 2026-04
   code: https://github.com/aws-neuron/neuron-agentic-development
-  blog: https://aws.amazon.com/blogs/machine-learning/stop-hand-tuning-kernels-how-neuron-agentic-development-accelerates-aws-trainium-optimizations
+  blog: https://aws.amazon.com/blogs/machine-learning/stop-hand-tuning-kernels-how-neuron-agentic-development-accelerates-aws-trainium-optimizations/
   institution: [AWS]
   kernel: [NKI]
   hardware: [AWS Neuron]
   summary: 'Open-source agent/skill toolkit for the NKI kernel lifecycle: authoring, debugging, profiling, performance optimization, and API migration on Trainium and Inferentia.'
-- id: cursor-nvidia-multi-agent-kernels
-  name: Cursor Multi-Agent Kernel Optimization
-  type: industry
-  date: 2026-04
-  blog: https://cursor.com/blog/multi-agent-kernels
-  artifacts: https://github.com/anysphere/kernel-optimization-results
-  institution: [Cursor, NVIDIA]
-  kernel: [CUDA, CUTLASS, CuTe, PTX]
-  hardware: [NVIDIA]
-  benchmarks: [SOL-ExecBench]
-  summary: Planner + autonomous parallel workers optimized 235 kernels from 124+ open-source models (CUDA C w/ inline PTX and CuTe DSL) on 27x Blackwell B200 over 3 weeks using NVIDIA's SOL-ExecBench test-debug-.
 - id: mucutlass-sol
   name: muCUTLASS + Speed-of-Light Guidance
-  title: Improving Efficiency of GPU Kernel Optimization Agents using a Domain-Specific Language and Speed-of-Light Guidance
+  title: 'Efficient Agentic GPU Kernel Optimization with a Compact Domain-Specific Language and Speed-of-Light Guidance'
   type: agentic
   date: '2026-03-30'
+  venue: NeurIPS 2026
+  venue_url: https://neurips.cc/virtual/2026/loc/sydney/poster/148269
   paper: https://arxiv.org/abs/2603.29010
   institution: [NVIDIA, Stanford University]
   kernel: [CUTLASS]
@@ -1815,18 +2465,29 @@ entries:
   date: '2026-03-30'
   venue: ICML Workshop 2026
   paper: https://arxiv.org/abs/2603.28342
+  project: https://github.com/InternLM/Kernel-Smith
   institution: [Shanghai AI Laboratory]
   kernel: [Triton]
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
+- id: liger-kernel-skills
+  name: Liger Kernel Skills
+  type: industry
+  date: '2026-03-26'
+  code: https://github.com/linkedin/Liger-Kernel/tree/main/.agents/skills
+  institution: [LinkedIn]
+  kernel: [Triton]
+  hardware: [NVIDIA]
+  summary: Agent workflows generate Triton kernels from PyTorch references, integrate them into Liger Kernel, and profile and optimize existing operators.
 - id: avo
   name: AVO
   title: 'AVO: Agentic Variation Operators for Autonomous Evolutionary Search'
   type: search
   date: '2026-03-24'
+  venue: NeurIPS 2026
+  venue_url: https://neurips.cc/virtual/2026/loc/atlanta/poster/153311
   paper: https://arxiv.org/abs/2603.24517
-  project: https://github.com/austin1997/AVO
-  institution: [NVIDIA, OctoML]
+  institution: [NVIDIA]
   kernel: [CUDA, PTX]
   hardware: [NVIDIA]
 - id: ascendoptimizer
@@ -1843,8 +2504,13 @@ entries:
   title: 'DRTriton: Large-Scale Synthetic Data Driven Reinforcement Learning for Triton Kernel Generation'
   type: trained
   date: '2026-03-23'
+  venue: NeurIPS 2026
+  venue_url: https://neurips.cc/virtual/2026/loc/atlanta/poster/148751
   paper: https://arxiv.org/abs/2603.21465
-  institution: [Texas A&M University]
+  code: https://github.com/Optimization-AI/DRTriton
+  model: https://huggingface.co/siqi00/DRTriton
+  dataset: https://huggingface.co/datasets/siqi00/DRTriton-Data
+  institution: [Texas A&M University, Oracle]
   kernel: [Triton]
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
@@ -1855,6 +2521,7 @@ entries:
   date: '2026-03-22'
   paper: https://arxiv.org/abs/2603.21331
   code: https://github.com/RightNow-AI/autokernel
+  code_status: archived
   institution: [RightNow AI (YC)]
   kernel: [CUDA, Triton]
   hardware: [NVIDIA]
@@ -1863,6 +2530,8 @@ entries:
   title: 'SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits'
   type: benchmark
   date: '2026-03-19'
+  venue: NeurIPS 2026
+  venue_url: https://neurips.cc/virtual/2026/loc/atlanta/poster/139395
   paper: https://arxiv.org/abs/2603.19173
   code: https://github.com/NVIDIA/SOL-ExecBench
   dataset: https://huggingface.co/datasets/nvidia/SOL-ExecBench
@@ -1876,6 +2545,8 @@ entries:
   title: 'SemRep: Generative Code Representation Learning with Code Transformations'
   type: general
   date: '2026-03-13'
+  venue: ICML 2026
+  venue_url: https://proceedings.mlr.press/v306/li26fj.html
   paper: https://arxiv.org/abs/2603.13640
   institution: [University of Chicago, University of Illinois Urbana-Champaign, Columbia University, Microsoft]
 - id: mobilekernelbench
@@ -1885,6 +2556,9 @@ entries:
   date: '2026-03-12'
   venue: ICLR Workshop 2026
   paper: https://arxiv.org/abs/2603.11935
+  code: https://github.com/zeezou-isee/MobileKernelBench_git
+  dataset: https://huggingface.co/datasets/Jhnony/Mobilekernelbench
+  project: https://zeezou-isee.github.io/Mobilekernelbench/
   institution: [Zhejiang University, Westlake University, Hong Kong University of Science and Technology, Universiti Teknologi Malaysia, Alibaba]
   hardware: [Mobile GPU]
 - id: kernelfoundry
@@ -1893,6 +2567,7 @@ entries:
   type: search
   date: '2026-03-12'
   venue: ICML 2026
+  venue_url: https://proceedings.mlr.press/v306/wiedemann26a.html
   paper: https://arxiv.org/abs/2603.12440
   institution: [Intel]
   kernel: [SYCL, CUDA]
@@ -1904,8 +2579,9 @@ entries:
   type: trained
   date: '2026-03-11'
   venue: ICML 2026
+  venue_url: https://proceedings.mlr.press/v306/zheng26h.html
   paper: https://arxiv.org/abs/2603.10846
-  project: https://evokernel.zhuo.li
+  project: https://evokernel.zhuo.li/
   institution: [Shanghai Jiao Tong University]
   kernel: [Ascend C]
   hardware: [Ascend]
@@ -1927,7 +2603,7 @@ entries:
   type: agentic
   date: '2026-03-07'
   paper: https://arxiv.org/abs/2603.07169
-  project: https://hanyx2021.github.io/MSKernelBenchDemo
+  project: https://hanyx2021.github.io/MSKernelBenchDemo/
   institution: [Tsinghua University]
   kernel: [CUDA]
   hardware: [NVIDIA]
@@ -1955,7 +2631,9 @@ entries:
   type: trained
   date: '2026-03-03'
   venue: ICML 2026
+  venue_url: https://proceedings.mlr.press/v306/li26jc.html
   paper: https://arxiv.org/abs/2603.02637
+  code: https://github.com/UMN-APEX-Lab/StitchCUDA
   institution: [University of Minnesota]
   kernel: [CUDA]
   hardware: [NVIDIA]
@@ -1977,6 +2655,7 @@ entries:
   date: '2026-03-01'
   venue: ICLR Workshop 2026
   paper: https://openreview.net/forum?id=2yS4j1C3zi
+  institution: [Stanford University, Together AI]
   kernel: [TileLang, ThunderKittens]
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
@@ -1984,7 +2663,7 @@ entries:
   name: Standard Kernel
   type: industry
   date: 2026-03
-  blog: https://standardkernel.com/blog/announcing-our-seed-round-is-kernel-generation-solved
+  blog: https://standardkernel.com/blog/announcing-our-seed-round-is-kernel-generation-solved/
   institution: [Standard Kernel]
   kernel: [PTX]
   hardware: [NVIDIA]
@@ -1994,7 +2673,7 @@ entries:
   type: industry
   date: 2026-03
   code: https://github.com/meta-pytorch/KernelAgent
-  blog: https://pytorch.org/blog/kernelagent-hardware-guided-gpu-kernel-optimization-via-multi-agent-orchestration
+  blog: https://pytorch.org/blog/kernelagent-hardware-guided-gpu-kernel-optimization-via-multi-agent-orchestration/
   institution: [Meta]
   kernel: [Triton]
   hardware: [NVIDIA]
@@ -2022,7 +2701,7 @@ entries:
   code: https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/maxkernel/adk
   dataset: https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/JAXBench
   blog: https://discuss.google.dev/t/maxkernel-automating-pallas-kernel-generation-and-optimization-via-agentic-systems/366686
-  artifacts: https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/maxkernel/adk/evaluation
+  artifacts: https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/maxkernel/evaluation
   institution: [Google, Google DeepMind]
   kernel: [Pallas, JAX]
   hardware: [Google TPU]
@@ -2031,6 +2710,8 @@ entries:
   title: 'InCoder-32B-Thinking: Industrial Code World Model for Thinking'
   type: general
   date: 2026-03
+  venue: EMNLP 2026
+  venue_url: https://aclanthology.org/2026.emnlp-main.1827/
   paper: https://arxiv.org/abs/2604.03144
   code: https://github.com/CSJianYang/Industrial-Coder
   institution: [Beihang University]
@@ -2058,7 +2739,7 @@ entries:
   institution: [Huawei CANN]
   kernel: [Ascend C, Catlass, PyPTO, TileLang, Triton]
   hardware: [Ascend]
-  summary: 'Public plugin/agent/skill suite for staged NPU-operator development: architect, developer, reviewer and tester workflows cover direct and registered Ascend C kernels plus Catlass, PyPTO, TileLang and.'
+  summary: CANNBot skills guide agents through designing, implementing, reviewing and testing Ascend operators in Ascend C, Catlass, PyPTO, TileLang and Triton.
 - id: ascendopgenagent
   name: AscendOpGenAgent
   type: industry
@@ -2075,7 +2756,7 @@ entries:
   date: 2026-03
   paper: https://arxiv.org/abs/2604.08590
   code: https://github.com/morganstanley/MSML/tree/ecff6184ab96102b189df8fba16f949a65356ee5/projects/alpha-lab
-  project: https://brendanhogan.github.io/alphalab-paper
+  project: https://brendanhogan.github.io/alphalab-paper/
   institution: [Morgan Stanley]
   kernel: [CUDA]
   hardware: [NVIDIA]
@@ -2085,7 +2766,7 @@ entries:
   type: industry
   date: 2026-03
   code: https://github.com/TongmingLAIC/AKO4ALL
-  project: https://tongminglaic.github.io/AKO
+  project: https://tongminglaic.github.io/AKO/
   institution: [TLAIC]
   kernel: [Triton, CUDA, TileLang]
   hardware: [NVIDIA]
@@ -2099,7 +2780,7 @@ entries:
   paper: https://arxiv.org/abs/2602.24286
   code: https://github.com/BytedTsinghua-SIA/CUDA-Agent
   dataset: https://huggingface.co/datasets/BytedTsinghua-SIA/CUDA-Agent-Ops-6K
-  project: https://cuda-agent.github.io
+  project: https://cuda-agent.github.io/
   institution: [ByteDance, Tsinghua University]
   kernel: [CUDA]
   hardware: [NVIDIA]
@@ -2115,12 +2796,24 @@ entries:
   kernel: [CUDA]
   hardware: [NVIDIA]
   benchmarks: [FlashInfer-Bench]
+- id: optimize-anything
+  name: optimize_anything
+  title: 'optimize_anything: A Universal API for Optimizing any Text Parameter'
+  type: general
+  date: '2026-02-18'
+  venue: CAIS 2026
+  paper: https://arxiv.org/abs/2605.19633
+  project: https://github.com/gepa-ai/gepa
+  blog: https://gepa.dev/blog/2026/02/18/introducing-optimize-anything/
+  institution: [UC Berkeley, MIT]
+  kernel: [CUDA]
 - id: kernelblaster
   name: KernelBlaster
   title: 'KernelBlaster: Continual Cross-Task CUDA Optimization via Memory-Augmented In-Context Reinforcement Learning'
   type: trained
   date: '2026-02-15'
   paper: https://arxiv.org/abs/2602.14293
+  code: https://github.com/NVlabs/KernelBlaster
   institution: [NVIDIA, UC Berkeley]
   kernel: [CUDA]
   hardware: [NVIDIA]
@@ -2171,6 +2864,7 @@ entries:
   type: trained
   date: '2026-02-05'
   venue: ICML 2026
+  venue_url: https://proceedings.mlr.press/v306/liu26fd.html
   paper: https://arxiv.org/abs/2602.05885
   code: https://github.com/hkust-nlp/KernelGYM
   institution: [Hong Kong University of Science and Technology]
@@ -2184,7 +2878,7 @@ entries:
   date: '2026-02-03'
   paper: https://arxiv.org/abs/2602.07040
   code: https://github.com/aster-ai-labs/announcing-results
-  project: https://www.asterlab.ai
+  project: https://www.asterlab.ai/
   institution: [Aster AI Labs]
   hardware: [NVIDIA]
 - id: kernelcraft
@@ -2194,7 +2888,7 @@ entries:
   date: 2026-02
   venue: ICML 2026
   paper: https://proceedings.mlr.press/v306/nie26c.html
-  project: https://kernelcraft-cam.github.io
+  project: https://kernelcraft-cam.github.io/
   institution: [University of Cambridge, Imperial College London, AMD, University of Edinburgh]
   kernel: [Assembly]
   hardware: [NVIDIA, AMD, Google TPU, RISC-V, Research accelerators]
@@ -2203,6 +2897,8 @@ entries:
   title: 'CUDABench: Benchmarking LLMs for Text-to-CUDA Generation'
   type: benchmark
   date: 2026-02
+  venue: NeurIPS 2026
+  venue_url: https://neurips.cc/virtual/2026/loc/sydney/poster/148268
   paper: https://arxiv.org/abs/2603.02236
   code: https://github.com/CUDA-Bench/CUDABench
   dataset: https://huggingface.co/datasets/CUDABench/CUDABench-Set
@@ -2217,7 +2913,7 @@ entries:
   institution: [AMD]
   kernel: [HIP, Triton]
   hardware: [AMD]
-  summary: Agent harness (Claude Code/Codex/Cursor Agent backends) that iterates HIP/Triton kernels against a compile+correctness+speedup grader across 12 LLM-serving kernel types (flash attn, MoE, GEMM, RoPE, K.
+  summary: Apex profiles LLM serving workloads on AMD GPUs and uses coding agents to optimize bottleneck kernels, checking compilation, correctness and speedup.
 - id: ascendcraft
   name: AscendCraft
   title: 'AscendCraft: Automatic Ascend NPU Kernel Generation via DSL-Guided Transcompilation'
@@ -2234,7 +2930,7 @@ entries:
   type: trained
   date: '2026-01-26'
   venue: ICLR 2026
-  paper: https://openreview.net/forum?id=VdLEaGPYWT
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/32400dbdd8b99abe47a49e43dcb1fcf5-Abstract-Conference.html
   code: https://github.com/QiWu-NCIC/SparseRL
   institution: [Institute of Computing Technology (CAS), University of Chinese Academy of Sciences, Hong Kong University of Science and Technology]
   kernel: [CUDA]
@@ -2248,13 +2944,27 @@ entries:
   institution: [Nankai University, Beijing Institute of Computer Technology and Applications]
   kernel: [CUDA]
   hardware: [NVIDIA]
+- id: pacevolve
+  name: PACEvolve
+  title: 'PACEvolve: Enabling Progress-Aware Consistent Evolution'
+  type: general
+  date: '2026-01-15'
+  venue: ICLR Workshop 2026
+  paper: https://arxiv.org/abs/2601.10657
+  code: https://github.com/google/pacevolve
+  institution: [University of Wisconsin-Madison, Google, Google DeepMind, UC San Diego]
+  kernel: [CUDA]
+  hardware: [NVIDIA]
+  benchmarks: [KernelBench]
 - id: ascendkernelgen
   name: AscendKernelGen
   title: 'AscendKernelGen: LLM-Driven Kernel Generation for NPUs'
   type: trained
   date: '2026-01-12'
   venue: ACL Findings 2026
+  venue_url: https://aclanthology.org/2026.findings-acl.1533/
   paper: https://arxiv.org/abs/2601.07160
+  model: https://huggingface.co/AscendKernelGen/KernelGen-LM-MoE-30B
   dataset: https://huggingface.co/datasets/AscendKernelGen/Ascend-COT-v1
   institution: [Peng Cheng Laboratory]
   kernel: [Ascend C]
@@ -2270,11 +2980,12 @@ entries:
   kernel: [CUDA]
   benchmarks: [KernelBench]
 - id: xe-forge
-  name: Xe-Forge
+  name: Xe-Forge / X-Forge
   title: 'Xe-Forge: Multi-Stage LLM-Powered Kernel Optimization for Intel GPU'
-  type: industry
+  type: agentic
   date: 2026-01
-  code: https://github.com/IntelLabs/Xe-Forge
+  paper: https://arxiv.org/abs/2605.26118
+  code: https://github.com/IntelLabs/X-Forge
   institution: [Intel Labs]
   kernel: [Triton]
   hardware: [Intel]
@@ -2287,7 +2998,7 @@ entries:
   venue: ICML 2026
   paper: https://proceedings.mlr.press/v306/yuksekgonul26a.html
   code: https://github.com/test-time-training/discover
-  project: https://test-time-training.github.io/discover
+  project: https://test-time-training.github.io/discover/
   institution: [Stanford University, UC San Diego, Together AI, Astera Institute, NVIDIA]
   hardware: [NVIDIA, AMD]
 - id: tt-lang-claude-skills
@@ -2308,14 +3019,6 @@ entries:
   kernel: [TileLang]
   hardware: [NVIDIA]
   summary: 'Spec-driven operator library: AI agents read declarative manifests (signatures, workloads, roofline formulas), generate TileLang kernels, and self-validate against Speed-of-Light bounds.'
-- id: pacevolve
-  name: PACEvolve
-  title: 'PACEvolve: Enabling Long-Horizon Progress-Aware Consistent Evolution'
-  type: general
-  date: 2026-01
-  venue: ICLR Workshop 2026
-  paper: https://openreview.net/forum?id=7qsTTBK1vU
-  institution: [University of Wisconsin-Madison, Google, Google DeepMind, UC San Diego]
 - id: geak-triton-v2
   name: GEAK-Triton v2
   type: industry
@@ -2345,7 +3048,7 @@ entries:
   paper: https://proceedings.mlsys.org/paper_files/paper/2026/file/37e44c4b5321605735be9761f9b758fc-Paper-Conference.pdf
   code: https://github.com/flashinfer-ai/flashinfer-bench
   dataset: https://huggingface.co/datasets/flashinfer-ai/flashinfer-trace
-  project: https://bench.flashinfer.ai
+  project: https://bench.flashinfer.ai/
   institution: [University of Washington, Carnegie Mellon University, NVIDIA, UC Berkeley, Independent researcher]
   hardware: [NVIDIA]
   benchmarks: [FlashInfer-Bench]
@@ -2355,12 +3058,21 @@ entries:
   type: search
   date: 2026-01
   venue: ICML 2026
-  paper: https://openreview.net/forum?id=s70zO5Lvvj
+  paper: https://proceedings.mlr.press/v306/chong26b.html
   code: https://github.com/yuxuan-z19/cudanalyst
   institution: [Tsinghua University, Beijing National Research Center for Information Science and Technology]
   kernel: [CUDA]
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
+- id: amd-magpie
+  name: Magpie
+  type: tool
+  date: 2026-01
+  code: https://github.com/AMD-AGI/Magpie
+  institution: [AMD]
+  kernel: [HIP, CUDA]
+  hardware: [AMD, NVIDIA]
+  summary: An MCP server lets agents check correctness, compare runtimes, and profile GPU kernels through ROCm and NVIDIA tooling.
 - id: kernelevolve
   name: KernelEvolve
   title: 'KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta'
@@ -2368,7 +3080,7 @@ entries:
   date: '2025-12-29'
   venue: ISCA 2026
   paper: https://arxiv.org/abs/2512.23236
-  blog: https://engineering.fb.com/2026/04/02/developer-tools/kernelevolve-how-metas-ranking-engineer-agent-optimizes-ai-infrastructure
+  blog: https://engineering.fb.com/2026/04/02/developer-tools/kernelevolve-how-metas-ranking-engineer-agent-optimizes-ai-infrastructure/
   institution: [Meta]
   kernel: [CUDA, Triton, TileLang, CUTLASS, HIP]
   hardware: [NVIDIA, Meta MTIA]
@@ -2420,6 +3132,7 @@ entries:
   type: trained
   date: '2025-12-09'
   venue: ICSE Workshop 2026
+  venue_url: https://conf.researchr.org/details/icse-2026/llm4code-2026-papers/17/TritonForge-Profiling-Guided-Framework-for-Automated-Triton-Kernel-Optimization
   paper: https://arxiv.org/abs/2512.09196
   code: https://github.com/RLsys-Foundation/TritonForge
   institution: [RLsys Foundation]
@@ -2428,13 +3141,13 @@ entries:
   benchmarks: [TritonBench]
 - id: tritorx
   name: TritorX
+  title: 'Agentic Operator Generation for ML ASICs'
   type: agentic
   date: '2025-12-03'
   paper: https://arxiv.org/abs/2512.10977
   institution: [Meta]
   kernel: [Triton]
   hardware: [Meta MTIA]
-  summary: Generates functionally-correct Triton ATen kernels at scale for emerging accelerators.
 - id: cuda-l2
   name: CUDA-L2
   title: 'CUDA-L2: Surpassing cuBLAS Performance for Matrix Multiplication through Reinforcement Learning'
@@ -2460,6 +3173,7 @@ entries:
   type: trained
   date: '2025-11-25'
   venue: AAAI 2026
+  venue_url: https://ojs.aaai.org/index.php/AAAI/article/view/40155
   paper: https://arxiv.org/abs/2511.20100
   code: https://github.com/QiMeng-IPRC/QiMeng-Kernel
   institution: [Institute of Computing Technology (CAS)]
@@ -2472,7 +3186,9 @@ entries:
   type: search
   date: '2025-11-24'
   venue: ICML 2026
+  venue_url: https://proceedings.mlr.press/v306/ran26b.html
   paper: https://arxiv.org/abs/2511.18868
+  code: https://github.com/TongmingLAIC/KernelBand
   institution: [Peking University]
   kernel: [Triton]
   hardware: [NVIDIA]
@@ -2483,6 +3199,7 @@ entries:
   type: agentic
   date: '2025-11-21'
   venue: MLSys 2026
+  venue_url: https://mlsys.org/2026/papers/70f7474e-72d3-5275-ad02-764b3e4716c9
   paper: https://arxiv.org/abs/2511.16964
   code: https://github.com/pike-project/pike
   dataset: https://huggingface.co/datasets/knagaitsev/pike-data-compressed
@@ -2495,6 +3212,7 @@ entries:
   type: agentic
   date: '2025-11-19'
   venue: MLSys 2026
+  venue_url: https://mlsys.org/2026/papers/77bdba65-7717-5286-97ce-5b3d1ef45e33
   paper: https://arxiv.org/abs/2511.15915
   code: https://github.com/zhang677/AccelOpt
   institution: [Stanford University, AWS]
@@ -2511,23 +3229,12 @@ entries:
   kernel: [Triton]
   hardware: [NVIDIA]
   benchmarks: [KernelBench]
-- id: cudaforge
-  name: CudaForge
-  title: 'CudaForge: An Agent Framework with Hardware Feedback for CUDA Kernel Optimization'
-  type: agentic
-  date: '2025-11-01'
-  paper: https://arxiv.org/abs/2511.01884
-  code: https://github.com/OptimAI-Lab/CudaForge
-  institution: [University of Minnesota]
-  kernel: [CUDA]
-  hardware: [NVIDIA]
-  benchmarks: [KernelBench]
 - id: kforge
   name: KForge
-  title: 'KForge: A Multi-Agent System for Cross-Platform Kernel Synthesis'
+  title: 'KForge: LLM-Driven Cross-Platform Kernel Generation for AI Accelerators'
   type: agentic
   date: 2025-11
-  venue: ICML Workshop 2026
+  venue: ISCA Workshop 2026
   paper: https://arxiv.org/abs/2606.02963
   institution: [Gimlet Labs]
   kernel: [Triton, CUDA, CUTLASS, HIP, SYCL, Metal]
@@ -2537,7 +3244,7 @@ entries:
   name: KernelFalcon
   type: industry
   date: 2025-11
-  blog: https://pytorch.org/blog/kernelfalcon-autonomous-gpu-kernel-generation-via-deep-agents
+  blog: https://pytorch.org/blog/kernelfalcon-autonomous-gpu-kernel-generation-via-deep-agents/
   institution: [Meta]
   kernel: [Triton]
   hardware: [NVIDIA]
@@ -2549,7 +3256,19 @@ entries:
   type: general
   date: '2025-10-30'
   paper: https://arxiv.org/abs/2510.26144
+  project: https://github.com/baidubce/FM-Agent
   institution: [Baidu]
+- id: cudaforge
+  name: CudaForge
+  title: 'CudaForge: An Agent Framework with Hardware Feedback for CUDA Kernel Optimization'
+  type: agentic
+  date: '2025-10-23'
+  paper: https://arxiv.org/abs/2511.01884
+  code: https://github.com/OptimAI-Lab/CudaForge
+  institution: [University of Minnesota]
+  kernel: [CUDA]
+  hardware: [NVIDIA]
+  benchmarks: [KernelBench]
 - id: opt-r1
   name: Integrating Performance Tools in Model Reasoning for GPU Kernel Optimization
   title: Integrating Performance Tools in Model Reasoning for GPU Kernel Optimization
@@ -2564,6 +3283,7 @@ entries:
   type: agentic
   date: '2025-10-19'
   venue: ICLR 2026
+  venue_url: https://iclr.cc/virtual/2026/poster/10007471
   paper: https://arxiv.org/abs/2510.16996
   institution: [Meta]
   kernel: [CUDA]
@@ -2587,6 +3307,8 @@ entries:
   date: '2025-10-08'
   paper: https://arxiv.org/abs/2510.07356
   model: https://huggingface.co/lkongam/KernelCoder
+  dataset: https://huggingface.co/datasets/lkongam/ConCuR
+  project: https://lkongam.github.io/ConCuR/
   institution: [Hong Kong University of Science and Technology]
   kernel: [Triton]
   hardware: [NVIDIA]
@@ -2634,7 +3356,7 @@ entries:
   type: industry
   date: 2025-10
   code: https://github.com/flagos-ai/kernelgen
-  project: https://kernelgen.flagos.io
+  project: https://kernelgen.flagos.io/
   institution: [Flagos]
   kernel: [Triton]
   hardware: [NVIDIA]
@@ -2662,7 +3384,8 @@ entries:
   type: benchmark
   date: '2025-09-09'
   venue: ICML 2026
-  paper: https://openreview.net/forum?id=Htq2loTQTL
+  paper: https://proceedings.mlr.press/v306/guan26d.html
+  code: https://github.com/yil384/TritonGym
   kernel: [Triton]
   hardware: [NVIDIA]
 - id: astra
@@ -2725,6 +3448,7 @@ entries:
   type: trained
   date: '2025-07-18'
   venue: ICLR 2026
+  venue_url: https://iclr.cc/virtual/2026/poster/10007945
   paper: https://arxiv.org/abs/2507.14111
   code: https://github.com/ornith-ai/CUDA-L1
   institution: [DeepReinforce]
@@ -2737,6 +3461,7 @@ entries:
   type: trained
   date: '2025-07-11'
   venue: ICLR 2026
+  venue_url: https://iclr.cc/virtual/2026/poster/10006612
   paper: https://arxiv.org/abs/2507.11948
   institution: [Cognition]
   kernel: [CUDA]
@@ -2760,6 +3485,7 @@ entries:
   date: 2025-07
   venue: ACL Findings 2025
   paper: https://aclanthology.org/2025.findings-acl.446/
+  artifacts: https://github.com/QiMeng-IPRC/QiMeng-Attention
   institution: [Institute of Computing Technology (CAS)]
   kernel: [CUDA]
   hardware: [NVIDIA]
@@ -2837,7 +3563,9 @@ entries:
   type: search
   date: '2025-05-07'
   venue: IJCAI 2025
+  venue_url: https://ijcai.org/proceedings/2025/783
   paper: https://arxiv.org/abs/2505.06302
+  artifacts: https://github.com/QiMeng-IPRC/QiMeng-TensorOp
   institution: [Institute of Computing Technology (CAS)]
   kernel: [CUDA]
   hardware: [NVIDIA, RISC-V]
@@ -2847,7 +3575,9 @@ entries:
   type: agentic
   date: '2025-05-04'
   venue: OSDI 2025
+  venue_url: https://www.usenix.org/conference/osdi25/presentation/dong
   paper: https://arxiv.org/abs/2505.02146
+  code: https://github.com/QiMeng-IPRC/QiMeng-Xpiler
   institution: [Institute of Computing Technology (CAS), University of Science and Technology of China, Cambricon]
   kernel: [CUDA, HIP]
   hardware: [NVIDIA, AMD, CPU, Cambricon]
@@ -2877,7 +3607,7 @@ entries:
   venue: ACL Findings 2025
   paper: https://aclanthology.org/2025.findings-acl.1183/
   code: https://github.com/thunlp/TritonBench
-  model: https://huggingface.co/collections/LiShangZ/tritonbench-67c0016bc8a8654cfd612a1a
+  model: https://huggingface.co/collections/LiShangZ/tritonbench
   institution: [Tianjin University, Harbin Institute of Technology, Hong Kong University of Science and Technology (Guangzhou), Tsinghua University]
   kernel: [Triton]
   hardware: [NVIDIA]
@@ -2889,6 +3619,7 @@ entries:
   date: 2025-02
   venue: AAAI 2025
   paper: https://ojs.aaai.org/index.php/AAAI/article/view/34461
+  artifacts: https://github.com/QiMeng-IPRC/QiMeng-GEMM
   institution: [Institute of Computing Technology (CAS)]
   kernel: [CUDA]
   hardware: [NVIDIA, RISC-V]
@@ -2921,7 +3652,11 @@ entries:
   title: 'RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts'
   type: general
   date: '2024-11-22'
+  venue: ICML 2025
+  venue_url: https://icml.cc/virtual/2025/poster/46519
   paper: https://arxiv.org/abs/2411.15114
+  code: https://github.com/METR/RE-Bench
+  code_status: archived
   institution: [METR]
   kernel: [Triton]
 - id: vscuda

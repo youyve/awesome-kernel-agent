@@ -1,16 +1,26 @@
 # Open-source and industry systems
 
-[← README](../README.md) · 28 entries, newest first
+[← README](../README.md) · 30 entries, newest first
 
 _Open-source repositories, products, and vendor systems without a research paper._
 
 ## 2026
 
-- **ServingStudio** [![Stars](https://img.shields.io/github/stars/SyFI-ServingStudio/ServingStudio)](https://github.com/SyFI-ServingStudio/ServingStudio) [![Blog](https://img.shields.io/badge/Blog-UW-blue)](https://syfi.cs.washington.edu/blog/2026-09-24-introducing-servingstudio) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/sgl-project/sglang/pull/38560)
+- **infer-climb** [![Stars](https://img.shields.io/github/stars/Sudhendra/infer-climb)](https://github.com/Sudhendra/infer-climb) [![Model](https://img.shields.io/badge/Model-HuggingFace-yellow)](https://huggingface.co/Sudhendra/infer-climb-inkling2s-v4-ceiling) [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/Sudhendra/infer-climb-sft-v1)
+  - *Trains adapters for multi-turn kernel optimization with supervised fine-tuning and reinforcement learning using GPU timing and correctness checks.*
+  - **Type:** Open-source / industry system · **Kernel:** `CUDA` `Triton` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
+- **EvoInf-EvoKernel** [![Stars](https://img.shields.io/github/stars/infinigence/EvoInf-EvoKernel)](https://github.com/infinigence/EvoInf-EvoKernel)
+  - *Coordinates coding agents in isolated workspaces, shares GPU access and tracks the best measured kernel across agent handoffs.*
+  - **Institution:** Infinigence
+  - **Type:** Open-source / industry system · **Kernel:** `Triton` `TileLang` `CuTe` `CUDA` `PTX` · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench
+- **MetaX Kernel Agent** [![Stars](https://img.shields.io/github/stars/neverthee/metax-kernel-agent)](https://github.com/neverthee/metax-kernel-agent)
+  - *A coding agent runs kernel experiments on a MetaX C500 and a separate reviewer checks the recorded results before a candidate can replace the baseline.*
+  - **Type:** Open-source / industry system · **Hardware:** MetaX
+- **ServingStudio** [![Stars](https://img.shields.io/github/stars/SyFI-ServingStudio/ServingStudio)](https://github.com/SyFI-ServingStudio/ServingStudio) [![Blog](https://img.shields.io/badge/Blog-UW-blue)](https://syfi.cs.washington.edu/blog/2026-09-24-introducing-servingstudio/) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/sgl-project/sglang/pull/38560)
   - *Agent workbench that uses serving simulation, kernel profiling and hardware validation to implement kernel and serving-stack improvements.*
   - **Institution:** University of Washington · SyFI Lab
   - **Type:** Open-source / industry system · **Hardware:** NVIDIA
-- **GEAK v4** [![Stars](https://img.shields.io/github/stars/AMD-AGI/GEAK)](https://github.com/AMD-AGI/GEAK) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://rocm.docs.amd.com/projects/geak/en/latest) [![Blog](https://img.shields.io/badge/Blog-AMD-blue)](https://www.amd.com/en/developer/resources/technical-articles/2026/geak-v4.html)
+- **GEAK v4** [![Stars](https://img.shields.io/github/stars/AMD-AGI/GEAK)](https://github.com/AMD-AGI/GEAK) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://rocm.docs.amd.com/projects/geak/en/latest/) [![Blog](https://img.shields.io/badge/Blog-AMD-blue)](https://www.amd.com/en/developer/resources/technical-articles/2026/geak-v4.html)
   - *AMD's multi-agent kernel optimizer spans HIP, Triton, FlyDSL, TileLang and Composable Kernel.*
   - **Institution:** AMD-AGI
   - **Type:** Open-source / industry system · **Kernel:** `HIP` `Triton` `FlyDSL` `TileLang` `Composable Kernel` · **Hardware:** AMD
@@ -19,14 +29,11 @@ _Open-source repositories, products, and vendor systems without a research paper
   - **Institution:** BiSheng-Compiler-Agents
   - **Type:** Open-source / industry system · **Kernel:** `Triton` · **Hardware:** Ascend
 - **Qwen3.7-Max Autonomous Kernel Optimization** [![Blog](https://img.shields.io/badge/Blog-Qwen-blue)](https://qwen.ai/blog?id=qwen3.7)
-  - *Qwen3.7-Max autonomously optimized SGLang's Extend Attention Kernel for a previously-unseen accelerator (T-Head Zhenwu M890 PPU, styled 'ZW-M890' in Qwen's own blog) with no hardware docs/reference ke.*
+  - *Qwen3.7-Max wrote, profiled and optimized SGLang's Extend Attention kernel on a T-Head ZW-M890 PPU without hardware documentation or example kernels.*
   - **Institution:** Alibaba (Qwen Team)
   - **Type:** Open-source / industry system · **Kernel:** `Triton` · **Hardware:** T-Head PPU
 - **MoE-Kernel-Agent: Full-Agent Technical Write-up** [![Stars](https://img.shields.io/github/stars/Jerry2423/MoE-Kernel-Agent)](https://github.com/Jerry2423/MoE-Kernel-Agent)
   - **Type:** Open-source / industry system · **Kernel:** `Triton` · **Hardware:** NVIDIA · **Benchmark:** FlashInfer-Bench
-- **Kernel Design Agents (KDA): Developing GPU Kernels with Agentic Loops** [![Stars](https://img.shields.io/github/stars/NVlabs/kda)](https://github.com/NVlabs/kda)
-  - **Institution:** MIT HAN Lab
-  - **Type:** Open-source / industry system · **Kernel:** `CUDA` · **Hardware:** NVIDIA · **Benchmark:** FlashInfer-Bench
 - **KDA-Pilot** [![Stars](https://img.shields.io/github/stars/BBuf/KDA-Pilot)](https://github.com/BBuf/KDA-Pilot)
   - *Evidence-first autonomous SGLang kernel-optimization campaigns with production baselines, strict correctness gates, NCU/KernelWiki evidence, and replayable logs.*
   - **Institution:** RadixArk
@@ -40,19 +47,23 @@ _Open-source repositories, products, and vendor systems without a research paper
 - **AKO4X: AKO: Agentic Kernel Optimization** [![Stars](https://img.shields.io/github/stars/TongmingLAIC/AKO4X)](https://github.com/TongmingLAIC/AKO4X)
   - **Institution:** TLAIC
   - **Type:** Open-source / industry system · **Kernel:** `Triton` `CUDA` `TileLang` `CUTLASS` `CuTe` · **Hardware:** NVIDIA · **Benchmark:** FlashInfer-Bench
+- **Cursor Multi-Agent Kernel Optimization** [![Blog](https://img.shields.io/badge/Blog-Cursor-blue)](https://cursor.com/blog/multi-agent-kernels) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/anysphere/kernel-optimization-results)
+  - *A planner coordinated parallel agents to optimize 235 kernels from over 124 open-source models on 27 NVIDIA B200 GPUs using SOL-ExecBench.*
+  - **Institution:** Cursor, NVIDIA
+  - **Type:** Open-source / industry system · **Kernel:** `CUDA` `CUTLASS` `CuTe` `PTX` · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench
 - **TileGym** [![Stars](https://img.shields.io/github/stars/NVIDIA/TileGym)](https://github.com/NVIDIA/TileGym) [![Blog](https://img.shields.io/badge/Blog-NVIDIA-blue)](https://developer.nvidia.com/blog/automating-gpu-kernel-translation-with-ai-agents-cutile-python-to-cutile-jl)
   - *LLM agent 'skill' auto-translating cuTile Python kernels to cuTile.jl (Julia) in one validated pass (17 rules, static validator).*
   - **Institution:** NVIDIA
   - **Type:** Open-source / industry system · **Kernel:** `cuTile` · **Hardware:** NVIDIA
-- **Neuron Agentic Development** [![Stars](https://img.shields.io/github/stars/aws-neuron/neuron-agentic-development)](https://github.com/aws-neuron/neuron-agentic-development) [![Blog](https://img.shields.io/badge/Blog-AWS-blue)](https://aws.amazon.com/blogs/machine-learning/stop-hand-tuning-kernels-how-neuron-agentic-development-accelerates-aws-trainium-optimizations)
+- **Neuron Agentic Development** [![Stars](https://img.shields.io/github/stars/aws-neuron/neuron-agentic-development)](https://github.com/aws-neuron/neuron-agentic-development) [![Blog](https://img.shields.io/badge/Blog-AWS-blue)](https://aws.amazon.com/blogs/machine-learning/stop-hand-tuning-kernels-how-neuron-agentic-development-accelerates-aws-trainium-optimizations/)
   - *Open-source agent/skill toolkit for the NKI kernel lifecycle: authoring, debugging, profiling, performance optimization, and API migration on Trainium and Inferentia.*
   - **Institution:** AWS
   - **Type:** Open-source / industry system · **Kernel:** `NKI` · **Hardware:** AWS Neuron
-- **Cursor Multi-Agent Kernel Optimization** [![Blog](https://img.shields.io/badge/Blog-Cursor-blue)](https://cursor.com/blog/multi-agent-kernels) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/anysphere/kernel-optimization-results)
-  - *Planner + autonomous parallel workers optimized 235 kernels from 124+ open-source models (CUDA C w/ inline PTX and CuTe DSL) on 27x Blackwell B200 over 3 weeks using NVIDIA's SOL-ExecBench test-debug-.*
-  - **Institution:** Cursor, NVIDIA
-  - **Type:** Open-source / industry system · **Kernel:** `CUDA` `CUTLASS` `CuTe` `PTX` · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench
-- **Standard Kernel** [![Blog](https://img.shields.io/badge/Blog-Standard_Kernel-blue)](https://standardkernel.com/blog/announcing-our-seed-round-is-kernel-generation-solved)
+- **Liger Kernel Skills** [![Code](https://img.shields.io/badge/Code-GitHub-blue)](https://github.com/linkedin/Liger-Kernel/tree/main/.agents/skills)
+  - *Agent workflows generate Triton kernels from PyTorch references, integrate them into Liger Kernel, and profile and optimize existing operators.*
+  - **Institution:** LinkedIn
+  - **Type:** Open-source / industry system · **Kernel:** `Triton` · **Hardware:** NVIDIA
+- **Standard Kernel** [![Blog](https://img.shields.io/badge/Blog-Standard_Kernel-blue)](https://standardkernel.com/blog/announcing-our-seed-round-is-kernel-generation-solved/)
   - *Hybrid program-analysis + LLM reasoning at the PTX layer across Triton / TileLang / ThunderKittens / CUTLASS.*
   - **Institution:** Standard Kernel
   - **Type:** Open-source / industry system · **Kernel:** `PTX` · **Hardware:** NVIDIA
@@ -60,28 +71,25 @@ _Open-source repositories, products, and vendor systems without a research paper
   - *Multi-agent inference optimization across serving settings, framework source, and generated GPU kernels, with independent end-to-end measurement and a reusable recipe knowledge base.*
   - **Institution:** AMD
   - **Type:** Open-source / industry system · **Kernel:** `HIP` `Triton` `FlyDSL` · **Hardware:** AMD
-- **PyTorch KernelAgent** [![Stars](https://img.shields.io/github/stars/meta-pytorch/KernelAgent)](https://github.com/meta-pytorch/KernelAgent) [![Blog](https://img.shields.io/badge/Blog-PyTorch-blue)](https://pytorch.org/blog/kernelagent-hardware-guided-gpu-kernel-optimization-via-multi-agent-orchestration)
+- **PyTorch KernelAgent** [![Stars](https://img.shields.io/github/stars/meta-pytorch/KernelAgent)](https://github.com/meta-pytorch/KernelAgent) [![Blog](https://img.shields.io/badge/Blog-PyTorch-blue)](https://pytorch.org/blog/kernelagent-hardware-guided-gpu-kernel-optimization-via-multi-agent-orchestration/)
   - *5-agent system (Profiler / Judge / Analyze / Orchestrator / Benchmark) + NCU + roofline.*
   - **Institution:** Meta
   - **Type:** Open-source / industry system · **Kernel:** `Triton` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
 - **CANNBot Skills** [![Code](https://img.shields.io/badge/Code-GitCode-blue)](https://gitcode.com/cann/cannbot-skills) [![Changelog](https://img.shields.io/badge/Changelog-GitCode-blue)](https://gitcode.com/cann/cannbot-skills/blob/master/CHANGELOG.md)
-  - *Public plugin/agent/skill suite for staged NPU-operator development: architect, developer, reviewer and tester workflows cover direct and registered Ascend C kernels plus Catlass, PyPTO, TileLang and.*
+  - *CANNBot skills guide agents through designing, implementing, reviewing and testing Ascend operators in Ascend C, Catlass, PyPTO, TileLang and Triton.*
   - **Institution:** Huawei CANN
   - **Type:** Open-source / industry system · **Kernel:** `Ascend C` `Catlass` `PyPTO` `TileLang` `Triton` · **Hardware:** Ascend
 - **AscendOpGenAgent** [![Stars](https://img.shields.io/github/stars/Just-it/AscendOpGenAgent)](https://github.com/Just-it/AscendOpGenAgent) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/Just-it/AscendOpGenAgent/tree/main/archive_tasks)
   - *Claude Code agent and skill workflows generate and validate Triton-Ascend and Ascend C operators, with batch evaluation and an AutoResearch plan/edit/evaluate/keep-or-discard loop.*
   - **Type:** Open-source / industry system · **Kernel:** `Triton` `Ascend C` · **Hardware:** Ascend
-- **AKO / AKO4ALL** [![Stars](https://img.shields.io/github/stars/TongmingLAIC/AKO4ALL)](https://github.com/TongmingLAIC/AKO4ALL) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://tongminglaic.github.io/AKO)
+- **AKO / AKO4ALL** [![Stars](https://img.shields.io/github/stars/TongmingLAIC/AKO4ALL)](https://github.com/TongmingLAIC/AKO4ALL) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://tongminglaic.github.io/AKO/)
   - *Generic coding-agent harness for kernel optimization.*
   - **Institution:** TLAIC
   - **Type:** Open-source / industry system · **Kernel:** `Triton` `CUDA` `TileLang` · **Hardware:** NVIDIA · **Benchmark:** SOL-ExecBench
 - **Apex** [![Stars](https://img.shields.io/github/stars/AMD-AGI/Apex)](https://github.com/AMD-AGI/Apex)
-  - *Agent harness (Claude Code/Codex/Cursor Agent backends) that iterates HIP/Triton kernels against a compile+correctness+speedup grader across 12 LLM-serving kernel types (flash attn, MoE, GEMM, RoPE, K.*
+  - *Apex profiles LLM serving workloads on AMD GPUs and uses coding agents to optimize bottleneck kernels, checking compilation, correctness and speedup.*
   - **Institution:** AMD
   - **Type:** Open-source / industry system · **Kernel:** `HIP` `Triton` · **Hardware:** AMD
-- **Xe-Forge: Multi-Stage LLM-Powered Kernel Optimization for Intel GPU** [![Stars](https://img.shields.io/github/stars/IntelLabs/Xe-Forge)](https://github.com/IntelLabs/Xe-Forge)
-  - **Institution:** Intel Labs
-  - **Type:** Open-source / industry system · **Kernel:** `Triton` · **Hardware:** Intel · **Benchmark:** KernelBench
 - **TT-Lang + Claude Skills** [![Stars](https://img.shields.io/github/stars/tenstorrent/tt-lang)](https://github.com/tenstorrent/tt-lang)
   - *Python-embedded DSL for Tenstorrent hardware with AI codegen in the loop.*
   - **Institution:** Tenstorrent
@@ -97,11 +105,11 @@ _Open-source repositories, products, and vendor systems without a research paper
 
 ## 2025
 
-- **KernelFalcon** [![Blog](https://img.shields.io/badge/Blog-PyTorch-blue)](https://pytorch.org/blog/kernelfalcon-autonomous-gpu-kernel-generation-via-deep-agents)
+- **KernelFalcon** [![Blog](https://img.shields.io/badge/Blog-PyTorch-blue)](https://pytorch.org/blog/kernelfalcon-autonomous-gpu-kernel-generation-via-deep-agents/)
   - *Predecessor of PyTorch KernelAgent.*
   - **Institution:** Meta
   - **Type:** Open-source / industry system · **Kernel:** `Triton` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
-- **KernelGen (Flagos)** [![Stars](https://img.shields.io/github/stars/flagos-ai/kernelgen)](https://github.com/flagos-ai/kernelgen) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://kernelgen.flagos.io)
+- **KernelGen (Flagos)** [![Stars](https://img.shields.io/github/stars/flagos-ai/kernelgen)](https://github.com/flagos-ai/kernelgen) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://kernelgen.flagos.io/)
   - *Interactive kernel generation platform.*
   - **Institution:** Flagos
   - **Type:** Open-source / industry system · **Kernel:** `Triton` · **Hardware:** NVIDIA

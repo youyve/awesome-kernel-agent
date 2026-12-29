@@ -1,39 +1,42 @@
 # General-purpose systems with kernel results
 
-[← README](../README.md) · 43 entries, newest first
+[← README](../README.md) · 44 entries, newest first
 
 _General agents, optimizers, or code models whose evaluations include kernel tasks._
 
 ## 2026
 
-- **MLEvolver: Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents** [![arXiv](https://img.shields.io/badge/arXiv-26.11-red)](https://arxiv.org/abs/2611.28244)
+- **AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.29913)
+  - **Institution:** Stanford University, NVIDIA
+  - **Type:** General-purpose system · **Kernel:** `NKI` · **Hardware:** Research accelerators, AWS Neuron · **Benchmark:** NKIBench
+- **MLEvolver: Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents** [![arXiv](https://img.shields.io/badge/arXiv-26.11-red)](https://arxiv.org/abs/2611.28244) [![Stars](https://img.shields.io/github/stars/HKUST-KnowComp/MLEvolver)](https://github.com/HKUST-KnowComp/MLEvolver)
   - **Institution:** Hong Kong University of Science and Technology, University of Tokyo, National Taiwan University, NVIDIA
   - **Type:** General-purpose system · **Kernel:** `CUDA` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
-- **Evolving Agent Teams** [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-26-green)](https://arxiv.org/abs/2610.36848) [![Stars](https://img.shields.io/github/stars/caoshiyi/EAT)](https://github.com/caoshiyi/EAT) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/caoshiyi/eat-kernels)
+- **Evolving Agent Teams** [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-26-green)](https://neurips.cc/virtual/2026/loc/atlanta/poster/153181) [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.36848) [![Stars](https://img.shields.io/github/stars/caoshiyi/EAT)](https://github.com/caoshiyi/EAT) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/caoshiyi/eat-kernels)
   - **Institution:** UC Berkeley
   - **Type:** General-purpose system · **Kernel:** `CUDA` `CuTe` `HIP` · **Hardware:** NVIDIA, AMD, Apple · **Benchmark:** FlashInfer-Bench
-- **Organon: From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.33046)
+- **Organon: From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.33046) [![Stars](https://img.shields.io/github/stars/cheikh025/Organon)](https://github.com/cheikh025/Organon)
   - **Institution:** Huawei
   - **Type:** General-purpose system
 - **An important Bottleneck in LLM Optimizers: Principle-Level Local Optima** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.24291)
   - **Institution:** University of Manchester, University of Chinese Academy of Sciences, Zhongguancun Academy, NVIDIA, XinZhuAI, Honda Research Institute Europe
   - **Type:** General-purpose system
-- **AReaL-RSI: Adaptive Scaling and Coordination of Recursive Self-Improvement** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.18083)
+- **AReaL-RSI: Adaptive Scaling and Coordination of Recursive Self-Improvement** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.18083) [![Stars](https://img.shields.io/github/stars/areal-project/AReaL-RSI)](https://github.com/areal-project/AReaL-RSI)
   - **Institution:** Ant Group, Zhejiang University, Hong Kong University of Science and Technology
   - **Type:** General-purpose system · **Hardware:** NVIDIA · **Benchmark:** KernelBench
-- **HarnessTTT: Learn to Optimize Harness at Test-Time for Scientific Discovery** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.17370)
+- **HarnessTTT: Learn to Optimize Harness at Test-Time for Scientific Discovery** [![ICLR 2027](https://img.shields.io/badge/ICLR-27-green)](https://openreview.net/forum?id=T4I5nd5qHf&noteId=s4XDhBrFvF) [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.17370) [![Stars](https://img.shields.io/github/stars/SaFo-Lab/HarnessTTT)](https://github.com/SaFo-Lab/HarnessTTT) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://gray311.github.io/harnessrl/) [![Artifacts](https://img.shields.io/badge/Artifacts-HuggingFace-lightgrey)](https://huggingface.co/datasets/gray311/HarnessRL)
   - **Institution:** University of Wisconsin-Madison, NVIDIA, Johns Hopkins University, Stanford University, Meta
   - **Type:** General-purpose system
-- **AutoEnvScaling: Automating the Data Flywheel with Terminal Agents** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.14163)
+- **AutoEnvScaling: Automating the Data Flywheel with Terminal Agents** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.14163) [![Stars](https://img.shields.io/github/stars/MSR-Orchard/AutoEnvScaling)](https://github.com/MSR-Orchard/AutoEnvScaling) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://microsoft.github.io/Orchard-Agentic/autoenvscaling/)
   - **Institution:** Northeastern University, Microsoft, Stanford University, University of Washington, University of North Carolina at Chapel Hill
   - **Type:** General-purpose system
-- **UTT: Universal Textual Teaching for LLMs** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.12114)
+- **UTT: Universal Textual Teaching for LLMs** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.12114) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://alexlu99.github.io/UTT/)
   - **Institution:** Westlake University
   - **Type:** General-purpose system
 - **SkillMorph: Trajectory-Guided Fault Localization for Agent Skill Evolution** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.11858)
   - **Institution:** Nanjing University, Hong Kong Polytechnic University
   - **Type:** General-purpose system
-- **Stateless Language Agents: Scaling Long-Horizon Automated Research** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.07625) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://github.com/Alex-q-z/stateless-language-agents)
+- **Stateless Language Agents: Scaling Long-Horizon Automated Research** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.07625) [![Stars](https://img.shields.io/github/stars/Alex-q-z/stateless-language-agents)](https://github.com/Alex-q-z/stateless-language-agents)
   - **Institution:** Stanford University, Carnegie Mellon University, University of Washington, SambaNova Systems, UC Berkeley
   - **Type:** General-purpose system · **Kernel:** `Triton` · **Benchmark:** SOL-ExecBench
 - **Guidance-TTT: Evolving in Thought Space: Training a Small Model at Test Time Unlocks Better Discoveries** [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.06269)
@@ -42,59 +45,59 @@ _General agents, optimizers, or code models whose evaluations include kernel tas
 - **PCPO: Self-Evolving Algorithm-Design Agents: Escaping In-Context Evolutionary Stagnation via Population-Curated Policy Optimization** [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.38757)
   - **Institution:** Nanjing University, Huawei
   - **Type:** General-purpose system
-- **CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents** [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.26779)
+- **CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents** [![ICLR 2027](https://img.shields.io/badge/ICLR-27-green)](https://openreview.net/forum?id=9xIhJWqfbr&noteId=7juDKWXumt) [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.26779) [![Stars](https://img.shields.io/github/stars/nguyenvuthientrang/cliffcompaction)](https://github.com/nguyenvuthientrang/cliffcompaction)
   - **Institution:** Carnegie Mellon University, Bosch
   - **Type:** General-purpose system · **Kernel:** `CUDA`
-- **Test-Time Compute Scales Better with Parallel Agent Teams** [![arXiv](https://img.shields.io/badge/arXiv-26.11-red)](https://arxiv.org/abs/2611.09798) [![Code unavailable](https://img.shields.io/badge/Code-unavailable-lightgrey)](https://github.com/modal-projects/parallel-agent-teams-scaling)
+- **Test-Time Compute Scales Better with Parallel Agent Teams** [![ICLR 2027](https://img.shields.io/badge/ICLR-27-green)](https://openreview.net/forum?id=ZweFYN4Dy1&noteId=x54WcIofSr) [![arXiv](https://img.shields.io/badge/arXiv-26.11-red)](https://arxiv.org/abs/2611.09798) [![Stars](https://img.shields.io/github/stars/modal-projects/parallel-agent-teams-scaling)](https://github.com/modal-projects/parallel-agent-teams-scaling)
   - **Institution:** Duke University, Modal Labs, Princeton University, New York University
   - **Type:** General-purpose system · **Hardware:** NVIDIA · **Benchmark:** KernelBench.com, KernelBench-Verified
 - **REL: Recursive Experience Learning: As Agents Learn, Worlds Evolve** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=pR1aRoteXn)
   - **Type:** General-purpose system
-- **AutoScaffold: AI-Guided Scaffolding for Reinforcement Learning of Language Models** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=KPRr8wWiqO)
-  - **Type:** General-purpose system
-- **LC-DFT: Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=o4wq2eZYdl)
-  - **Type:** General-purpose system
-- **DuoDiscover: Code Optimization by Discovering What to Optimize and How to Evaluate** [![OpenReview](https://img.shields.io/badge/OpenReview-26.09-lightgrey)](https://openreview.net/forum?id=8ToDSnOfqT)
-  - **Type:** General-purpose system
-- **Dream-RSI: Recursive Self-Improvement through Evolving Worlds** [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.14858) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://github.com/zhengkid/Dream-RSI)
+- **AutoScaffold: AI-Guided Scaffolding for Reinforcement Learning of Language Models** [![ICLR 2027](https://img.shields.io/badge/ICLR-27-green)](https://openreview.net/forum?id=KPRr8wWiqO&noteId=VG4sfnEPsA) [![arXiv](https://img.shields.io/badge/arXiv-26.11-red)](https://arxiv.org/abs/2611.14515)
+  - **Institution:** University of Minnesota, JPMorgan AI Research
+  - **Type:** General-purpose system · **Hardware:** NVIDIA · **Benchmark:** KernelBench
+- **LC-DFT: Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery** [![arXiv](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.21499) [![Stars](https://img.shields.io/github/stars/test-time-search/discovery-frontier)](https://github.com/test-time-search/discovery-frontier) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://test-time-search.github.io/discovery-frontier/)
+  - **Institution:** Texas A&M University
+  - **Type:** General-purpose system · **Kernel:** `Triton` · **Hardware:** NVIDIA
+- **DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck** [![ICLR 2027](https://img.shields.io/badge/ICLR-27-green)](https://openreview.net/forum?id=8ToDSnOfqT&noteId=VN1y7uuntr) [![arXiv](https://img.shields.io/badge/arXiv-26.10-red)](https://arxiv.org/abs/2610.17184) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://duodiscover.github.io/) [![Artifacts](https://img.shields.io/badge/Artifacts-GitHub-lightgrey)](https://github.com/FlashML-org/FreeToken/pull/619)
+  - **Institution:** Google, UC Berkeley, Stanford University
+  - **Type:** General-purpose system · **Hardware:** NVIDIA, Google TPU · **Benchmark:** SOL-ExecBench, FA4, JAXBench, TPU-Inference
+- **Dream-RSI: Recursive Self-Improvement through Evolving Worlds** [![ICLR 2027](https://img.shields.io/badge/ICLR-27-green)](https://openreview.net/forum?id=9WcfDMfDue&noteId=fkskm1Sivi) [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.14858) [![Stars](https://img.shields.io/github/stars/google-research/dream-rsi)](https://github.com/google-research/dream-rsi) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://www.dream-rsi.com/)
   - **Institution:** Google, Google DeepMind, University of Maryland, University of Virginia
   - **Type:** General-purpose system · **Kernel:** `Triton` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
 - **EvoMem: Memory-Augmented Evolution for Code Optimization** [![arXiv](https://img.shields.io/badge/arXiv-26.08-red)](https://arxiv.org/abs/2608.10795)
   - **Institution:** Applied AI Institute, Lomonosov Moscow State University
   - **Type:** General-purpose system · **Kernel:** `Triton` · **Hardware:** NVIDIA
-- **Argus: A General-Purpose Agentic Reasoning Runtime for Long-Horizon Tasks** [![arXiv](https://img.shields.io/badge/arXiv-26.08-red)](https://arxiv.org/abs/2608.05144)
+- **Argus: A General-Purpose Agentic Reasoning Runtime for Long-Horizon Tasks** [![arXiv](https://img.shields.io/badge/arXiv-26.08-red)](https://arxiv.org/abs/2608.05144) [![Stars](https://img.shields.io/github/stars/microsoft/ArgusAgent)](https://github.com/microsoft/ArgusAgent) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://argusbot.cn/)
   - **Type:** General-purpose system
-- **iCoder-27B: Recursive AI-Led Development of Frontier Industrial Coding Model** [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.29626)
+- **iCoder-27B: Recursive AI-Led Development of Frontier Industrial Coding Model** [![arXiv](https://img.shields.io/badge/arXiv-26.09-red)](https://arxiv.org/abs/2609.29626) [![Stars](https://img.shields.io/github/stars/bingreeky/iCoder)](https://github.com/bingreeky/iCoder) [![Model](https://img.shields.io/badge/Model-HuggingFace-yellow)](https://huggingface.co/i-Coder/iCoder-27B)
   - **Institution:** Shanghai Jiao Tong University, National University of Singapore, DP Technology, Endless Frontier
   - **Type:** General-purpose system · **Kernel:** `Triton`
-- **ResearchArena: Evaluating Sabotage and Monitoring in Automated AI R&D** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.19321)
+- **ResearchArena: Evaluating Sabotage and Monitoring in Automated AI R&D** [![arXiv](https://img.shields.io/badge/arXiv-26.07-red)](https://arxiv.org/abs/2607.19321) [![Stars](https://img.shields.io/github/stars/aisa-group/ResearchArena)](https://github.com/aisa-group/ResearchArena)
   - **Institution:** ELLIS Institute Tübingen, Max Planck Institute for Intelligent Systems, Tübingen AI Center, ETH Zurich, University of Amsterdam
   - **Type:** General-purpose system · **Kernel:** `CUDA`
 - **Foundry: Host-Owned Trust and Memory for Long-Horizon Agent Swarms** [![ICML Workshop 2026](https://img.shields.io/badge/ICML_Workshop-26-green)](https://openreview.net/forum?id=MWLIRDa4DC)
   - **Institution:** UC Berkeley, Together AI, Stanford University, University of Texas at Austin
   - **Type:** General-purpose system
-- **AutoLab: Can Frontier Models Solve Long-Horizon Auto Research and Engineering Tasks?** [![arXiv](https://img.shields.io/badge/arXiv-26.06-red)](https://arxiv.org/abs/2606.05080)
+- **AutoLab: Can Frontier Models Solve Long-Horizon Auto Research and Engineering Tasks?** [![arXiv](https://img.shields.io/badge/arXiv-26.06-red)](https://arxiv.org/abs/2606.05080) [![Stars](https://img.shields.io/github/stars/autolabhq/autolab)](https://github.com/autolabhq/autolab) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://autolab.moe/)
   - **Institution:** University of Washington, Bake AI, UC San Diego, University of Notre Dame, University of Waterloo, NVIDIA, Google, MIT-IBM Computing Research Lab, National University of Singapore, Stanford University, Independent researcher, Princeton University, UC Santa Barbara, MIT
   - **Type:** General-purpose system · **Kernel:** `CUDA`
-- **SIA: Self Improving AI with Harness & Weight Updates** [![arXiv](https://img.shields.io/badge/arXiv-26.05-red)](https://arxiv.org/abs/2605.27276)
+- **SIA: Self Improving AI with Harness & Weight Updates** [![arXiv](https://img.shields.io/badge/arXiv-26.05-red)](https://arxiv.org/abs/2605.27276) [![Stars](https://img.shields.io/github/stars/hexo-ai/sia)](https://github.com/hexo-ai/sia)
   - **Institution:** Hexo Labs, University of Oxford
   - **Type:** General-purpose system
 - **Prior Knowledge or Search? A Study of LLM Agents in Hardware-Aware Code Optimization** [![arXiv](https://img.shields.io/badge/arXiv-26.05-red)](https://arxiv.org/abs/2605.19782)
   - **Institution:** Applied AI Institute, ITMO University, Yandex School of Data Analysis
   - **Type:** General-purpose system · **Kernel:** `CUDA` `TVM`
-- **optimize_anything: A Universal API for Optimizing any Text Parameter** [![arXiv](https://img.shields.io/badge/arXiv-26.05-red)](https://arxiv.org/abs/2605.19633)
-  - **Institution:** UC Berkeley, MIT
-  - **Type:** General-purpose system · **Kernel:** `CUDA`
 - **SkillEvolver: Skill Learning as a Meta-Skill** [![arXiv](https://img.shields.io/badge/arXiv-26.05-red)](https://arxiv.org/abs/2605.10500)
   - **Institution:** Beijing Jiaotong University, Tsinghua University
   - **Type:** General-purpose system
-- **SimpleTES: Structured Scaling of AI Discovery Across Diverse Scientific Domains** [![arXiv](https://img.shields.io/badge/arXiv-26.04-red)](https://arxiv.org/abs/2604.19341) [![Stars](https://img.shields.io/github/stars/wq-will/SimpleTES)](https://github.com/wq-will/SimpleTES) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://www.wizardquant.com/will/simpletes)
+- **SimpleTES: Structured Scaling of AI Discovery Across Diverse Scientific Domains** [![arXiv](https://img.shields.io/badge/arXiv-26.04-red)](https://arxiv.org/abs/2604.19341) [![Stars](https://img.shields.io/github/stars/wq-will/SimpleTES)](https://github.com/wq-will/SimpleTES) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://www.wq-will.com/simpletes)
   - **Institution:** Stanford University, Peking University, Tsinghua University, Hong Kong University of Science and Technology (Guangzhou)
   - **Type:** General-purpose system · **Hardware:** NVIDIA
 - **TurboEvolve: Towards Fast and Robust LLM-Driven Program Evolution** [![arXiv](https://img.shields.io/badge/arXiv-26.04-red)](https://arxiv.org/abs/2604.18607)
   - **Institution:** Hong Kong University of Science and Technology (Guangzhou), Institute of Deep Perception Technology (JITRI)
   - **Type:** General-purpose system
-- **SemRep: Generative Code Representation Learning with Code Transformations** [![arXiv](https://img.shields.io/badge/arXiv-26.03-red)](https://arxiv.org/abs/2603.13640)
+- **SemRep: Generative Code Representation Learning with Code Transformations** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/li26fj.html) [![arXiv](https://img.shields.io/badge/arXiv-26.03-red)](https://arxiv.org/abs/2603.13640)
   - **Institution:** University of Chicago, University of Illinois Urbana-Champaign, Columbia University, Microsoft
   - **Type:** General-purpose system
 - **Reward Hacking in Self-Improving Code Agents** [![ICLR Workshop 2026](https://img.shields.io/badge/ICLR_Workshop-26-green)](https://openreview.net/forum?id=ikrQWGgxYg)
@@ -103,28 +106,31 @@ _General agents, optimizers, or code models whose evaluations include kernel tas
 - **POLCA: Stochastic Generative Optimization with LLM** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/ren26l.html) [![Stars](https://img.shields.io/github/stars/rlx-lab/POLCA)](https://github.com/rlx-lab/POLCA)
   - **Institution:** University of Wisconsin-Madison, Google DeepMind, Google
   - **Type:** General-purpose system · **Kernel:** `CUDA` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
-- **InCoder-32B-Thinking: Industrial Code World Model for Thinking** [![arXiv](https://img.shields.io/badge/arXiv-26.04-red)](https://arxiv.org/abs/2604.03144) [![Stars](https://img.shields.io/github/stars/CSJianYang/Industrial-Coder)](https://github.com/CSJianYang/Industrial-Coder)
+- **InCoder-32B-Thinking: Industrial Code World Model for Thinking** [![EMNLP 2026](https://img.shields.io/badge/EMNLP-26-green)](https://aclanthology.org/2026.emnlp-main.1827/) [![arXiv](https://img.shields.io/badge/arXiv-26.04-red)](https://arxiv.org/abs/2604.03144) [![Stars](https://img.shields.io/github/stars/CSJianYang/Industrial-Coder)](https://github.com/CSJianYang/Industrial-Coder)
   - **Institution:** Beihang University
   - **Type:** General-purpose system · **Kernel:** `CUDA` · **Hardware:** NVIDIA · **Benchmark:** KernelBench, TritonBench
-- **AlphaLab: Autonomous Multi-Agent Research Across Optimization Domains with Frontier LLMs** [![arXiv](https://img.shields.io/badge/arXiv-26.04-red)](https://arxiv.org/abs/2604.08590) [![Code](https://img.shields.io/badge/Code-GitHub-blue)](https://github.com/morganstanley/MSML/tree/ecff6184ab96102b189df8fba16f949a65356ee5/projects/alpha-lab) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://brendanhogan.github.io/alphalab-paper)
+- **AlphaLab: Autonomous Multi-Agent Research Across Optimization Domains with Frontier LLMs** [![arXiv](https://img.shields.io/badge/arXiv-26.04-red)](https://arxiv.org/abs/2604.08590) [![Code](https://img.shields.io/badge/Code-GitHub-blue)](https://github.com/morganstanley/MSML/tree/ecff6184ab96102b189df8fba16f949a65356ee5/projects/alpha-lab) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://brendanhogan.github.io/alphalab-paper/)
   - **Institution:** Morgan Stanley
   - **Type:** General-purpose system · **Kernel:** `CUDA` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
-- **Aster: Autonomous Scientific Discovery over 20x Faster Than Existing Methods** [![arXiv](https://img.shields.io/badge/arXiv-26.02-red)](https://arxiv.org/abs/2602.07040) [![Stars](https://img.shields.io/github/stars/aster-ai-labs/announcing-results)](https://github.com/aster-ai-labs/announcing-results) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://www.asterlab.ai)
+- **optimize_anything: A Universal API for Optimizing any Text Parameter** [![CAIS 2026](https://img.shields.io/badge/CAIS-26-green)](https://arxiv.org/abs/2605.19633) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://github.com/gepa-ai/gepa) [![Blog](https://img.shields.io/badge/Blog-UC_Berkeley-blue)](https://gepa.dev/blog/2026/02/18/introducing-optimize-anything/)
+  - **Institution:** UC Berkeley, MIT
+  - **Type:** General-purpose system · **Kernel:** `CUDA`
+- **Aster: Autonomous Scientific Discovery over 20x Faster Than Existing Methods** [![arXiv](https://img.shields.io/badge/arXiv-26.02-red)](https://arxiv.org/abs/2602.07040) [![Stars](https://img.shields.io/github/stars/aster-ai-labs/announcing-results)](https://github.com/aster-ai-labs/announcing-results) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://www.asterlab.ai/)
   - **Institution:** Aster AI Labs
   - **Type:** General-purpose system · **Hardware:** NVIDIA
+- **PACEvolve: Enabling Progress-Aware Consistent Evolution** [![ICLR Workshop 2026](https://img.shields.io/badge/ICLR_Workshop-26-green)](https://arxiv.org/abs/2601.10657) [![Stars](https://img.shields.io/github/stars/google/pacevolve)](https://github.com/google/pacevolve)
+  - **Institution:** University of Wisconsin-Madison, Google, Google DeepMind, UC San Diego
+  - **Type:** General-purpose system · **Kernel:** `CUDA` · **Hardware:** NVIDIA · **Benchmark:** KernelBench
 - **MaxCode: A Max-Reward Reinforcement Learning Framework for Automated Code Optimization** [![arXiv](https://img.shields.io/badge/arXiv-26.01-red)](https://arxiv.org/abs/2601.05475)
   - **Institution:** Johns Hopkins University, AWS
   - **Type:** General-purpose system · **Kernel:** `CUDA` · **Benchmark:** KernelBench
-- **TTT-Discover: Learning to Discover at Test Time** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/yuksekgonul26a.html) [![Stars](https://img.shields.io/github/stars/test-time-training/discover)](https://github.com/test-time-training/discover) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://test-time-training.github.io/discover)
+- **TTT-Discover: Learning to Discover at Test Time** [![ICML 2026](https://img.shields.io/badge/ICML-26-green)](https://proceedings.mlr.press/v306/yuksekgonul26a.html) [![Stars](https://img.shields.io/github/stars/test-time-training/discover)](https://github.com/test-time-training/discover) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://test-time-training.github.io/discover/)
   - **Institution:** Stanford University, UC San Diego, Together AI, Astera Institute, NVIDIA
   - **Type:** General-purpose system · **Hardware:** NVIDIA, AMD
-- **PACEvolve: Enabling Long-Horizon Progress-Aware Consistent Evolution** [![ICLR Workshop 2026](https://img.shields.io/badge/ICLR_Workshop-26-green)](https://openreview.net/forum?id=7qsTTBK1vU)
-  - **Institution:** University of Wisconsin-Madison, Google, Google DeepMind, UC San Diego
-  - **Type:** General-purpose system
 
 ## 2025
 
-- **The FM Agent** [![arXiv](https://img.shields.io/badge/arXiv-25.10-red)](https://arxiv.org/abs/2510.26144)
+- **The FM Agent** [![arXiv](https://img.shields.io/badge/arXiv-25.10-red)](https://arxiv.org/abs/2510.26144) [![Project](https://img.shields.io/badge/Project-Page-blue)](https://github.com/baidubce/FM-Agent)
   - **Institution:** Baidu
   - **Type:** General-purpose system
 - **AlphaEvolve: A coding agent for scientific and algorithmic discovery** [![arXiv](https://img.shields.io/badge/arXiv-25.06-red)](https://arxiv.org/abs/2506.13131) [![Stars](https://img.shields.io/github/stars/google-deepmind/alphaevolve_results)](https://github.com/google-deepmind/alphaevolve_results)
@@ -133,6 +139,6 @@ _General agents, optimizers, or code models whose evaluations include kernel tas
 
 ## 2024
 
-- **RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts** [![arXiv](https://img.shields.io/badge/arXiv-24.11-red)](https://arxiv.org/abs/2411.15114)
+- **RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts** [![ICML 2025](https://img.shields.io/badge/ICML-25-green)](https://icml.cc/virtual/2025/poster/46519) [![arXiv](https://img.shields.io/badge/arXiv-24.11-red)](https://arxiv.org/abs/2411.15114) [![Code archived](https://img.shields.io/badge/Code-archived-lightgrey)](https://github.com/METR/RE-Bench)
   - **Institution:** METR
   - **Type:** General-purpose system · **Kernel:** `Triton`

@@ -7,7 +7,7 @@ Usage:
 
 Badge rules (see CONTRIBUTING.md): an accepted venue gets a green badge; otherwise an arXiv
 paper gets a red arXiv-YY.MM badge and an OpenReview submission a grey one. GitHub and GitLab
-repositories show a live star count, except sub-directories of larger repositories.
+repositories show a live star count unless archived, unavailable, or linked at a subdirectory.
 """
 from __future__ import annotations
 
@@ -42,17 +42,17 @@ TYPES = {
 AGENT_TYPES = ["agentic", "search", "trained", "single-pass", "industry"]
 CONTEXT_TYPES = ["general", "application", "tool", "study"]
 HARDWARE = ["NVIDIA", "AMD", "Ascend", "Intel", "Google TPU", "AWS Neuron", "Apple", "CPU", "RISC-V", "Mobile GPU",
-            "Meta MTIA", "Moore Threads", "Cambricon", "Tenstorrent", "T-Head PPU", "Hygon DCU", "Cerebras",
+            "Meta MTIA", "Moore Threads", "Cambricon", "Tenstorrent", "T-Head PPU", "Hygon DCU", "Cerebras", "Biren", "MetaX",
             "Research accelerators", "Other"]
 LINK_KEYS = ["code", "model", "dataset", "project", "blog", "artifacts"]
-FIELDS = {"id", "name", "title", "type", "date", "venue", "paper", "code_status", "institution", "kernel",
-          "hardware", "benchmarks", "summary", *LINK_KEYS}
+FIELDS = {"id", "name", "title", "type", "date", "venue", "venue_url", "paper", "paper_status", "code_status",
+          "institution", "kernel", "hardware", "benchmarks", "summary", *LINK_KEYS}
 LIST_FIELDS = {"institution", "kernel", "hardware", "benchmarks"}
 MONTH = dict(zip([f"{m:02d}" for m in range(1, 13)],
                  ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]))
 MIN_VIEW = {"kernel": 4, "benchmarks": 3}  # tags used by fewer entries get no browse page of their own
 
-ARXIV_RE = re.compile(r"arxiv\.org/abs/(\d{4})\.\d{4,5}")
+ARXIV_RE = re.compile(r"^https://arxiv\.org/abs/(\d{4})\.\d{4,5}")
 GITHUB_RE = re.compile(r"https://github\.com/([^/]+)/([^/#?]+)(/(?:tree|blob)/[^/]+/.+)?$")
 GITLAB_RE = re.compile(r"https://([^/]*gitlab[^/]*)/(.+?)/?$")
 BLOG_HOSTS = {"amd.com": "AMD", "pytorch.org": "PyTorch", "nvidia.com": "NVIDIA", "fb.com": "Meta", "meta.com": "Meta",
@@ -94,11 +94,17 @@ def validate(entries: list[dict]) -> list[str]:
             errors.append(f"{where}: date must be YYYY-MM or YYYY-MM-DD")
         if e.get("venue") and not re.fullmatch(r".+ \d{4}", str(e["venue"])):
             errors.append(f"{where}: venue must look like 'ICML 2026' or 'ICML Workshop 2026'")
-        for key in ["paper", *LINK_KEYS]:
+        for key in ["paper", "venue_url", *LINK_KEYS]:
             if e.get(key) and not str(e[key]).startswith("https://"):
                 errors.append(f"{where}: {key} must be an https URL")
-        if e.get("code_status") not in (None, "unavailable"):
-            errors.append(f"{where}: code_status must be 'unavailable' if set")
+        if e.get("venue_url") and (not e.get("venue") or not ARXIV_RE.search(str(e.get("paper")))):
+            errors.append(f"{where}: venue_url needs a venue and an arXiv paper URL")
+        if e.get("paper_status") not in (None, "withdrawn"):
+            errors.append(f"{where}: paper_status must be 'withdrawn' if set")
+        if e.get("paper_status") and (e.get("venue") or not str(e.get("paper")).startswith("https://openreview.net/forum?")):
+            errors.append(f"{where}: withdrawn submissions need an OpenReview forum URL and no venue")
+        if e.get("code_status") not in (None, "unavailable", "archived"):
+            errors.append(f"{where}: code_status must be 'unavailable' or 'archived' if set")
         if e.get("code_status") and not e.get("code"):
             errors.append(f"{where}: code_status needs a code URL")
         for hw in e.get("hardware") or []:
@@ -144,12 +150,18 @@ def paper_badge(e: dict) -> str | None:
     url = e.get("paper")
     if not url:
         return None
+    if e.get("paper_status") == "withdrawn":
+        return badge("Withdrawn", "OpenReview", "withdrawn", "lightgrey", url)
+    venue = ""
     if e.get("venue"):
         name, year = str(e["venue"]).rsplit(" ", 1)
-        return badge(f"{name} {year}", name, year[2:], "green", url)
+        venue = badge(e["venue"], name, year[2:], "green", e.get("venue_url") or url)
+        if not e.get("venue_url"):
+            return venue
     match = ARXIV_RE.search(url)
     if match:
-        return badge("arXiv", "arXiv", f"{match.group(1)[:2]}.{match.group(1)[2:]}", "red", url)
+        preprint = badge("arXiv", "arXiv", f"{match.group(1)[:2]}.{match.group(1)[2:]}", "red", url)
+        return f"{venue} {preprint}" if venue else preprint
     if "openreview.net" in url:
         return badge("OpenReview", "OpenReview", yymm(e["date"]), "lightgrey", url)
     return badge("Report", "Report", yymm(e["date"]), "blue", url)
@@ -165,8 +177,8 @@ def blog_name(url: str, e: dict) -> str:
 
 def link_badge(kind: str, url: str, e: dict) -> str:
     if kind == "code":
-        if e.get("code_status") == "unavailable":  # link the URL the authors published, even though it is gone
-            return badge("Code unavailable", "Code", "unavailable", "lightgrey", url)
+        if status := e.get("code_status"):
+            return badge(f"Code {status}", "Code", status, "lightgrey", url)
         gh = GITHUB_RE.match(url)
         if gh and gh.group(3):  # sub-directory: the star count would describe the parent repository
             return badge("Code", "Code", "GitHub", "blue", url)
@@ -320,7 +332,7 @@ LEGEND = (
     "**Badges:** "
     "![arXiv](https://img.shields.io/badge/arXiv-YY.MM-red) preprint · "
     "![Venue](https://img.shields.io/badge/Venue-YY-green) accepted at a peer-reviewed conference or workshop · "
-    "![OpenReview](https://img.shields.io/badge/OpenReview-YY.MM-lightgrey) OpenReview submission, not yet accepted · "
+    "![OpenReview](https://img.shields.io/badge/OpenReview-YY.MM-lightgrey) submission without a confirmed venue · "
     "![Blog](https://img.shields.io/badge/Blog-Org-blue) blog or technical report · "
     "![Stars](https://img.shields.io/badge/stars-live-white) GitHub stars, updated automatically"
 )

@@ -13,6 +13,8 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 
 Commit `data/entries.yaml` together with the regenerated `README.md` and `browse/`. CI runs `python3 scripts/build_readme.py --check` and fails if they are out of date.
 
+The weekly link audit checks the catalog, README resources and badges, and year-end reviews. Run `python3 scripts/audit_links.py --output /tmp/kernel-agent-links.json` for the same report locally. A browser challenge can hide the target page even when the HTTP status is 200. Verify publication decisions separately using the conference record or the authors' announcement.
+
 ## What belongs here
 
 In scope: systems that use an LLM or agent to generate, translate, repair, select, or optimize accelerator kernels, plus the benchmarks, studies, and tools built around them. Compiler/agent co-design counts when the model makes workload-dependent kernel decisions. General-purpose agents and code models count when their published evaluation includes kernel tasks.
@@ -44,14 +46,14 @@ Out of scope: general code generation without kernel results, compiler-only work
 
 Types: `agentic`, `search`, `trained`, `single-pass`, `industry` (systems without a paper) appear under **Kernel agents**. `benchmark`, `general`, `application`, `tool`, and `study` each have their own section.
 
-Hardware values: NVIDIA, AMD, Ascend, Intel, Google TPU, AWS Neuron, Apple, CPU, RISC-V, Mobile GPU, Meta MTIA, Moore Threads, Cambricon, Tenstorrent, T-Head PPU, Hygon DCU, Cerebras, Research accelerators, Other.
+Hardware values: NVIDIA, AMD, Ascend, Intel, Google TPU, AWS Neuron, Apple, CPU, RISC-V, Mobile GPU, Meta MTIA, Moore Threads, Cambricon, Tenstorrent, T-Head PPU, Hygon DCU, Cerebras, Biren, MetaX, Research accelerators, Other.
 
 ## Rules that keep the list trustworthy
 
 - **Own artifacts only.** Papers often list the benchmark, evaluator, or dataset they used (KernelBench, KernelBook, ...) next to their own code. Link only what the authors released. A test fails when one entry's code link is another entry's repository.
 - **Repository root for stars.** A GitHub `code` link to the repository root shows a live star count. Link a sub-directory (`/tree/<branch>/<path>`) when the project lives inside a larger repository; it then shows a plain Code badge, so the parent's stars are not credited to it.
-- **Dead repositories.** If a published repository disappears, keep its URL and add `code_status: unavailable`. The entry then shows a grey `Code-unavailable` badge that still links to the published URL.
-- **Venue only after acceptance.** Preprints show an arXiv badge, and OpenReview submissions show a grey badge until accepted.
+- **Repository status.** Keep the published URL and use `code_status: unavailable` for a missing repository or `code_status: archived` for a read-only archive. Both badges link to the original URL. Clear the status when the repository is active again.
+- **Venue only after acceptance.** When `paper` links to arXiv, you can add `venue_url` for the official conference or proceedings page. This keeps the preprint alongside the venue badge. Use `paper_status: withdrawn` only for a confirmed withdrawal of the linked OpenReview submission. Leave `venue` empty for submissions without a confirmed acceptance.
 - **Institutions from the paper.** Use institution-level names (no departments), with no commas inside a name. For repositories without a paper, use the affiliation stated on the maintainer's GitHub profile, or leave it out.
 - **Kernel languages must be stated.** Do not infer CUDA from "GPU kernels", and do not tag languages that appear only as baselines or background.
 

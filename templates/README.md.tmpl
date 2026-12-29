@@ -2,9 +2,9 @@
 
 > The living map of LLM-driven kernel generation and optimization: agents, trained models, benchmarks, and industry systems across NVIDIA, AMD, Ascend, TPU, and more. Continuously updated.
 
-[Benchmark catalog](https://github.com/youyve/awesome-kernel-benchmark) · [Data](data/entries.yaml) · [Contributing](CONTRIBUTING.md)
+[**2026 in review**](2026-in-review.md) · [Benchmark catalog](https://github.com/youyve/awesome-kernel-benchmark) · [Data](data/entries.yaml) · [Contributing](CONTRIBUTING.md)
 
-{{STATS}} · research cutoff **2026-11-27**
+{{STATS}} · research cutoff **2026-12-29**
 
 ## Browse
 
@@ -40,7 +40,7 @@ _Benchmarks and datasets for evaluating LLM-generated kernels. The companion [aw
 - [RewardHackingAgents](https://arxiv.org/abs/2603.11337) — evaluator tampering as a first-class outcome
 - [Standard Kernel Rubric](https://standardkernel.com/blog/standard-kernel-rubric/) — complexity, representation, hardware, performance, and automation rubric
 - [Contract-Grade Verifier](https://arxiv.org/abs/2608.12700) — adversarial contract audit of 2,638 previously accepted generated kernels
-- [KernelQuest](https://www.turing.com/blog/kernelquest-benchmark-ai-agents-triton-kernels) — 100 engineer-authored Triton tasks with compiled baselines and adversarial verification
+- [KernelQuest](https://arxiv.org/abs/2611.38125) — 100 engineer-authored Triton tasks with compiled baselines and adversarial verification
 - [D2K-Bench](https://arxiv.org/abs/2610.03226) — paired design-guided and unguided runs on 26 tasks / 85 workloads, separating design discovery from implementation
 - [Kernel Contracts](https://arxiv.org/abs/2604.22032) — 8-part formal specification language, 12 failure-mode contract classes, and reference verifier for cross-silicon ML kernel correctness
 - [Lean + VerCors GPU Verification](https://arxiv.org/abs/2610.24548) — agent-guided floating-point semantic equivalence proofs of translated sequential models in Lean/Velvet (under explicit translation and FP-function assumptions) and race-freedom proofs in VerCors
@@ -48,6 +48,9 @@ _Benchmarks and datasets for evaluating LLM-generated kernels. The companion [aw
 - [KernelAudit (Validator Auditing)](https://arxiv.org/abs/2611.15506) — contract-aware audit oracle measuring false-accept and false-reject rates across 6 GPU kernel validators and 716 candidates
 - [KernelMutate](https://arxiv.org/abs/2611.15441) — mutation-guided validation study exposing FP32 and low-precision witness boundaries across 838 generated CUDA candidates
 - [KernelArmor](https://arxiv.org/abs/2611.18754) — agentic SMT verifier analyzing 740 instances (1,370 CUDA kernels, proving 84 safe) and yielding verified kernels across all 77 optimization trajectories
+- [Correct but Unsafe](https://arxiv.org/abs/2612.06798) — memory and thread safety checks on generated CUDA kernels that passed numerical tests
+- [KCert](https://arxiv.org/abs/2612.18795) — agents search over verified compiler passes, with equivalence or explicit error bounds under the input contract
+- [RACER2](https://arxiv.org/abs/2612.32508) — symbolic equivalence checks across NVIDIA, AMD and Trainium, including 500 agent-generated NKI kernels
 
 ## Competitions and leaderboards
 
@@ -71,13 +74,13 @@ _Benchmarks and datasets for evaluating LLM-generated kernels. The companion [aw
 
 ## Representations and infrastructure
 
-**Representations:** [CUDA C/C++](https://docs.nvidia.com/cuda/cuda-c-programming-guide/) · [Triton](https://github.com/triton-lang/triton) · [CUTLASS / CuTe DSL](https://github.com/NVIDIA/cutlass) · [HIP / ROCm](https://rocm.docs.amd.com/) · [TileLang](https://github.com/tile-ai/tilelang) · [Pallas](https://docs.jax.dev/en/latest/pallas/index.html) · [cuTile Python](https://docs.nvidia.com/cuda/cutile-python/) · [Ascend C](https://www.hiascend.com/document/) · [NKI](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/general/nki/index.html) · [TT-Lang](https://github.com/tenstorrent/tt-lang).
+**Representations:** [CUDA C/C++](https://docs.nvidia.com/cuda/cuda-programming-guide/) · [Triton](https://github.com/triton-lang/triton) · [CUTLASS / CuTe DSL](https://github.com/NVIDIA/cutlass) · [HIP / ROCm](https://rocm.docs.amd.com/en/latest/) · [TileLang](https://github.com/tile-ai/tilelang) · [Pallas](https://docs.jax.dev/en/latest/pallas/index.html) · [cuTile Python](https://docs.nvidia.com/cuda/cutile-python/) · [Ascend C](https://www.hiascend.com/document/) · [NKI](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/nki/index.html) · [TT-Lang](https://github.com/tenstorrent/tt-lang).
 
 **Agent and execution infrastructure:** [KernelGYM](https://github.com/hkust-nlp/KernelGYM) · [GPU Forecasters](https://github.com/codezakh/gpu-forecasters) · [NVIDIA CompileIQ](https://developer.nvidia.com/cuda/compileiq) · [Nsight Compute](https://docs.nvidia.com/nsight-compute/) · [Proton](https://github.com/triton-lang/triton/tree/main/third_party/proton) · [rocprof](https://rocm.docs.amd.com/projects/rocprofiler/en/latest/) · [msprof](https://www.hiascend.com/document/).
 
 KREX (shared-GPU benchmarking isolation) and Xtrace (intra-kernel tracing) are listed under [Infrastructure and tools](#infrastructure-and-tools), not as generation agents.
 
-**Reference and production kernel libraries:** [FlashAttention](https://github.com/Dao-AILab/flash-attention) · [FlashInfer](https://github.com/flashinfer-ai/flashinfer) · [DeepGEMM](https://github.com/deepseek-ai/DeepGEMM) · [TileKernels](https://github.com/deepseek-ai/TileKernels) · [Liger-Kernel](https://github.com/linkedin/Liger-Kernel) · [FlagGems](https://github.com/FlagOpen/FlagGems) · [AITER](https://github.com/ROCm/aiter).
+**Reference and production kernel libraries:** [FlashAttention](https://github.com/Dao-AILab/flash-attention) · [FlashInfer](https://github.com/flashinfer-ai/flashinfer) · [DeepGEMM](https://github.com/deepseek-ai/DeepGEMM) · [TileKernels](https://github.com/deepseek-ai/TileKernels) · [Liger-Kernel](https://github.com/linkedin/Liger-Kernel) · [FlagGems](https://github.com/flagos-ai/FlagGems) · [AITER](https://github.com/ROCm/aiter).
 
 ## Research sources
 
@@ -105,4 +108,4 @@ Add or fix an entry in [`data/entries.yaml`](data/entries.yaml), run `python3 sc
 
 List content: [CC-BY-4.0](LICENSE) · scripts: [MIT](scripts/LICENSE).
 
-**Research cutoff:** 2026-11-27 · Maintained by [Lianzhong You](mailto:youyve@foxmail.com), HKUST (GZ)
+**Research cutoff:** 2026-12-29 · Maintained by [Lianzhong You](mailto:youyve@foxmail.com), HKUST (GZ)
